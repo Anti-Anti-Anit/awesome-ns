@@ -3,12 +3,12 @@
 **English** · [简体中文](README.zh-CN.md)
 
 ![Projects](https://img.shields.io/badge/projects-372-brightgreen)
-![Stars](https://img.shields.io/badge/stars-192985-yellow)
+![Stars](https://img.shields.io/badge/stars-192992-yellow)
 ![Updated](https://img.shields.io/badge/updated-2026-11-02-blue)
 
 > Every GitHub project related to the Nintendo Switch and Switch 2 with **more than 30 stars** — custom firmware, exploits, emulators, homebrew, dumping and packing tools, cheats, Amiibo, controllers, hardware mods and streaming.
 
-- **372** projects · **192,985** stars in total
+- **372** projects · **192,992** stars in total
 - Data synced on 2026-11-02 · 15 archived repositories (🪦) · 199 auto-collected entries (🆕)
 - Sorted by stars; new repositories are harvested and classified, and star counts are refreshed, every 24 hours by GitHub Actions
 
@@ -99,7 +99,7 @@ Emulators, jailbreaks, controller drivers and hardware for the second-gen consol
 
 | Project | Star | Description |
 | :--- | ---: | :--- |
-| [Djihads80/Eglantine](https://github.com/Djihads80/Eglantine) | 2,202 | VERY experimental Nintendo Switch 2 emulator |
+| [Djihads80/Eglantine](https://github.com/Djihads80/Eglantine) | 2,204 | VERY experimental Nintendo Switch 2 emulator |
 | [0xNikilite/oboromi](https://github.com/0xNikilite/oboromi) | 1,403 | Proof-of-concept Switch 2 emulator |
 | [pound-emu/pound](https://github.com/pound-emu/pound) | 1,236 | Open-source emulator targeting Switch 1 and 2 |
 | [misshexa66/OunceCake](https://github.com/misshexa66/OunceCake) 🆕 | 566 | Tool to dump unencrypted romFS and exeFS for Switch 2 games |
@@ -127,7 +127,7 @@ Running Switch games on PC, Android and iOS, including forks and installers.
 
 | Project | Star | Description |
 | :--- | ---: | :--- |
-| [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) | 2,886 | Play your own Switch games on iPhone and iPad |
+| [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) | 2,888 | Play your own Switch games on iPhone and iPad |
 | [strato-emu/strato](https://github.com/strato-emu/strato) | 2,352 | Run Switch homebrew and games on Android |
 | [V380-Ori/Astris.Binaries](https://github.com/V380-Ori/Astris.Binaries) | 1,511 | Ryujinx-based Astris emulator binaries |
 | [xerpi/vita2hos](https://github.com/xerpi/vita2hos) | 1,254 | PlayStation Vita to Horizon OS translation layer |
@@ -237,7 +237,7 @@ Parse, compress, install and back up NSP, NSZ and XCI files.
 | [julesontheroad/NSC_BUILDER](https://github.com/julesontheroad/NSC_BUILDER) | 2,075 | Batch clean, compress and rebuild game dumps |
 | [Huntereb/Awoo-Installer](https://github.com/Huntereb/Awoo-Installer) | 1,935 | No-nonsense NSP, NSZ, XCI and XCZ installer |
 | [DarkMatterCore/nxdumptool](https://github.com/DarkMatterCore/nxdumptool) 🪦 | 1,359 | Dump XCI, NSP and HFS0 data from the console (archived) |
-| [SciresM/hactool](https://github.com/SciresM/hactool) | 1,268 | Parse, decrypt and extract common Switch file formats |
+| [SciresM/hactool](https://github.com/SciresM/hactool) | 1,267 | Parse, decrypt and extract common Switch file formats |
 | [eliboa/NxNandManager](https://github.com/eliboa/NxNandManager) | 987 | Explore, back up, mount and resize the NAND |
 | [a1ex4/ownfoil](https://github.com/a1ex4/ownfoil) | 952 | Library manager with automated maintenance tasks |
 | [GerbilSoft/rom-properties](https://github.com/GerbilSoft/rom-properties) | 673 | ROM properties shell extension with NX image support |
@@ -247,7 +247,7 @@ Parse, compress, install and back up NSP, NSZ and XCI files.
 | [Root-MtX/Nro2Nsp](https://github.com/Root-MtX/Nro2Nsp) | 290 | Wrap homebrew NROs into installable NSPs |
 | [nozwock/yanu](https://github.com/nozwock/yanu) 🆕 | 268 | Yet Another NSP Updater for Skyline |
 | [wetor/ONScripter-jh-Switch](https://github.com/wetor/ONScripter-jh-Switch) 🆕 | 221 | ONScripter-jh for Nintendo Switch |
-| [smarkyie/NSP-Box](https://github.com/smarkyie/NSP-Box) | 217 | Experimental Switch 2 game packager |
+| [smarkyie/NSP-Box](https://github.com/smarkyie/NSP-Box) | 220 | Experimental Switch 2 game packager |
 | [rajkosto/biskeydump](https://github.com/rajkosto/biskeydump) 🆕 | 130 | fusee payload that dumps your BIS keys |
 | [Destiny1984/XCI-Cutter](https://github.com/Destiny1984/XCI-Cutter) 🪦 | 129 | Trim unused space from XCI dumps (archived) |
 | [ivaano/NsxLibraryManager](https://github.com/ivaano/NsxLibraryManager) | 109 | Another library manager for NSP and NSZ files |
@@ -460,7 +460,7 @@ Local-wireless over the internet, reverse-engineered account APIs and private se
 
 | Project | Star | Description |
 | :--- | ---: | :--- |
-| [Pugmatt/BedrockConnect](https://github.com/Pugmatt/BedrockConnect) | 2,189 | Join any Minecraft Bedrock server from a Switch |
+| [Pugmatt/BedrockConnect](https://github.com/Pugmatt/BedrockConnect) | 2,190 | Join any Minecraft Bedrock server from a Switch |
 | [spacemeowx2/ldn_mitm](https://github.com/spacemeowx2/ldn_mitm) | 947 | Play local-wireless supported games online |
 | [ZekeSnider/NintendoSwitchRESTAPI](https://github.com/ZekeSnider/NintendoSwitchRESTAPI) | 658 | Reverse engineered REST API used by the official app |
 | [samuelthomas2774/nxapi](https://github.com/samuelthomas2774/nxapi) | 634 | Reverse-engineered Nintendo Switch app APIs |
