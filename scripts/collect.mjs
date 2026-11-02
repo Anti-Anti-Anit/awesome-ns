@@ -39,7 +39,37 @@ const QUERIES = [
   'ryujinx stars:>30',
   'yuzu stars:>30',
   'eden switch emulator stars:>30',
-  'switch 2 emulator stars:>30'
+  'switch 2 emulator stars:>30',
+  'sigpatches stars:>30',
+  'hactool stars:>30',
+  'nro switch stars:>30',
+  'hbmenu stars:>30',
+  'nx-hbloader stars:>30',
+  'tinfoil stars:>30',
+  'nintendo switch emulation stars:>30',
+  'switch emulator android stars:>30',
+  'switch emulation frontend stars:>30',
+  'switch port stars:>30',
+  'retroarch switch stars:>30',
+  'switch pro controller stars:>30',
+  'joy-con stars:>30',
+  'topic:joycon stars:>30',
+  'switch overclock stars:>30',
+  'switch theme stars:>30',
+  'switch save editor stars:>30',
+  'switch reverse engineering stars:>30',
+  'nintendo switch firmware stars:>30',
+  'switch hardware stars:>30',
+  'switch uart stars:>30',
+  'emmc switch stars:>30',
+  'mariko stars:>30',
+  'switch 2 homebrew stars:>30',
+  'ounce switch stars:>30',
+  'topic:amiibo stars:>30',
+  'flipper zero switch stars:>30',
+  'nintendo switch online stars:>30',
+  'switch discord stars:>30',
+  'devkitA64 stars:>30'
 ];
 
 // 只把「switch」当关键词的通用工具、日语分词器（Sudachi/Suyu 同名）、导购与 SEO 垃圾仓库
@@ -53,7 +83,7 @@ const NOISE = [
   /cisco|cheatsheet|interview|roadmap|crm|saas|landing page|\bportfolio\b|resume/i,
   /meta ?quest|oculus|spatial sdk|\b(xr|vr) (development|game|app)|virtual reality/i,
   /trainer|mod menu|\besp\b|cheat database.*netflix|free download|crack|premium|keygen/i,
-  /rom download|roms? (for|site)|游戏下载|资源下载|全网最全|emulator.*\b20\d\d\b|\b20\d\d\b.*(best|top|alternative)/i,
+  /rom download|roms? (for|site)|游戏下载|资源下载|全网最全|download mirrors|\btorrent\b|emulator.*\b20\d\d\b|\b20\d\d\b.*(best|top|alternative)/i,
   /gamepad viewer|remote desktop|screen ?cast|virtual display/i,
   /awesome list|\bnews\b|leaks?|release date|wallpaper|statue/i,
   /ssl.?kill.?switch|ssl ?pinning|certificate (validation|pinning)|\bcydia\b/i,
@@ -65,7 +95,7 @@ const SPAM_NAME = /\d{5,}|-alt$|-20\d\d|\b20\d\d\b|download(er)?-?bot|premium|cr
 
 // 必须直接命中 Switch 本体或生态；只写「switch」一词的通用项目不算
 const NS =
-  /\bnintendo switch\b|nintendo switch 2|\bswitch (1|2|homebrew|fw|cfw|nsp|xci|nsz|emulator|emulation|games?|titles?|pads?|controllers?)\b|\bns ?2\b|\bswitch ?2\b|\bhos\b|atmosphere-?nx|\bhekate\b|fusee|tegrarcm|\bsxos\b|joy-?con|pro controller|\bnsz\b|\bnsp\b|\bxcz?\b|\bhbl\b|hbmenu|libnx|devkit ?a64|switchbrew|ldn_mitm|tesla (overlay|menu)|\bnro\b|\bexefs\b|\bromfs\b|prod\.keys|hactool|\bounc(e|ing)\b|ryujinx|\byuzu\b|\bsuyu\b|\beden\b|amiibo|\bnxdump|\bsysmod/i;
+  /\bnintendo switch\b|nintendo switch 2|\bswitch (1|2|homebrew|fw|cfw|nsp|xci|nsz|emulator|emulation|games?|titles?|pads?|controllers?)\b|\bns ?2\b|\bswitch ?2\b|\bhos\b|atmosphere-?nx|\bhekate\b|fusee|tegrarcm|\bsxos\b|joy-?con|pro controller|\bnsz\b|\bnsp\b|\bxcz?\b|\bhbl\b|hbmenu|libnx|[\-_]nx\b|devkit ?a64|switchbrew|ldn_mitm|tesla (overlay|menu)|\bnro\b|\bexefs\b|\bromfs\b|prod\.keys|hactool|\bounc(e|ing)\b|ryujinx|\byuzu\b|\bsuyu\b|\beden\b|amiibo|\bnxdump|\bsysmod/i;
 
 // 其他主机/平台：名称里没有 Switch、描述里又并列出现两个以上，说明是通用多平台项目
 const RIVAL = [/\bps[12345]\b|playstation/i, /\bxbox\b/i, /\bvita\b|ps vita/i, /\bwii\b|\bgc\b|gamecube|\bn64\b|\bnds\b|\b3ds\b/i, /steam|gamepass/i, /sega|\bmame\b|arcade/i];
@@ -76,12 +106,13 @@ const RULES = [
   ['switch2', /\bswitch ?2\b|\bns2\b|\bounc(e|ing)\b|joy-?con 2|lullaby/i],
   ['amiibo', /amiibo|\bnfc\b|nfp\b|flipper/i],
   ['cfw', /atmosphere|custom firmware|\bcfw\b|bootloader|hekate|payload|homebrew (menu|launcher)|\bhbl\b|hbmenu|\bhac2l\b|firmware (image|archive|dump)/i],
+  ['onconsole', /retroarch|ppsspp|pcsx|duckstation|dolphin|devilution|easyrpg|emulation frontend|runs? on (the )?nintendo switch|\(nintendo switch port|switch port\)|native nro|recompiled? for the (nintendo )?switch|[\-_]nx\b/i],
+  ['hardware', /uart|\besp32\b|\batmega\b|\bmcu\b|teensy|arduino|raspberry|\bpico\b|digispark|leonardo|stm32|lufa|freejoy|schematic|teardown|repar(e|ing)|\bnor\b|\bemmc\b|rawnand|boot0|modchip|dock(ing)? station|\bfan\b|digitizer|\bgadget\b/i],
   ['emulator', /\bemulat|translation layer|compatibility layer|\brecomp|\bport(ed|ing)? .*(vita|xbox|pc|android|ios)/i],
-  ['onconsole', /retroarch|ppsspp|pcsx|duckstation|dolphin|devilution|easyrpg|emulation frontend|runs? on (the )?nintendo switch/i],
   ['controller', /joy-?con|pro controller|gamepad|controller|bluetooth (pad|hid)|xinput|\bvjoy\b|hid\b/i],
   ['cheat', /cheat|60 ?fps|fps unlock|resolution (cheat|patch)|memory (edit|hack|trainer)/i],
   ['mod', /\bmods?\b|modding|decompil|texture|overlay.*info|\barc\b/i],
-  ['tools', /\bnsp\b|\bnsz\b|\bxcz?\b|dump|packager|installer|compress|decrypt|hactool|nand|title key|exefs|romfs|library manager/i],
+  ['tools', /\bnsp\b|\bnsz\b|\bxcz?\b|dump|packager|installer|sideload|compress|decrypt|hactool|nand|title key|exefs|romfs|library manager/i],
   ['module', /sysmodule|overlay|\btesla\b|save (manager|editor|block)|overclock|\bmitm\b|\bftpd?\b|theme/i],
   ['streaming', /stream|capture card|moonlight|remote play|\bdvr\b|cloud gaming|frame ?tap|discord presence/i],
   ['online', /online|multiplayer|local wireless|server|account|rest api|parental/i],
@@ -106,15 +137,35 @@ for (const b of blocked) known.add(b.repo.toLowerCase());
 const added = [];
 const skipped = new Set();
 
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+// Search API 限额约 30 次/分钟，403 基本都是限流而不是权限问题；
+// 本机到 api.github.com 还会偶发 TLS reset，两类故障都退避重试。
+async function search(url) {
+  for (let attempt = 1; attempt <= 4; attempt++) {
+    let res;
+    try {
+      res = await fetch(url, { headers });
+    } catch {
+      await sleep(5000 * attempt);
+      continue;
+    }
+    if (res.ok) return res.json();
+    if (res.status !== 403 && res.status !== 429) return null;
+    await sleep(15000 * attempt);
+  }
+  return null;
+}
+
 for (const q of QUERIES) {
-  for (let page = 1; page <= 2; page++) {
+  await sleep(2500);
+  for (let page = 1; page <= 3; page++) {
     const url = `https://api.github.com/search/repositories?q=${encodeURIComponent(q)}&per_page=100&page=${page}&sort=stars&order=desc`;
-    const res = await fetch(url, { headers });
-    if (!res.ok) {
-      console.error(`⚠️  搜索失败：${q} p${page} (${res.status})`);
+    const json = await search(url);
+    if (!json) {
+      console.error(`⚠️  搜索失败：${q} p${page}`);
       break;
     }
-    const json = await res.json();
     const items = json.items ?? [];
     for (const item of items) {
       const name = item.full_name;
@@ -143,7 +194,7 @@ for (const q of QUERIES) {
       }
     }
     if (items.length < 100) break;
-    await new Promise((r) => setTimeout(r, 3000));
+    await sleep(2500);
   }
 }
 

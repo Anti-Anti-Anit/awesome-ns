@@ -17,9 +17,18 @@ const headers = { Authorization: `Bearer ${token}`, Accept: 'application/vnd.git
 const MIN_STARS = 30;
 
 async function getRepo(fullName) {
-  const res = await fetch(`https://api.github.com/repos/${fullName}`, { headers });
-  if (!res.ok) return null;
-  return res.json();
+  // 本机到 api.github.com 偶发 TLS reset，重试几次再判定仓库不存在
+  for (let attempt = 1; attempt <= 4; attempt++) {
+    try {
+      const res = await fetch(`https://api.github.com/repos/${fullName}`, { headers });
+      if (res.ok) return res.json();
+      if (res.status !== 403 && res.status !== 429) return null;
+    } catch {
+      if (attempt === 4) return null;
+    }
+    await new Promise((r) => setTimeout(r, 4000 * attempt));
+  }
+  return null;
 }
 
 async function mapLimit(items, limit, fn) {
@@ -124,7 +133,7 @@ const LANG_LINE = {
 const text = {
   en: {
     lang: LANG_LINE.en,
-    intro: `> Every GitHub project related to the Nintendo Switch and Switch 2 with **more than ${MIN_STARS} stars** — custom firmware, exploits, emulators, homebrew, dumping and packing tools, cheats, Amiibo, controllers and streaming.`,
+    intro: `> Every GitHub project related to the Nintendo Switch and Switch 2 with **more than ${MIN_STARS} stars** — custom firmware, exploits, emulators, homebrew, dumping and packing tools, cheats, Amiibo, controllers, hardware mods and streaming.`,
     stats: [
       `**${fetched.length}** projects · **${fmt(totalStars)}** stars in total`,
       `Data synced on ${date}${archivedCount ? ` · ${archivedCount} archived repositories (🪦)` : ''}${autoCount ? ` · ${autoCount} auto-collected entries (🆕)` : ''}`,
@@ -158,7 +167,7 @@ const text = {
   },
   zh: {
     lang: LANG_LINE.zh,
-    intro: `> 收录 GitHub 上所有 **star 数 > ${MIN_STARS}** 的 Nintendo Switch / Switch 2 相关项目，覆盖自制固件、漏洞破解、模拟器、homebrew、转储打包工具、金手指、Amiibo、手柄与串流生态。`,
+    intro: `> 收录 GitHub 上所有 **star 数 > ${MIN_STARS}** 的 Nintendo Switch / Switch 2 相关项目，覆盖自制固件、漏洞破解、模拟器、homebrew、转储打包工具、金手指、Amiibo、手柄、硬件改造与串流生态。`,
     stats: [
       `共 **${fetched.length}** 个项目，合计 **${fmt(totalStars)}** star`,
       `数据同步于 ${date}${archivedCount ? `，其中 ${archivedCount} 个仓库已归档（🪦）` : ''}${autoCount ? `，${autoCount} 条由脚本自动收录（🆕）` : ''}`,

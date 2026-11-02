@@ -1,6 +1,6 @@
 {
   "Atmosphere-NX/Atmosphere": {
-    "stars": 20275,
+    "stars": 20274,
     "archived": false,
     "pushed": "2026-10-16",
     "desc": "Atmosphère is a work-in-progress customized firmware for the Nintendo Switch.",
@@ -84,7 +84,7 @@
     "synced": "2026-11-02"
   },
   "THZoria/NX_Firmware": {
-    "stars": 4874,
+    "stars": 4876,
     "archived": false,
     "pushed": "2026-10-01",
     "desc": "Firmware for the Nintendo Switch",
@@ -217,7 +217,7 @@
     "synced": "2026-11-02"
   },
   "Djihads80/Eglantine": {
-    "stars": 2147,
+    "stars": 2199,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "VERY experimental Nintendo Switch 2 emulator",
@@ -231,14 +231,14 @@
     "synced": "2026-11-02"
   },
   "pound-emu/pound": {
-    "stars": 1235,
+    "stars": 1236,
     "archived": false,
     "pushed": "2026-11-01",
     "desc": "Open source emulator for the Nintedo Switch 1 and 2. Highly work in progress",
     "synced": "2026-11-02"
   },
   "NVNTLabs/switch2-SDEX2M2": {
-    "stars": 537,
+    "stars": 539,
     "archived": false,
     "pushed": "2025-10-20",
     "desc": "Micro SD Express to M.2 NVME Adapter for Nintendo Switch 2",
@@ -259,7 +259,7 @@
     "synced": "2026-11-02"
   },
   "a55uka/nup": {
-    "stars": 114,
+    "stars": 120,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "NUP is a clean-room container format for unencrypted NX (Nintendo Switch 1/2) game dumps.",
@@ -308,14 +308,14 @@
     "synced": "2026-11-02"
   },
   "LNPANDY/NX2Apple": {
-    "stars": 2840,
+    "stars": 2885,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game.",
     "synced": "2026-11-02"
   },
   "V380-Ori/Astris.Binaries": {
-    "stars": 1509,
+    "stars": 1511,
     "archived": false,
     "pushed": "2026-10-09",
     "desc": "Distribution binaries of Astris - a Nintendo Switch 1 emulator based on Ryujinx for Apple silicon Macs",
@@ -441,14 +441,14 @@
     "synced": "2026-11-02"
   },
   "antoxa2584x/nfsu2-sw": {
-    "stars": 188,
+    "stars": 189,
     "archived": false,
     "pushed": "2026-10-20",
     "desc": "Need For Speed Underground 2 Xbox Original port for Nintendo Switch",
     "synced": "2026-11-02"
   },
   "HDErick/BO2-Requiem-NX": {
-    "stars": 107,
+    "stars": 108,
     "archived": false,
     "pushed": "2026-10-30",
     "desc": "Nintendo Switch port of Black Ops 2 (Requiem Project)",
@@ -602,7 +602,7 @@
     "synced": "2026-11-02"
   },
   "SciresM/hactool": {
-    "stars": 1266,
+    "stars": 1267,
     "archived": false,
     "pushed": "2023-12-04",
     "desc": "hactool is a tool to view information about, decrypt, and extract common file formats for the Nintendo Switch, especially Nintendo Content Archives.",
@@ -630,7 +630,7 @@
     "synced": "2026-11-02"
   },
   "luketanti/CyberFoil": {
-    "stars": 384,
+    "stars": 385,
     "archived": false,
     "pushed": "2026-10-31",
     "desc": "A NSP, NSZ, XCI, XCZ Installer",
@@ -644,7 +644,7 @@
     "synced": "2026-11-02"
   },
   "smarkyie/NSP-Box": {
-    "stars": 176,
+    "stars": 215,
     "archived": false,
     "pushed": "2026-11-01",
     "desc": "NSP Box: A Switch 2 Game Packager. Experimental Windows tool for lawfully obtained game snapshots and extracted DLC, with reversible emulator patching.",
@@ -798,7 +798,7 @@
     "synced": "2026-11-02"
   },
   "zeldaret/botw": {
-    "stars": 2427,
+    "stars": 2428,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "Decompilation of The Legend of Zelda: Breath of the Wild (Switch 1.5.0)",
@@ -1046,7 +1046,7 @@
     "stars": 90,
     "archived": false,
     "pushed": "2026-11-02",
-    "desc": "让 Nintendo Switch 2 Pro 手柄无线连接 Windows 10/11，支持 Steam、Pro1、Xbox、PS5，背键 / C 键自定义、PS5 触控板手势、震动、体感、自动休眠与游戏图标替换。",
+    "desc": "让 Nintendo Switch 2 Pro 手柄无线连接 Windows 10/11，支持 Steam、Pro1、Xbox、PS5 兼容输出；四槽位独立选模式、背键/C 键、震动体感、自动休眠与蓝牙诊断。",
     "synced": "2026-11-02"
   },
   "dekuNukem/Nintendo_Switch_Reverse_Engineering": {
@@ -1127,7 +1127,7 @@
     "synced": "2026-11-02"
   },
   "xfangfang/wiliwili": {
-    "stars": 5642,
+    "stars": 5643,
     "archived": false,
     "pushed": "2026-10-31",
     "desc": "第三方B站客户端，目前可以运行在PC全平台、PSVita、PS4 、Xbox 和 Nintendo Switch上",
@@ -1218,7 +1218,7 @@
     "synced": "2026-11-02"
   },
   "StevensND/switch-port-mods": {
-    "stars": 632,
+    "stars": 633,
     "archived": false,
     "pushed": "2026-02-01",
     "desc": "Nintendo Switch Mods for some games. Mainly made + focus on Switch Emulators. This is my main mods repository. However don't forget to check the UE repository too.",
@@ -1274,7 +1274,7 @@
     "synced": "2026-11-02"
   },
   "new-coke/strikers": {
-    "stars": 376,
+    "stars": 377,
     "archived": false,
     "pushed": "2026-10-31",
     "desc": "Super Mario Strikers for PC, Mac, Linux & Nintendo Switch. Ported from decompiled code. Not a recompilation.",
@@ -1365,7 +1365,7 @@
     "synced": "2026-11-02"
   },
   "suchipi/switch-joy-con": {
-    "stars": 198,
+    "stars": 199,
     "archived": false,
     "pushed": "2026-09-13",
     "desc": "Use Nintendo Switch Joy-Cons as input devices (Bluetooth)",
@@ -1379,7 +1379,7 @@
     "synced": "2026-11-02"
   },
   "mologie/nxboot": {
-    "stars": 197,
+    "stars": 198,
     "archived": false,
     "pushed": "2025-05-26",
     "desc": "NXBoot is a Tegra (Nintendo Switch) payload injector for iOS and macOS devices.",
@@ -1603,7 +1603,7 @@
     "synced": "2026-11-02"
   },
   "varyform/nx-native-wrapper": {
-    "stars": 81,
+    "stars": 84,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "NX Play: a Mac app to build, play, install and manage Switch games with nxnative, on the Mac and on iPhone/iPad",
@@ -1722,21 +1722,21 @@
     "synced": "2026-11-02"
   },
   "shirai91/nx2android": {
-    "stars": 607,
+    "stars": 623,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "A compatibility layer for porting Switch games to Android, one game at a time",
     "synced": "2026-11-02"
   },
   "misshexa66/OunceCake": {
-    "stars": 564,
+    "stars": 566,
     "archived": false,
     "pushed": "2026-10-25",
     "desc": "Tool to dump unencrypted romFS and exeFS for Switch 2 games",
     "synced": "2026-11-02"
   },
   "mamcjr/BOTWRecompAndroid": {
-    "stars": 467,
+    "stars": 473,
     "archived": false,
     "pushed": "2026-11-01",
     "desc": "Static recompilation of The Legend of Zelda: Breath of the Wild (Switch 1.0.0 / 1.6.0 / 1.8.2) for Android - no game files included",
@@ -1750,7 +1750,7 @@
     "synced": "2026-11-02"
   },
   "heydemoura/EglantinePS5": {
-    "stars": 103,
+    "stars": 107,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "VERY experimental Nintendo Switch 2 emulator port for PS5",
@@ -1785,7 +1785,7 @@
     "synced": "2026-11-02"
   },
   "Jmesmykil/switch2-captive-portal-research": {
-    "stars": 38,
+    "stars": 40,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "Local captive portal and browser research bench for reproducible Switch 2 observations",
@@ -1904,7 +1904,7 @@
     "synced": "2026-11-02"
   },
   "JibbSmart/JoyShockMapper": {
-    "stars": 876,
+    "stars": 875,
     "archived": false,
     "pushed": "2024-06-25",
     "desc": "A tool for PC gamers to play games with DualShock 4, DualSense, JoyCon, and Switch Pro Controllers. Gyro aiming, flick stick.",
@@ -2132,6 +2132,475 @@
     "archived": false,
     "pushed": "2024-09-14",
     "desc": "A Docker image for the yuzu dedicated multiplayer server based on Alpine Linux.",
+    "synced": "2026-11-02"
+  },
+  "lordfriky/web-cfw-loader": {
+    "stars": 115,
+    "archived": false,
+    "pushed": "2026-10-18",
+    "desc": "A payload launcher made in javascript for the Nintendo Switch",
+    "synced": "2026-11-02"
+  },
+  "typedbyte/switch": {
+    "stars": 113,
+    "archived": false,
+    "pushed": "2023-01-20",
+    "desc": "A library for interacting with Nintendo Switch controllers, written in Haskell.",
+    "synced": "2026-11-02"
+  },
+  "kinnay/Nintendo-File-Formats": {
+    "stars": 110,
+    "archived": false,
+    "pushed": "2026-11-02",
+    "desc": "File format documentation for Wii U and Switch games",
+    "synced": "2026-11-02"
+  },
+  "lantus/mame-nx": {
+    "stars": 102,
+    "archived": false,
+    "pushed": "2022-10-03",
+    "desc": "MAME 0.72 for the Nintendo Switch",
+    "synced": "2026-11-02"
+  },
+  "aarch64-switch-rs/cargo-nx": {
+    "stars": 96,
+    "archived": false,
+    "pushed": "2025-06-25",
+    "desc": "Cargo subcommand to simplify building Nintendo Switch projects",
+    "synced": "2026-11-02"
+  },
+  "alucardiio-yt/AIO-MOD-Updater": {
+    "stars": 90,
+    "archived": false,
+    "pushed": "2026-10-30",
+    "desc": "AIO MOD Updater for Nintendo Switch",
+    "synced": "2026-11-02"
+  },
+  "ninstar/Ninty-Launcher": {
+    "stars": 89,
+    "archived": false,
+    "pushed": "2026-01-04",
+    "desc": "Nintendo Switch-styled launcher.",
+    "synced": "2026-11-02"
+  },
+  "brianuuu/AutoController_swsh": {
+    "stars": 88,
+    "archived": false,
+    "pushed": "2025-11-17",
+    "desc": "Automation for various tasks in Pokemon Sword & Shield and other Pokemon games on Nintendo Switch",
+    "synced": "2026-11-02"
+  },
+  "blawar/lithium": {
+    "stars": 87,
+    "archived": false,
+    "pushed": "2019-04-04",
+    "desc": "Lightweight Nintendo Switch Title Installer",
+    "synced": "2026-11-02"
+  },
+  "laureladastra/mcdub3-nx": {
+    "stars": 84,
+    "archived": false,
+    "pushed": "2026-10-30",
+    "desc": "Midnight Club 3: DUB Edition (Remix), recompiled to run natively on the Nintendo Switch, Linux, Mac & Windows",
+    "synced": "2026-11-02"
+  },
+  "TooTallNate/switch-tools": {
+    "stars": 82,
+    "archived": false,
+    "pushed": "2026-10-18",
+    "desc": "Web app to create \"NSP forwarders\" for your modded Nintendo Switch ",
+    "synced": "2026-11-02"
+  },
+  "kinnay/LDN": {
+    "stars": 81,
+    "archived": false,
+    "pushed": "2026-10-21",
+    "desc": "Python package for local wireless communication with a Nintendo Switch",
+    "synced": "2026-11-02"
+  },
+  "masagrator/HigurashiENX": {
+    "stars": 81,
+    "archived": false,
+    "pushed": "2024-09-16",
+    "desc": "Higurashi no Naku Koro ni English Translation Mod for Nintendo Switch",
+    "synced": "2026-11-02"
+  },
+  "juan518munoz/PicoSwitch-WirelessGamepadAdapter": {
+    "stars": 80,
+    "archived": false,
+    "pushed": "2024-04-06",
+    "desc": "Use any bluetooth gamepad on your Nintendo Switch with a Raspberry Pi Pico W.",
+    "synced": "2026-11-02"
+  },
+  "xerpi/play-switch": {
+    "stars": 79,
+    "archived": false,
+    "pushed": "2025-09-21",
+    "desc": "Play! - PlayStation2 Emulator (Nintendo Switch port)",
+    "synced": "2026-11-02"
+  },
+  "cucholix/NX-IPS-romfs-compilation": {
+    "stars": 79,
+    "archived": false,
+    "pushed": "2026-01-13",
+    "desc": "Nintendo Switch graphics mods",
+    "synced": "2026-11-02"
+  },
+  "emiyl/nxDumpMerger": {
+    "stars": 78,
+    "archived": false,
+    "pushed": "2023-05-30",
+    "desc": "Simple merger for Nintendo Switch dumped content",
+    "synced": "2026-11-02"
+  },
+  "VinDuv/switch-arduino-controller": {
+    "stars": 76,
+    "archived": false,
+    "pushed": "2024-12-07",
+    "desc": "Nintendo Switch controller emulator using an Arduino, with Pokémon Sword/Shield automation scripts.",
+    "synced": "2026-11-02"
+  },
+  "Petit-Prince-dev/PokeMMO-NX": {
+    "stars": 75,
+    "archived": false,
+    "pushed": "2026-11-01",
+    "desc": "PokeMMO on the Nintendo Switch.",
+    "synced": "2026-11-02"
+  },
+  "McKay42/McOsu-NX": {
+    "stars": 72,
+    "archived": false,
+    "pushed": "2026-08-08",
+    "desc": "Custom unofficial osu! practice client (Nintendo Switch port)",
+    "synced": "2026-11-02"
+  },
+  "KawaSwitch/Poke-Controller": {
+    "stars": 71,
+    "archived": false,
+    "pushed": "2023-01-17",
+    "desc": "Automation support software for the Nintendo Switch using LUFA Project (AVR), serial communication and video capture",
+    "synced": "2026-11-02"
+  },
+  "ultimate-research/skyline-rs": {
+    "stars": 67,
+    "archived": false,
+    "pushed": "2026-02-18",
+    "desc": "A Rust library for modding Nintendo Switch games using Skyline",
+    "synced": "2026-11-02"
+  },
+  "ajusa/VNDS-LOVE": {
+    "stars": 67,
+    "archived": false,
+    "pushed": "2025-03-12",
+    "desc": "A visual novel player for Windows, Mac, Linux, and the Nintendo Switch",
+    "synced": "2026-11-02"
+  },
+  "dornbirndevelops/nintendo-switch-controller-mcu": {
+    "stars": 64,
+    "archived": false,
+    "pushed": "2023-05-19",
+    "desc": "control your Nintendo Switch using an Arduino UNO R3",
+    "synced": "2026-11-02"
+  },
+  "Raibatsu/raikopon": {
+    "stars": 64,
+    "archived": false,
+    "pushed": "2026-09-13",
+    "desc": "An open-source 3DS emulator for the Nintendo Switch based on Dekopon fork of Azahar",
+    "synced": "2026-11-02"
+  },
+  "CrazyRedMachine/LUFAHybridFightstick": {
+    "stars": 62,
+    "archived": false,
+    "pushed": "2023-01-14",
+    "desc": "Nintendo switch AND XInput controller for Arduino Leonardo and Pro Micro",
+    "synced": "2026-11-02"
+  },
+  "lantus/chocolate-doom-nx": {
+    "stars": 61,
+    "archived": false,
+    "pushed": "2020-10-08",
+    "desc": "Chocolate Doom for the Nintendo Switch",
+    "synced": "2026-11-02"
+  },
+  "daeken/PsychopompNX": {
+    "stars": 61,
+    "archived": false,
+    "pushed": "2020-12-16",
+    "desc": "Nintendo Switch emulator for Apple Silicon",
+    "synced": "2026-11-02"
+  },
+  "carafe-nx/carafe": {
+    "stars": 267,
+    "archived": false,
+    "pushed": "2026-11-01",
+    "desc": "Desktop app that turns Windows games into Switch apps",
+    "synced": "2026-11-02"
+  },
+  "gdsports/NSGadget_Teensy": {
+    "stars": 35,
+    "archived": false,
+    "pushed": "2022-06-07",
+    "desc": "Nintendo Switch Gamepad using Teensy LC/3/4",
+    "synced": "2026-11-02"
+  },
+  "voland-emu/Voland": {
+    "stars": 34,
+    "archived": false,
+    "pushed": "2026-10-31",
+    "desc": "Nintendo Switch emulator for the web, and everywhere else.",
+    "synced": "2026-11-02"
+  },
+  "noov-smash/PhantomHand": {
+    "stars": 31,
+    "archived": false,
+    "pushed": "2024-07-24",
+    "desc": "Control and automate Nintendo Switch from a browser. A tool developed with React and Arduino.",
+    "synced": "2026-11-02"
+  },
+  "NaGaa95/NetherSX2_nx": {
+    "stars": 315,
+    "archived": false,
+    "pushed": "2026-10-16",
+    "desc": "Port of NetherSX2 for Switch.",
+    "synced": "2026-11-02"
+  },
+  "NaGaa95/hl2_nx": {
+    "stars": 93,
+    "archived": false,
+    "pushed": "2026-08-03",
+    "desc": "Port of Half Life 2 for Switch.",
+    "synced": "2026-11-02"
+  },
+  "VasilkovND/ds2-nx": {
+    "stars": 36,
+    "archived": false,
+    "pushed": "2026-10-27",
+    "desc": "Dead Space 2 (Xbox 360) running natively on the Nintendo Switch: build from source with your own copy of the game",
+    "synced": "2026-11-02"
+  },
+  "devrim-yildiz/wine-nx": {
+    "stars": 46,
+    "archived": false,
+    "pushed": "2026-08-21",
+    "desc": "Experimental Wine runtime for Nintendo Switch: AArch64 Windows PE loading, Horizon/libnx integration, win32u USER/GDI bring-up, software framebuffer display, touch input, and early Notepad GUI support.",
+    "synced": "2026-11-02"
+  },
+  "bodyXY/Ultimate-Material-Hactool-GUI": {
+    "stars": 40,
+    "archived": false,
+    "pushed": "2019-11-04",
+    "desc": "Another Hactool GUI",
+    "synced": "2026-11-02"
+  },
+  "cutarev/sh3-nx": {
+    "stars": 41,
+    "archived": false,
+    "pushed": "2026-10-22",
+    "desc": "Silent Hill 3 PC statically recompiled for the Nintendo Switch (native NRO, no emulator)",
+    "synced": "2026-11-02"
+  },
+  "MZhao-ouo/Touchable": {
+    "stars": 252,
+    "archived": false,
+    "pushed": "2026-10-31",
+    "desc": "Touchable: A better gaming experience for Switch games ported to iOS.",
+    "synced": "2026-11-02"
+  },
+  "NaGaa95/DrasticDS_nx": {
+    "stars": 165,
+    "archived": false,
+    "pushed": "2026-10-21",
+    "desc": "Port of Drastic DS for Switch.",
+    "synced": "2026-11-02"
+  },
+  "retronx-team/love-nx": {
+    "stars": 83,
+    "archived": false,
+    "pushed": "2026-01-14",
+    "desc": "Switch port of the 2D game engine",
+    "synced": "2026-11-02"
+  },
+  "fgsfdsfgs/max_nx": {
+    "stars": 59,
+    "archived": false,
+    "pushed": "2025-11-27",
+    "desc": "Nintendo Switch port of https://github.com/fgsfdsfgs/max_vita",
+    "synced": "2026-11-02"
+  },
+  "NaGaa95/gtasa_nx": {
+    "stars": 53,
+    "archived": false,
+    "pushed": "2026-08-15",
+    "desc": "Port of GTA San Andreas for Switch.",
+    "synced": "2026-11-02"
+  },
+  "NaGaa95/ct_nx": {
+    "stars": 49,
+    "archived": false,
+    "pushed": "2026-11-02",
+    "desc": "Port of Chrono Trigger for Switch.",
+    "synced": "2026-11-02"
+  },
+  "retronx-team/stepmania-nx": {
+    "stars": 47,
+    "archived": false,
+    "pushed": "2026-01-13",
+    "desc": "Stepmania 5.x Switch Port",
+    "synced": "2026-11-02"
+  },
+  "lantus/cannonball-nx": {
+    "stars": 46,
+    "archived": false,
+    "pushed": "2020-10-27",
+    "desc": "Nintendo Switch Port of Cannonball ",
+    "synced": "2026-11-02"
+  },
+  "masagrator/PortalNXSideLoader": {
+    "stars": 40,
+    "archived": false,
+    "pushed": "2023-01-25",
+    "desc": "Portal Collection File Sideloader for Nintendo Switch",
+    "synced": "2026-11-02"
+  },
+  "NaGaa95/gdash_nx": {
+    "stars": 34,
+    "archived": false,
+    "pushed": "2026-08-07",
+    "desc": "Port of Geometry Dash for Switch.",
+    "synced": "2026-11-02"
+  },
+  "lantus/postal-nx": {
+    "stars": 33,
+    "archived": false,
+    "pushed": "2019-06-21",
+    "desc": "Nintendo Switch port of Postal",
+    "synced": "2026-11-02"
+  },
+  "retronx-team/supermariowar-nx": {
+    "stars": 33,
+    "archived": false,
+    "pushed": "2026-01-13",
+    "desc": "Switch port of Super Mario War, a fun Super Mario multiplayer game",
+    "synced": "2026-11-02"
+  },
+  "MTCKC/ProconXInput": {
+    "stars": 212,
+    "archived": false,
+    "pushed": "2018-04-20",
+    "desc": "A Windows user-mode XInput driver for the Switch Pro Controller.",
+    "synced": "2026-11-02"
+  },
+  "judjdigj/LeonardoTaiko": {
+    "stars": 56,
+    "archived": false,
+    "pushed": "2025-12-11",
+    "desc": "An easy to build taiko controller e-box. Compatible with Arduino Leonardo and Pro Micro. Support Nintendo Switch and PC.",
+    "synced": "2026-11-02"
+  },
+  "mumumusuc/bluez-ns-controller": {
+    "stars": 47,
+    "archived": false,
+    "pushed": "2020-08-03",
+    "desc": "使用bluez模拟Nintendo Switch的Pro手柄(Use bluez to emulate a Nintendo Switch Pro-Controller)",
+    "synced": "2026-11-02"
+  },
+  "CTCaer/jc_toolkit": {
+    "stars": 1116,
+    "archived": false,
+    "pushed": "2024-05-07",
+    "desc": "Joy-Con Toolkit",
+    "synced": "2026-11-02"
+  },
+  "shinyquagsire23/HID-Joy-Con-Whispering": {
+    "stars": 198,
+    "archived": false,
+    "pushed": "2019-10-31",
+    "desc": "Talk to Joy-Con from a PC because it's cool",
+    "synced": "2026-11-02"
+  },
+  "r57zone/DSAdvance": {
+    "stars": 196,
+    "archived": false,
+    "pushed": "2026-10-03",
+    "desc": "Advanced Xbox controller emulation for DualSense, DualShock 4, Pro Controller, Joy-Cons / Продвинутая эмуляция Xbox геймпада для DualSense, DualShock 4, Pro контроллера, Джойконов",
+    "synced": "2026-11-02"
+  },
+  "FreeJoy-Team/FreeJoyConfiguratorQt": {
+    "stars": 174,
+    "archived": false,
+    "pushed": "2026-02-27",
+    "desc": "GUI utility for configuration and setting up FreeJoy embedded controller",
+    "synced": "2026-11-02"
+  },
+  "Logan-Gaillard/Joy2Win": {
+    "stars": 104,
+    "archived": false,
+    "pushed": "2026-06-17",
+    "desc": "An experimental project to use the Joy-Con 2 controllers on Windows",
+    "synced": "2026-11-02"
+  },
+  "FreeJoy-Team/FreeJoyConfigurator": {
+    "stars": 70,
+    "archived": false,
+    "pushed": "2021-02-15",
+    "desc": "GUI utility for configuration and setting up FreeJoy embedded controller",
+    "synced": "2026-11-02"
+  },
+  "VaderCheng/JoyHarness": {
+    "stars": 52,
+    "archived": false,
+    "pushed": "2026-04-28",
+    "desc": "Map Nintendo Switch Joy-Con controllers to keyboard shortcuts on Windows 11 via Bluetooth, with auto-detection for left/right/dual mode and hot-swappable profiles.将 Nintendo Switch Joy-Con 手柄映射为 Windows 键盘快捷键，支持蓝牙连接、左右手柄自动检测、多配置热切换。",
+    "synced": "2026-11-02"
+  },
+  "0xDarcyJ/JoyType": {
+    "stars": 45,
+    "archived": false,
+    "pushed": "2026-07-23",
+    "desc": "Nintendo Joy-Con → The ultimate controller for coding.",
+    "synced": "2026-11-02"
+  },
+  "SymenYang/Magic-Joy-Con": {
+    "stars": 40,
+    "archived": false,
+    "pushed": "2018-08-02",
+    "desc": "Use Nintendo Switch's Joy-Con to control your Mac",
+    "synced": "2026-11-02"
+  },
+  "coffincolors/jc2mouse": {
+    "stars": 31,
+    "archived": false,
+    "pushed": "2026-03-20",
+    "desc": "Joy-Con 2 optical Bluetooth mouse driver (bondless) with session-mode BlueZ takeover",
+    "synced": "2026-11-02"
+  },
+  "sthetix/Warmboot-Extractor": {
+    "stars": 49,
+    "archived": false,
+    "pushed": "2026-10-01",
+    "desc": "A Nintendo Switch payload tool to extract warmboot firmware from Package1 and save it to SD card.",
+    "synced": "2026-11-02"
+  },
+  "sthetix/DowngradeFixer": {
+    "stars": 43,
+    "archived": false,
+    "pushed": "2026-06-23",
+    "desc": "A  payload designed to fix issues encountered when downgrading Nintendo Switch firmware",
+    "synced": "2026-11-02"
+  },
+  "JeremKOYTB/TriCoreDownloader": {
+    "stars": 40,
+    "archived": false,
+    "pushed": "2026-10-16",
+    "desc": "A GUI tool to download official Nintendo firmwares (Switch 1, Wii U, 3DS) directly from their servers.",
+    "synced": "2026-11-02"
+  },
+  "soonuse/stm32_joystick_for_nintendo_switch": {
+    "stars": 35,
+    "archived": false,
+    "pushed": "2020-08-05",
+    "desc": "STM32 Joystick for Nintendo Switch. With serial (UART) controller.",
     "synced": "2026-11-02"
   }
 }

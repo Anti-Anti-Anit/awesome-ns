@@ -187,6 +187,14 @@
     {
       "repo": "tofurky/tegra30_debrick",
       "why": "Tegra 3（2012 Nexus 7 / Ouya）救砖，与 Switch 无关"
+    },
+    {
+      "repo": "JulianOzelRose/TRR-SaveMaster",
+      "why": "多平台《古墓丽影》存档编辑器，Switch 只是列出的平台之一"
+    },
+    {
+      "repo": "NookieAI/Switch-Game-Scraper",
+      "why": "盗版游戏聚合下载器（多镜像搜索下载），不属于项目索引范围"
     }
   ]
 }
