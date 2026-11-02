@@ -104,6 +104,65 @@ const toc = (lang) =>
     })
     .join('\n');
 
+const bar = (n, max, width = 18) => '█'.repeat(Math.max(1, Math.round((n / max) * width)));
+const median = (xs) => {
+  const s = [...xs].sort((a, b) => a - b);
+  const m = Math.floor(s.length / 2);
+  return s.length % 2 ? s[m] : Math.round((s[m - 1] + s[m]) / 2);
+};
+const daysSince = (d) => (now - new Date(`${d}T00:00:00Z`)) / 86400000;
+
+// 中文 README 专用的统计图表：Unicode 条形，任何 Markdown 渲染器都能显示
+const statsZh = () => {
+  const table = (head, rows) => `${head}\n| :--- | ---: | :--- |\n${rows.join('\n')}`;
+
+  const counts = catalog.categories
+    .map((c) => ({ label: `${c.icon} ${c.title}`, n: fetched.filter((p) => p.cat === c.key).length }))
+    .filter((c) => c.n)
+    .sort((a, b) => b.n - a.n);
+  const catRows = table('| 分区 | 项目数 | 占比 |', counts.map((c) => `| ${c.label} | ${c.n} | ${bar(c.n, counts[0].n)} ${Math.round((c.n / fetched.length) * 100)}% |`));
+
+  const TIERS = [['≥ 5,000', 5000, Infinity], ['1,000 – 4,999', 1000, 5000], ['300 – 999', 300, 1000], ['100 – 299', 100, 300], [`31 – 99`, MIN_STARS + 1, 100]];
+  const tierCounts = TIERS.map(([label, lo, hi]) => [label, fetched.filter((p) => p.stars >= lo && p.stars < hi).length]);
+  const tierMax = Math.max(...tierCounts.map(([, n]) => n));
+  const tierRows = table('| Star 区间 | 项目数 | 分布 |', tierCounts.map(([label, n]) => `| ${label} | ${n} | ${bar(n, tierMax)} ${Math.round((n / fetched.length) * 100)}% |`));
+
+  const top = sorted.slice(0, 10);
+  const topRows = table('| 热门项目 | Star | 相对热度 |', top.map((p) => `| [${p.repo}](https://github.com/${p.repo}) | ${fmt(p.stars)} | ${bar(p.stars, top[0].stars)} |`));
+
+  const BUCKETS = [['30 天内', 0, 30], ['31 – 90 天', 30, 90], ['91 – 365 天', 90, 365], ['一年以上', 365, Infinity]];
+  const age = (p) => daysSince(p.pushed);
+  const bucketCounts = BUCKETS.map(([label, lo, hi]) => [label, fetched.filter((p) => p.pushed && age(p) >= lo && age(p) < hi).length]);
+  const stale = fetched.filter((p) => !p.pushed).length;
+  if (stale) bucketCounts.push(['读不到推送记录', stale]);
+  const bucketMax = Math.max(...bucketCounts.map(([, n]) => n));
+  const bucketRows = table('| 最近推送 | 项目数 | 分布 |', bucketCounts.map(([label, n]) => `| ${label} | ${n} | ${bar(n, bucketMax)} ${Math.round((n / fetched.length) * 100)}% |`));
+
+  const fresh = fetched.filter((p) => p.pushed && daysSince(p.pushed) <= 90).length;
+
+  return `## 📈 数据统计
+
+- **${fetched.length}** 个项目 · 合计 **${fmt(totalStars)}** star · 中位数 **${fmt(median(fetched.map((p) => p.stars)))}** star
+- **${Math.round((fresh / fetched.length) * 100)}%** 的项目在 90 天内有过提交，${archivedCount} 个已归档（🪦），${autoCount} 条由脚本自动收录（🆕）
+
+### 分区分布
+
+${catRows}
+
+### Star 阶梯分布
+
+${tierRows}
+
+### 十大热门
+
+${topRows}
+
+### 更新活跃度
+
+${bucketRows}
+`;
+};
+
 const sections = (lang) =>
   catalog.categories
     .filter((c) => sorted.some((p) => p.cat === c.key))
@@ -217,9 +276,9 @@ ${t.stats.map((s) => `- ${s}`).join('\n')}
 
 ## ${t.tocTitle}
 
-${toc(lang)}
+${lang === 'zh' ? `- [📈 数据统计](#${slug('📈 数据统计')})\n` : ''}${toc(lang)}
 
-${sections(lang)}
+${lang === 'zh' ? `${statsZh()}\n` : ''}${sections(lang)}
 
 ## ${t.criteriaTitle}
 

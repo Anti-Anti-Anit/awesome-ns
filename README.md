@@ -3,12 +3,12 @@
 **English** · [简体中文](README.zh-CN.md)
 
 ![Projects](https://img.shields.io/badge/projects-372-brightgreen)
-![Stars](https://img.shields.io/badge/stars-192983-yellow)
+![Stars](https://img.shields.io/badge/stars-192985-yellow)
 ![Updated](https://img.shields.io/badge/updated-2026-11-02-blue)
 
 > Every GitHub project related to the Nintendo Switch and Switch 2 with **more than 30 stars** — custom firmware, exploits, emulators, homebrew, dumping and packing tools, cheats, Amiibo, controllers, hardware mods and streaming.
 
-- **372** projects · **192,983** stars in total
+- **372** projects · **192,985** stars in total
 - Data synced on 2026-11-02 · 15 archived repositories (🪦) · 199 auto-collected entries (🆕)
 - Sorted by stars; new repositories are harvested and classified, and star counts are refreshed, every 24 hours by GitHub Actions
 
@@ -127,7 +127,7 @@ Running Switch games on PC, Android and iOS, including forks and installers.
 
 | Project | Star | Description |
 | :--- | ---: | :--- |
-| [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) | 2,885 | Play your own Switch games on iPhone and iPad |
+| [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) | 2,886 | Play your own Switch games on iPhone and iPad |
 | [strato-emu/strato](https://github.com/strato-emu/strato) | 2,352 | Run Switch homebrew and games on Android |
 | [V380-Ori/Astris.Binaries](https://github.com/V380-Ori/Astris.Binaries) | 1,511 | Ryujinx-based Astris emulator binaries |
 | [xerpi/vita2hos](https://github.com/xerpi/vita2hos) | 1,254 | PlayStation Vita to Horizon OS translation layer |
@@ -247,7 +247,7 @@ Parse, compress, install and back up NSP, NSZ and XCI files.
 | [Root-MtX/Nro2Nsp](https://github.com/Root-MtX/Nro2Nsp) | 290 | Wrap homebrew NROs into installable NSPs |
 | [nozwock/yanu](https://github.com/nozwock/yanu) 🆕 | 268 | Yet Another NSP Updater for Skyline |
 | [wetor/ONScripter-jh-Switch](https://github.com/wetor/ONScripter-jh-Switch) 🆕 | 221 | ONScripter-jh for Nintendo Switch |
-| [smarkyie/NSP-Box](https://github.com/smarkyie/NSP-Box) | 216 | Experimental Switch 2 game packager |
+| [smarkyie/NSP-Box](https://github.com/smarkyie/NSP-Box) | 217 | Experimental Switch 2 game packager |
 | [rajkosto/biskeydump](https://github.com/rajkosto/biskeydump) 🆕 | 130 | fusee payload that dumps your BIS keys |
 | [Destiny1984/XCI-Cutter](https://github.com/Destiny1984/XCI-Cutter) 🪦 | 129 | Trim unused space from XCI dumps (archived) |
 | [ivaano/NsxLibraryManager](https://github.com/ivaano/NsxLibraryManager) | 109 | Another library manager for NSP and NSZ files |

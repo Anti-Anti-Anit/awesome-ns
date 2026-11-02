@@ -3,17 +3,18 @@
 [English](README.md) · **简体中文**
 
 ![Projects](https://img.shields.io/badge/projects-372-brightgreen)
-![Stars](https://img.shields.io/badge/stars-192983-yellow)
+![Stars](https://img.shields.io/badge/stars-192985-yellow)
 ![Updated](https://img.shields.io/badge/updated-2026-11-02-blue)
 
 > 收录 GitHub 上所有 **star 数 > 30** 的 Nintendo Switch / Switch 2 相关项目，覆盖自制固件、漏洞破解、模拟器、homebrew、转储打包工具、金手指、Amiibo、手柄、硬件改造与串流生态。
 
-- 共 **372** 个项目，合计 **192,983** star
+- 共 **372** 个项目，合计 **192,985** star
 - 数据同步于 2026-11-02，其中 15 个仓库已归档（🪦），199 条由脚本自动收录（🆕）
 - 表格按 star 数排序；GitHub Actions 每 24 小时自动采集新仓库、分类并刷新 star 数
 
 ## 目录
 
+- [📈 数据统计](#-数据统计)
 - [🧬 自制固件与引导链](#-自制固件与引导链)
 - [🔓 漏洞与破解](#-漏洞与破解)
 - [🆕 Switch 2 专区](#-switch-2-专区)
@@ -31,6 +32,67 @@
 - [📺 原生应用与商店](#-原生应用与商店)
 - [🛠️ 开发库与文档](#-开发库与文档)
 - [📚 教程与资料](#-教程与资料)
+
+## 📈 数据统计
+
+- **372** 个项目 · 合计 **192,985** star · 中位数 **135** star
+- **37%** 的项目在 90 天内有过提交，15 个已归档（🪦），199 条由脚本自动收录（🆕）
+
+### 分区分布
+
+| 分区 | 项目数 | 占比 |
+| :--- | ---: | :--- |
+| 🎛️ 手柄与输入 | 51 | ██████████████████ 14% |
+| 🧿 Amiibo 与 NFC | 35 | ████████████ 9% |
+| 🕹️ Switch 上的移植与重编译 | 34 | ████████████ 9% |
+| 📦 转储、打包与文件系统 | 34 | ████████████ 9% |
+| 🎮 PC / 移动端模拟器 | 30 | ███████████ 8% |
+| 🧬 自制固件与引导链 | 28 | ██████████ 8% |
+| 🔩 硬件、单片机与维修 | 23 | ████████ 6% |
+| 🆕 Switch 2 专区 | 21 | ███████ 6% |
+| 🧩 sysmodule、覆盖层与存档 | 21 | ███████ 6% |
+| 🔓 漏洞与破解 | 19 | ███████ 5% |
+| 📺 原生应用与商店 | 14 | █████ 4% |
+| 🧪 金手指、60FPS 与补丁 | 13 | █████ 3% |
+| 🎨 MOD 与反编译 | 13 | █████ 3% |
+| 🌐 联机与账号 | 11 | ████ 3% |
+| 📡 串流与远程 | 9 | ███ 2% |
+| 🛠️ 开发库与文档 | 9 | ███ 2% |
+| 📚 教程与资料 | 7 | ██ 2% |
+
+### Star 阶梯分布
+
+| Star 区间 | 项目数 | 分布 |
+| :--- | ---: | :--- |
+| ≥ 5,000 | 3 | █ 1% |
+| 1,000 – 4,999 | 49 | ██████ 13% |
+| 300 – 999 | 56 | ███████ 15% |
+| 100 – 299 | 117 | ██████████████ 31% |
+| 31 – 99 | 147 | ██████████████████ 40% |
+
+### 十大热门
+
+| 热门项目 | Star | 相对热度 |
+| :--- | ---: | :--- |
+| [Atmosphere-NX/Atmosphere](https://github.com/Atmosphere-NX/Atmosphere) | 20,274 | ██████████████████ |
+| [CTCaer/hekate](https://github.com/CTCaer/hekate) | 8,948 | ████████ |
+| [xfangfang/wiliwili](https://github.com/xfangfang/wiliwili) | 5,643 | █████ |
+| [THZoria/NX_Firmware](https://github.com/THZoria/NX_Firmware) | 4,876 | ████ |
+| [Davidobot/BetterJoy](https://github.com/Davidobot/BetterJoy) | 4,810 | ████ |
+| [dekuNukem/Nintendo_Switch_Reverse_Engineering](https://github.com/dekuNukem/Nintendo_Switch_Reverse_Engineering) | 3,802 | ███ |
+| [Gioman101/FlipperAmiibo](https://github.com/Gioman101/FlipperAmiibo) | 3,648 | ███ |
+| [ndeadly/MissionControl](https://github.com/ndeadly/MissionControl) | 3,601 | ███ |
+| [HiddenRamblings/TagMo](https://github.com/HiddenRamblings/TagMo) | 3,222 | ███ |
+| [BernardoGiordano/Checkpoint](https://github.com/BernardoGiordano/Checkpoint) | 3,118 | ███ |
+
+### 更新活跃度
+
+| 最近推送 | 项目数 | 分布 |
+| :--- | ---: | :--- |
+| 30 天内 | 97 | ██████████ 26% |
+| 31 – 90 天 | 42 | ████ 11% |
+| 91 – 365 天 | 54 | █████ 15% |
+| 一年以上 | 179 | ██████████████████ 48% |
 
 ### 🧬 自制固件与引导链
 
@@ -127,7 +189,7 @@ Fusée Gelée、载荷注入器、WebKit 工具包与 Switch 2 的 ns2jb 类漏�
 
 | 项目 | Star | 说明 |
 | :--- | ---: | :--- |
-| [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) | 2,885 | 一键把自有 Switch 游戏跑在 iPhone / iPad 上 |
+| [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) | 2,886 | 一键把自有 Switch 游戏跑在 iPhone / iPad 上 |
 | [strato-emu/strato](https://github.com/strato-emu/strato) | 2,352 | 在 Android 设备上运行 Switch 游戏 |
 | [V380-Ori/Astris.Binaries](https://github.com/V380-Ori/Astris.Binaries) | 1,511 | 基于 Ryujinx 的 Astris 模拟器发行版 |
 | [xerpi/vita2hos](https://github.com/xerpi/vita2hos) | 1,254 | PS Vita 到 Horizon OS 的转译层 |
@@ -247,7 +309,7 @@ NSP / NSZ / XCI 的解析、压缩、安装与 NAND 管理。
 | [Root-MtX/Nro2Nsp](https://github.com/Root-MtX/Nro2Nsp) | 290 | 把 homebrew NRO 打包成 NSP |
 | [nozwock/yanu](https://github.com/nozwock/yanu) 🆕 | 268 | Skyline 模拟器的 NSP 更新工具 |
 | [wetor/ONScripter-jh-Switch](https://github.com/wetor/ONScripter-jh-Switch) 🆕 | 221 | ONScripter-jh 视觉小说引擎的 Switch 移植 |
-| [smarkyie/NSP-Box](https://github.com/smarkyie/NSP-Box) | 216 | 实验性的 Switch 2 游戏包制作工具 |
+| [smarkyie/NSP-Box](https://github.com/smarkyie/NSP-Box) | 217 | 实验性的 Switch 2 游戏包制作工具 |
 | [rajkosto/biskeydump](https://github.com/rajkosto/biskeydump) 🆕 | 130 | 导出 BIS 密钥的 fusee payload |
 | [Destiny1984/XCI-Cutter](https://github.com/Destiny1984/XCI-Cutter) 🪦 | 129 | 裁掉 XCI 转储里的未用空间（已归档） |
 | [ivaano/NsxLibraryManager](https://github.com/ivaano/NsxLibraryManager) | 109 | NSP / NSZ 游戏库管理工具 |
