@@ -3,12 +3,12 @@
 [English](README.md) · **简体中文**
 
 ![Projects](https://img.shields.io/badge/projects-305-brightgreen)
-![Stars](https://img.shields.io/badge/stars-186171-yellow)
+![Stars](https://img.shields.io/badge/stars-186173-yellow)
 ![Updated](https://img.shields.io/badge/updated-2026-11-02-blue)
 
 > 收录 GitHub 上所有 **star 数 > 30** 的 Nintendo Switch / Switch 2 相关项目，覆盖自制固件、漏洞破解、模拟器、homebrew、转储打包工具、金手指、Amiibo、手柄与串流生态。
 
-- 共 **305** 个项目，合计 **186,171** star
+- 共 **305** 个项目，合计 **186,173** star
 - 数据同步于 2026-11-02，其中 15 个仓库已归档（🪦），132 条由脚本自动收录（🆕）
 - 表格按 star 数排序；GitHub Actions 每 24 小时自动采集新仓库、分类并刷新 star 数
 
@@ -46,24 +46,24 @@ Atmosphere、hekate、Homebrew Launcher 以及整合包与固件工具。
 | [HamletDuFromage/aio-switch-updater](https://github.com/HamletDuFromage/aio-switch-updater) | 1,615 | 在主机上一键更新 CFW、金手指与固件 |
 | [switchbrew/nx-hbmenu](https://github.com/switchbrew/nx-hbmenu) | 1,407 | 官方 Homebrew 启动菜单 |
 | [NaGaa95/sphaira](https://github.com/NaGaa95/sphaira) | 919 | 界面更现代的第三方 homebrew 启动器 |
-| [rashevskyv/4IFIR](https://github.com/rashevskyv/4IFIR) 🆕 | 498 | Guide for using 4IFIR - ultimate CFW for overlocking Nintendo Switch |
-| [CatcherITGF/NX-Venom](https://github.com/CatcherITGF/NX-Venom) 🆕 | 427 | The ultimate all-in-one bundle for overclocking Nintendo Switch devices running Atmosphere CFW |
+| [rashevskyv/4IFIR](https://github.com/rashevskyv/4IFIR) 🆕 | 498 | 4IFIR 超频 CFW 的使用教程 |
+| [CatcherITGF/NX-Venom](https://github.com/CatcherITGF/NX-Venom) 🆕 | 427 | Atmosphere 主机的超频一体整合包 |
 | [switchbrew/nx-hbloader](https://github.com/switchbrew/nx-hbloader) | 416 | 负责加载 NRO 程序的宿主进程 |
-| [hanai3Bi/Switch-OC-Suite](https://github.com/hanai3Bi/Switch-OC-Suite) 🆕 | 359 | Overclocking suite for Nintendo Switch devices running Atmosphere CFW |
+| [hanai3Bi/Switch-OC-Suite](https://github.com/hanai3Bi/Switch-OC-Suite) 🆕 | 359 | Atmosphere 主机的超频套件 |
 | [Switch-Bros/Switch-Firmware](https://github.com/Switch-Bros/Switch-Firmware) | 234 | 另一份系统固件镜像存档 |
-| [mologie/nxboot](https://github.com/mologie/nxboot) 🆕 | 197 | NXBoot is a Tegra (Nintendo Switch) payload injector for iOS and macOS devices. |
-| [vncsmnl/GNX](https://github.com/vncsmnl/GNX) 🆕 | 176 | 🎮 Brazilian All-in-One CFW package for the Nintendo Switch. |
-| [Atmosphere-NX/Atmosphere-libs](https://github.com/Atmosphere-NX/Atmosphere-libs) 🆕 | 173 | A collection of C++ libraries for development of system modules for the Nintendo Switch. |
+| [mologie/nxboot](https://github.com/mologie/nxboot) 🆕 | 197 | 用 iOS / macOS 设备注入 Switch payload 的 Tegra 工具 |
+| [vncsmnl/GNX](https://github.com/vncsmnl/GNX) 🆕 | 176 | 巴西社区制作的一体化 CFW 整合包 |
+| [Atmosphere-NX/Atmosphere-libs](https://github.com/Atmosphere-NX/Atmosphere-libs) 🆕 | 173 | 开发 Switch sysmodule 用的 C++ 库集合 |
 | [shadowninja108/exlaunch](https://github.com/shadowninja108/exlaunch) | 168 | 向游戏进程注入 C/C++ 代码的框架 |
 | [AfterHrs/prodkeys](https://github.com/AfterHrs/prodkeys) | 153 | 各固件版本的 prod.keys 收集 |
-| [prayerie/CrystalRCM](https://github.com/prayerie/CrystalRCM) 🆕 | 130 | Native macOS Nintendo Switch payload launcher GUI which requires no dependencies |
+| [prayerie/CrystalRCM](https://github.com/prayerie/CrystalRCM) 🆕 | 130 | macOS 原生零依赖的 payload 注入图形界面 |
 | [rajkosto/ChoiDujour](https://github.com/rajkosto/ChoiDujour) | 125 | 把官方固件更新包转成可安装镜像 |
 | [blawar/goldbricks](https://github.com/blawar/goldbricks) | 114 | Goldleaf 的社区延续分支 |
-| [CaramelDunes/prodinfo_gen](https://github.com/CaramelDunes/prodinfo_gen) 🆕 | 94 | A Nintendo Switch payload that can generate minimal, console-unique, PRODINFO files. |
-| [fraxalotl/SwitchScript](https://github.com/fraxalotl/SwitchScript) 🆕 | 66 | A script to download the latest Hekate/Nyx, Atmosphere, and SigPatches, and set the correct .ini's and payloads etc. |
+| [CaramelDunes/prodinfo_gen](https://github.com/CaramelDunes/prodinfo_gen) 🆕 | 94 | 生成最小化、主机唯一 PRODINFO 文件的 payload |
+| [fraxalotl/SwitchScript](https://github.com/fraxalotl/SwitchScript) 🆕 | 66 | 自动拉取最新 Hekate/Nyx、Atmosphere 与签名补丁并配好 ini 的脚本 |
 | [Atmosphere-NX/hac2l](https://github.com/Atmosphere-NX/hac2l) | 58 | hactool 的新一代重写版本 |
-| [mlemiam/Vanillatmosphere](https://github.com/mlemiam/Vanillatmosphere) 🆕 | 42 | A truly atmosphere cfw vanilla pack for the Nintendo switch  |
-| [kingkundo/super-payload-launcher](https://github.com/kingkundo/super-payload-launcher) 🆕 | 34 | A new, pretty, simple, cross-platform GUI-based tool for injecting payloads onto your Switch to boot into Atmosphere, Hekate, Android etc! Available for Windows, MacOS and Linux. |
+| [mlemiam/Vanillatmosphere](https://github.com/mlemiam/Vanillatmosphere) 🆕 | 42 | 不加改动的纯净 Atmosphere CFW 整合包 |
+| [kingkundo/super-payload-launcher](https://github.com/kingkundo/super-payload-launcher) 🆕 | 34 | 跨平台 GUI payload 注入器，可引导 Atmosphere / Hekate / 安卓 |
 
 ### 🔓 漏洞与破解
 
@@ -76,17 +76,17 @@ Fusée Gelée、载荷注入器、WebKit 工具包与 Switch 2 的 ns2jb 类漏�
 | [reswitched/pegaswitch](https://github.com/reswitched/pegaswitch) 🪦 | 938 | 早期 WebKit 漏洞利用工具包（已归档） |
 | [DavidBuchanan314/NXLoader](https://github.com/DavidBuchanan314/NXLoader) | 561 | 从原生 Android 触发 Fusée 的漏洞利用 App |
 | [Ginurx/fusee_gelee_explained_in_chinese](https://github.com/Ginurx/fusee_gelee_explained_in_chinese) | 222 | Fusée Gelée 漏洞原理中文详解 |
-| [LiveOverflow/lo_nintendoswitch](https://github.com/LiveOverflow/lo_nintendoswitch) 🆕 | 212 | Some of my PoC stuff for the Nintendo Switch |
+| [LiveOverflow/lo_nintendoswitch](https://github.com/LiveOverflow/lo_nintendoswitch) 🆕 | 212 | LiveOverflow 的 Switch 漏洞 PoC 与配套代码 |
 | [atlas44/web-fusee-launcher](https://github.com/atlas44/web-fusee-launcher) | 179 | 浏览器里直接发送 Fusée 载荷 |
 | [rajkosto/TegraRcmSmash](https://github.com/rajkosto/TegraRcmSmash) | 163 | fusee-launcher 的 C++ 重实现 |
 | [nh-server/fusee-interfacee-tk](https://github.com/nh-server/fusee-interfacee-tk) 🪦 | 148 | macOS 上的载荷注入工具（已归档） |
 | [DialingSpoon527/seedsow-lua-editor](https://github.com/DialingSpoon527/seedsow-lua-editor) | 143 | seedsow 演示漏洞的 Lua 导出与编辑器 |
-| [rajkosto/memloader](https://github.com/rajkosto/memloader) 🆕 | 123 | fusee payload that loads payloads from microsd/USB and boots them on the AArch64 CPU of the Nintendo Switch |
+| [rajkosto/memloader](https://github.com/rajkosto/memloader) 🆕 | 123 | 从 microSD / USB 读取并引导后续 payload 的 fusee |
 | [DavidBuchanan314/fusee-nano](https://github.com/DavidBuchanan314/fusee-nano) | 98 | 极简 Fusée 重实现，可跑在便宜路由器上 |
 | [mhzsajan/ns2jb](https://github.com/mhzsajan/ns2jb) | 83 | Switch 2 文件系统越狱 ns2jb 的重制版 |
 | [DavidBuchanan314/fusee-lede](https://github.com/DavidBuchanan314/fusee-lede) | 55 | 把廉价路由器改造成 Fusée 载荷注入器 |
-| [atlas44/sam-fusee-launcher](https://github.com/atlas44/sam-fusee-launcher) 🆕 | 54 | Fusee Launcher for the SparkFun SAMD21 breakout boards |
-| [rajkosto/briccmii](https://github.com/rajkosto/briccmii) 🆕 | 50 | fusee payload that corrupts (or fixes) the first byte of every BCT's pubkey in BOOT0 of a Nintendo Switch. |
+| [atlas44/sam-fusee-launcher](https://github.com/atlas44/sam-fusee-launcher) 🆕 | 54 | 跑在 SparkFun SAMD21 开发板上的 fusee 注入器 |
+| [rajkosto/briccmii](https://github.com/rajkosto/briccmii) 🆕 | 50 | 破坏（或修复）BOOT0 中各 BCT 公钥首字节的 fusee payload |
 | [cpypwn/elf2jb](https://github.com/cpypwn/elf2jb) | 38 | 在已越狱 PS5 上运行 ns2jb 宿主 |
 | [NX2-Homebrew-Research/nx2-jailbreak-bootstrapper](https://github.com/NX2-Homebrew-Research/nx2-jailbreak-bootstrapper) | 35 | Switch 2 23.0.1 的 USB-C 越狱引导工具 |
 
@@ -99,22 +99,22 @@ Fusée Gelée、载荷注入器、WebKit 工具包与 Switch 2 的 ns2jb 类漏�
 | [Djihads80/Eglantine](https://github.com/Djihads80/Eglantine) | 2,147 | 极早期的 Switch 2 模拟器 |
 | [0xNikilite/oboromi](https://github.com/0xNikilite/oboromi) | 1,403 | Switch 2 模拟器概念验证 |
 | [pound-emu/pound](https://github.com/pound-emu/pound) | 1,235 | 同时面向 Switch 1 与 2 的开源模拟器 |
-| [misshexa66/OunceCake](https://github.com/misshexa66/OunceCake) 🆕 | 564 | Tool to dump unencrypted romFS and exeFS for Switch 2 games |
+| [misshexa66/OunceCake](https://github.com/misshexa66/OunceCake) 🆕 | 564 | 导出 Switch 2 游戏未加密 romFS / exeFS 的工具 |
 | [NVNTLabs/switch2-SDEX2M2](https://github.com/NVNTLabs/switch2-SDEX2M2) | 537 | Micro SD Express 转 M.2 NVMe 的扩展板 |
 | [8borane8/s2pipe](https://github.com/8borane8/s2pipe) | 120 | 家里自托管的 Switch 2 云游戏方案 |
 | [shuffle2/nx2elf](https://github.com/shuffle2/nx2elf) | 115 | 把 Switch 2 可执行文件转换成 ELF |
 | [a55uka/nup](https://github.com/a55uka/nup) | 114 | 未加密 NX 二进制容器的 clean-room 格式 |
-| [heydemoura/EglantinePS5](https://github.com/heydemoura/EglantinePS5) 🆕 | 103 | VERY experimental Nintendo Switch 2 emulator port for PS5 |
+| [heydemoura/EglantinePS5](https://github.com/heydemoura/EglantinePS5) 🆕 | 103 | Eglantine Switch 2 模拟器的 PS5 移植 |
 | [OZORDI/JoyCon2Mac](https://github.com/OZORDI/JoyCon2Mac) | 88 | 在 macOS 上驱动 Joy-Con 2 |
 | [JoeGeC/joycon2android](https://github.com/JoeGeC/joycon2android) | 66 | 在 Android 上全局使用 Joy-Con 2 |
 | [dougchansan/ns2-savekit](https://github.com/dougchansan/ns2-savekit) | 59 | 通过 ns2jb 会话读写 Switch 2 存档并注入 Lua |
 | [Nohzockt/Switch2-Controllers](https://github.com/Nohzockt/Switch2-Controllers) | 53 | Switch 2 手柄小工具与图形界面合集 |
 | [alula/beetool](https://github.com/alula/beetool) | 47 | 支持 Switch 2（Ounce）格式的 hactool |
-| [PHENGOX/Instaurix](https://github.com/PHENGOX/Instaurix) 🆕 | 47 | Experimental C++20 emulator targeting the Nintendo Switch 2. ARM64 interpreter, ELF/NRO loading, and HLE system services are under development. No games are currently compatible. |
+| [PHENGOX/Instaurix](https://github.com/PHENGOX/Instaurix) 🆕 | 47 | 实验性 C++20 Switch 2 模拟器：ARM64 解释器、ELF/NRO 加载与 HLE 服务开发中，尚不能运行游戏 |
 | [murphyjt/wavebird](https://github.com/murphyjt/wavebird) | 42 | macOS 的 Switch 2 手柄桥接工具 |
-| [Jmesmykil/switch2-captive-portal-research](https://github.com/Jmesmykil/switch2-captive-portal-research) 🆕 | 38 | Local captive portal and browser research bench for reproducible Switch 2 observations |
-| [mlstr0m/switch2bridge-macos](https://github.com/mlstr0m/switch2bridge-macos) 🆕 | 36 | Bluetooth bridge for the Nintendo Switch 2 Pro Controller on macOS. |
-| [Stewared/MiiJS](https://github.com/Stewared/MiiJS) 🆕 | 33 | MiiJS is a comprehensive JavaScript library for reading, writing, converting, and rendering Nintendo Mii data. Supports Wii, DS, 3DS, Wii U, Switch, Switch 2, Amiibo, Tomodachi Life, Miitomo, QR Codes, Studio Codes, Special Miis, and virtually every known Mii format. Powering https://infinimii.com |
+| [Jmesmykil/switch2-captive-portal-research](https://github.com/Jmesmykil/switch2-captive-portal-research) 🆕 | 38 | Switch 2 本地门户与浏览器行为的可复现研究实验台 |
+| [mlstr0m/switch2bridge-macos](https://github.com/mlstr0m/switch2bridge-macos) 🆕 | 36 | macOS 上的 Switch 2 Pro 手柄蓝牙桥接 |
+| [Stewared/MiiJS](https://github.com/Stewared/MiiJS) 🆕 | 33 | 读写、转换与渲染任天堂 Mii 数据的 JS 库，覆盖 Switch 2、Amiibo、二维码等格式 |
 
 ### 🎮 PC / 移动端模拟器
 
@@ -122,33 +122,33 @@ Fusée Gelée、载荷注入器、WebKit 工具包与 Switch 2 的 ns2jb 类漏�
 
 | 项目 | Star | 说明 |
 | :--- | ---: | :--- |
-| [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) | 2,839 | 一键把自有 Switch 游戏跑在 iPhone / iPad 上 |
+| [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) | 2,840 | 一键把自有 Switch 游戏跑在 iPhone / iPad 上 |
 | [strato-emu/strato](https://github.com/strato-emu/strato) | 2,352 | 在 Android 设备上运行 Switch 游戏 |
 | [V380-Ori/Astris.Binaries](https://github.com/V380-Ori/Astris.Binaries) | 1,509 | 基于 Ryujinx 的 Astris 模拟器发行版 |
 | [xerpi/vita2hos](https://github.com/xerpi/vita2hos) | 1,254 | PS Vita 到 Horizon OS 的转译层 |
-| [shirai91/nx2android](https://github.com/shirai91/nx2android) 🆕 | 607 | A compatibility layer for porting Switch games to Android, one game at a time |
-| [SamoZ256/hydra](https://github.com/SamoZ256/hydra) 🆕 | 474 | A Nintendo Switch emulator for macOS |
-| [mamcjr/BOTWRecompAndroid](https://github.com/mamcjr/BOTWRecompAndroid) 🆕 | 467 | Static recompilation of The Legend of Zelda: Breath of the Wild (Switch 1.0.0 / 1.6.0 / 1.8.2) for Android - no game files included |
-| [new-coke/strikers](https://github.com/new-coke/strikers) 🆕 | 376 | Super Mario Strikers for PC, Mac, Linux & Nintendo Switch. Ported from decompiled code. Not a recompilation. |
+| [shirai91/nx2android](https://github.com/shirai91/nx2android) 🆕 | 607 | 把 Switch 游戏移植到安卓的兼容层 |
+| [SamoZ256/hydra](https://github.com/SamoZ256/hydra) 🆕 | 474 | 面向 macOS 的 Switch 模拟器 |
+| [mamcjr/BOTWRecompAndroid](https://github.com/mamcjr/BOTWRecompAndroid) 🆕 | 467 | 《塞尔达传说：旷野之息》1.0.0 / 1.6.0 / 1.8.2 静态重编译到安卓（不含游戏文件） |
+| [new-coke/strikers](https://github.com/new-coke/strikers) 🆕 | 376 | 《超级马里奥竞技足球》基于反编译代码移植（非重编译），支持 PC / Mac / Linux / Switch |
 | [amakvana/EzYuzu](https://github.com/amakvana/EzYuzu) | 305 | yuzu 独立版的便携更新器 |
 | [Ghael-V/Lemon-Project](https://github.com/Ghael-V/Lemon-Project) | 285 | 面向 Adreno GPU 的 Android 专用模拟器 |
 | [kentjhall/mizu](https://github.com/kentjhall/mizu) | 234 | 在 Horizon Linux 上跑应用的 GPU 与加载服务 |
 | [sinscove/Yuzu-Updater](https://github.com/sinscove/Yuzu-Updater) 🪦 | 206 | yuzu 早期访问版更新器（已归档） |
 | [vricosti/ruzu-emu](https://github.com/vricosti/ruzu-emu) | 198 | 用 Rust 从 yuzu / eden 移植的模拟器 |
-| [RKX1209/nsemu](https://github.com/RKX1209/nsemu) 🆕 | 197 | Experimental Nintendo Switch emulator |
-| [nullstalgia/UARTSwitchCon](https://github.com/nullstalgia/UARTSwitchCon) 🆕 | 179 | ESP32 and Arduino (AVR) compatible, UART controlled Nintendo Switch controller emulators. |
-| [bgyss/SwitchRecomp](https://github.com/bgyss/SwitchRecomp) 🆕 | 129 | Preservation-focused static recompilation research for Nintendo Switch. |
+| [RKX1209/nsemu](https://github.com/RKX1209/nsemu) 🆕 | 197 | 实验性 Switch 模拟器 |
+| [nullstalgia/UARTSwitchCon](https://github.com/nullstalgia/UARTSwitchCon) 🆕 | 179 | ESP32 / AVR 单片机通过 UART 模拟 Switch 手柄 |
+| [bgyss/SwitchRecomp](https://github.com/bgyss/SwitchRecomp) 🆕 | 129 | 以保存存量为目的的 Switch 静态重编译研究 |
 | [MostlyWhat/128Bit-Yuzu-Installer](https://github.com/MostlyWhat/128Bit-Yuzu-Installer) 🪦 | 112 | yuzu 早期访问版安装器（已归档） |
 | [Glumboi/GlumSak](https://github.com/Glumboi/GlumSak) 🪦 | 109 | 为 yuzu / Ryujinx 配置着色器的工具（已归档） |
 | [chiyuki0325/RyujinxCN](https://github.com/chiyuki0325/RyujinxCN) | 103 | Ryujinx GTK 版简体中文汉化补丁 |
-| [noumidev/Nozomi](https://github.com/noumidev/Nozomi) 🆕 | 98 | Experimental HLE Switch emulator |
+| [noumidev/Nozomi](https://github.com/noumidev/Nozomi) 🆕 | 98 | 实验性的 HLE Switch 模拟器 |
 | [HimDek/yuzu-Early-Access-Launcher](https://github.com/HimDek/yuzu-Early-Access-Launcher) | 90 | 下载 yuzu 早期访问版与 prod.keys 的启动器 |
-| [Cor3Duo/kirikae](https://github.com/Cor3Duo/kirikae) 🆕 | 83 | Static recompiler that turns Nintendo Switch executables into native PC programs, written in Rust. |
+| [Cor3Duo/kirikae](https://github.com/Cor3Duo/kirikae) 🆕 | 83 | 用 Rust 写的静态重编译器，把 Switch 可执行文件转成 PC 原生程序 |
 | [edisionnano/Pine-jinx](https://github.com/edisionnano/Pine-jinx) | 60 | Linux 上的本地 Ryujinx 安装器 |
-| [JDHatten/Switch-Save-Game-Transfer](https://github.com/JDHatten/Switch-Save-Game-Transfer) 🆕 | 59 | This script will allow you to easily transfer your game save files between Ryujinx and Yuzu Switch emulators. |
+| [JDHatten/Switch-Save-Game-Transfer](https://github.com/JDHatten/Switch-Save-Game-Transfer) 🆕 | 59 | 在 Ryujinx 与 Yuzu 之间迁移游戏存档的脚本 |
 | [IamSanjid/RMB](https://github.com/IamSanjid/RMB) | 47 | Ryujinx 的鼠标平移插件 |
 | [zhuowei/ryujinx-ios](https://github.com/zhuowei/ryujinx-ios) | 46 | Ryujinx 移植到 Apple Silicon / iOS 的实验 |
-| [K4rian/docker-yuzu-room](https://github.com/K4rian/docker-yuzu-room) 🆕 | 46 | A Docker image for the yuzu dedicated multiplayer server based on Alpine Linux. |
+| [K4rian/docker-yuzu-room](https://github.com/K4rian/docker-yuzu-room) 🆕 | 46 | 基于 Alpine 的 Yuzu 专用联机服务器 Docker 镜像 |
 | [alechurri/nx-on-orbis](https://github.com/alechurri/nx-on-orbis) | 45 | 把 Eden 移植到已越狱 PS4 Pro |
 
 ### 🕹️ Switch 上的移植与重编译
@@ -160,7 +160,7 @@ Fusée Gelée、载荷注入器、WebKit 工具包与 Switch 2 的 ns2jb 类漏�
 | [ticohq/tico](https://github.com/ticohq/tico) | 1,428 | Switch 上首个手柄优先的模拟前端 |
 | [EasyRPG/Player](https://github.com/EasyRPG/Player) | 1,252 | RPG Maker 2000/2003 解释器，含 Switch 版 |
 | [lantus/devilution-nx](https://github.com/lantus/devilution-nx) | 890 | 《暗黑破坏神》Switch 原生移植 |
-| [StevensND/nfsmw-nx](https://github.com/StevensND/nfsmw-nx) 🆕 | 259 | A native Nintendo Switch port of Need For Speed Most Wanted 2005 (Xbox 360 Version) |
+| [StevensND/nfsmw-nx](https://github.com/StevensND/nfsmw-nx) 🆕 | 259 | 《极品飞车：最高通缉》（Xbox 360 版）的 Switch 原生移植 |
 | [antoxa2584x/nfsu2-sw](https://github.com/antoxa2584x/nfsu2-sw) | 188 | 《极品飞车：地下狂飙 2》Xbox 原版移植 |
 | [dougchansan/mk8-recomp](https://github.com/dougchansan/mk8-recomp) | 141 | 《马车 8》AArch64 代码静态重编译为 x86-64 |
 | [SirSamael/ppsspp-switch-community-build](https://github.com/SirSamael/ppsspp-switch-community-build) | 112 | 基于官方代码的现代 PPSSPP Switch 构建 |
@@ -183,7 +183,7 @@ Fusée Gelée、载荷注入器、WebKit 工具包与 Switch 2 的 ns2jb 类漏�
 | [cathery/sys-con](https://github.com/cathery/sys-con) | 1,114 | 支持第三方手柄的 sysmodule |
 | [joel16/NX-Shell](https://github.com/joel16/NX-Shell) | 1,076 | 多功能文件管理器 |
 | [Horizon-OC/Horizon-OC](https://github.com/Horizon-OC/Horizon-OC) | 265 | Atmosphere 下的开源超频工具 |
-| [WerWolv/libtesla](https://github.com/WerWolv/libtesla) 🆕 | 253 | The support library for Tesla overlays |
+| [WerWolv/libtesla](https://github.com/WerWolv/libtesla) 🆕 | 253 | Tesla 悬浮层的配套开发库 |
 | [n00mkrad/tesla-overlays-list](https://github.com/n00mkrad/tesla-overlays-list) | 231 | 所有 Tesla 覆盖层的集中索引 |
 | [jakibaki/sys-netcheat](https://github.com/jakibaki/sys-netcheat) | 227 | 开源金手指 / 内存修改引擎 |
 | [jakibaki/sys-ftpd](https://github.com/jakibaki/sys-ftpd) | 130 | 以 sysmodule 形式运行的 FTP 服务 |
@@ -192,9 +192,9 @@ Fusée Gelée、载荷注入器、WebKit 工具包与 Switch 2 的 ns2jb 类漏�
 | [jakibaki/hid-mitm](https://github.com/jakibaki/hid-mitm) | 105 | 劫持 hid 服务以支持第三方手柄 |
 | [Random06457/SwitchPresence](https://github.com/Random06457/SwitchPresence) | 85 | Discord 富在状态 sysmodule |
 | [J-D-K/PNGShot](https://github.com/J-D-K/PNGShot) | 80 | 把截图导出为 PNG 的 sysmodule |
-| [WerWolv/Tesla-Template](https://github.com/WerWolv/Tesla-Template) 🆕 | 51 | A template repository for Tesla Overlay Homebrews |
-| [yellows8/switch_sysmodule](https://github.com/yellows8/switch_sysmodule) 🆕 | 47 | Custom sysmodule for Nintendo Switch for native RPC. |
-| [nookingtons/network_mitm](https://github.com/nookingtons/network_mitm) 🆕 | 40 | Nintendo Switch Network mitm sysmodule |
+| [WerWolv/Tesla-Template](https://github.com/WerWolv/Tesla-Template) 🆕 | 51 | 新建 Tesla overlay 的模板仓库 |
+| [yellows8/switch_sysmodule](https://github.com/yellows8/switch_sysmodule) 🆕 | 47 | 实现原生 RPC 的自制 sysmodule 范例 |
+| [nookingtons/network_mitm](https://github.com/nookingtons/network_mitm) 🆕 | 40 | Switch 网络中间人抓包 sysmodule |
 
 ### 📦 转储、打包与文件系统
 
@@ -214,22 +214,22 @@ NSP / NSZ / XCI 的解析、压缩、安装与 NAND 管理。
 | [luketanti/CyberFoil](https://github.com/luketanti/CyberFoil) | 384 | 另一款 NSP / NSZ / XCI / XCZ 安装器 |
 | [blawar/tinleaf](https://github.com/blawar/tinleaf) | 304 | Awoo 安装器的分支版本 |
 | [Root-MtX/Nro2Nsp](https://github.com/Root-MtX/Nro2Nsp) | 290 | 把 homebrew NRO 打包成 NSP |
-| [nozwock/yanu](https://github.com/nozwock/yanu) 🆕 | 268 | Yet Another NSP Updater for Skyline |
-| [wetor/ONScripter-jh-Switch](https://github.com/wetor/ONScripter-jh-Switch) 🆕 | 221 | ONScripter-jh for Nintendo Switch |
-| [smarkyie/NSP-Box](https://github.com/smarkyie/NSP-Box) | 175 | 实验性的 Switch 2 游戏包制作工具 |
-| [sthetix/NANDFixPro](https://github.com/sthetix/NANDFixPro) 🆕 | 130 | A comprehensive GUI tool for Nintendo Switch NAND repair, designed to simplify complex recovery processes into a user-friendly, step-by-step interface. |
-| [rajkosto/biskeydump](https://github.com/rajkosto/biskeydump) 🆕 | 130 | fusee payload that dumps your BIS keys |
+| [nozwock/yanu](https://github.com/nozwock/yanu) 🆕 | 268 | Skyline 模拟器的 NSP 更新工具 |
+| [wetor/ONScripter-jh-Switch](https://github.com/wetor/ONScripter-jh-Switch) 🆕 | 221 | ONScripter-jh 视觉小说引擎的 Switch 移植 |
+| [smarkyie/NSP-Box](https://github.com/smarkyie/NSP-Box) | 176 | 实验性的 Switch 2 游戏包制作工具 |
+| [sthetix/NANDFixPro](https://github.com/sthetix/NANDFixPro) 🆕 | 130 | Switch NAND 修复的分步图形化工具 |
+| [rajkosto/biskeydump](https://github.com/rajkosto/biskeydump) 🆕 | 130 | 导出 BIS 密钥的 fusee payload |
 | [Destiny1984/XCI-Cutter](https://github.com/Destiny1984/XCI-Cutter) 🪦 | 129 | 裁掉 XCI 转储里的未用空间（已归档） |
-| [ignasurba/mmcblkNX](https://github.com/ignasurba/mmcblkNX) 🆕 | 119 | Hardware eMMC reader capable of reading Nintendo Switch boot0, boot1 and rawnand |
+| [ignasurba/mmcblkNX](https://github.com/ignasurba/mmcblkNX) 🆕 | 119 | 可读取 Switch boot0、boot1 与 rawNAND 的硬件 eMMC 读卡器 |
 | [ivaano/NsxLibraryManager](https://github.com/ivaano/NsxLibraryManager) | 109 | NSP / NSZ 游戏库管理工具 |
 | [vinicioslc/tinfoil-hat](https://github.com/vinicioslc/tinfoil-hat) | 100 | 用自建服务器分发 XCI / NSP / NSZ |
-| [nicoboss/nsZip](https://github.com/nicoboss/nsZip) 🆕 | 94 | nsZip is a tool to compress/decompress Nintendo Switch games using the here specified NSZ file format |
-| [duck-psycho/nsz-converter](https://github.com/duck-psycho/nsz-converter) 🆕 | 71 | Android application for converting(decompressing) NSZ files to NSP |
-| [FerasArabiat/SplitNSP-Swift-GUI](https://github.com/FerasArabiat/SplitNSP-Swift-GUI) 🆕 | 49 | MacOS Split Nintendo Switch NSP to FAT32 friendly sizes. |
-| [CNX17/NSP-Auto-Installer-Maker](https://github.com/CNX17/NSP-Auto-Installer-Maker) 🆕 | 38 | App to create a  Installer NSP with content like retroroms or Homebrews for Nintendo Switch |
-| [choss/java-xci-splitter](https://github.com/choss/java-xci-splitter) 🆕 | 34 | split, trim xci & nsp files for nintendo switch, written in java |
-| [micherwa/nsz-to-nsp](https://github.com/micherwa/nsz-to-nsp) 🆕 | 33 | 高效、可靠的 NSZ文件批量转换工具 |
-| [davFaithid/NSP-to-XCI-Converter](https://github.com/davFaithid/NSP-to-XCI-Converter) 🆕 | 31 | Converts NSP (Nintendo Switch Package) a.k.a. eShop games or DLC to XCI (NX Cartridge Image) Format |
+| [nicoboss/nsZip](https://github.com/nicoboss/nsZip) 🆕 | 94 | 按 NSZ 格式压缩 / 解压 Switch 游戏的工具 |
+| [duck-psycho/nsz-converter](https://github.com/duck-psycho/nsz-converter) 🆕 | 71 | 安卓端把 NSZ 解压回 NSP 的转换应用 |
+| [FerasArabiat/SplitNSP-Swift-GUI](https://github.com/FerasArabiat/SplitNSP-Swift-GUI) 🆕 | 49 | macOS 上把 NSP 拆成 FAT32 友好分卷的图形工具 |
+| [CNX17/NSP-Auto-Installer-Maker](https://github.com/CNX17/NSP-Auto-Installer-Maker) 🆕 | 38 | 把 ROM 或 homebrew 打包成自动安装 NSP 的工具 |
+| [choss/java-xci-splitter](https://github.com/choss/java-xci-splitter) 🆕 | 34 | Java 写的 XCI / NSP 拆分与裁剪工具 |
+| [micherwa/nsz-to-nsp](https://github.com/micherwa/nsz-to-nsp) 🆕 | 33 | 高效、可靠的 NSZ 文件批量转 NSP 工具 |
+| [davFaithid/NSP-to-XCI-Converter](https://github.com/davFaithid/NSP-to-XCI-Converter) 🆕 | 31 | 把 NSP（eShop 游戏 / DLC）转换成 XCI 卡带镜像 |
 
 ### 🧪 金手指、60FPS 与补丁
 
@@ -249,7 +249,7 @@ NSP / NSZ / XCI 的解析、压缩、安装与 NAND 管理。
 | [Arch9SK7/MyNXCheats](https://github.com/Arch9SK7/MyNXCheats) | 151 | Atmosphere 用金手指合集 |
 | [HamletDuFromage/switch-cheats-updater](https://github.com/HamletDuFromage/switch-cheats-updater) 🪦 | 147 | 主机端自动更新金手指文件（已归档） |
 | [tomvita/NXCheatCode](https://github.com/tomvita/NXCheatCode) | 107 | Switch 游戏金手指合集 |
-| [solleo1989/SwitchCheatCodeManager](https://github.com/solleo1989/SwitchCheatCodeManager) 🆕 | 40 | A Nintendo Switch Cheat Code Management Tool |
+| [solleo1989/SwitchCheatCodeManager](https://github.com/solleo1989/SwitchCheatCodeManager) 🆕 | 40 | Switch 金手指码管理工具 |
 
 ### 🎨 MOD 与反编译
 
@@ -259,14 +259,14 @@ MOD 框架、MOD 管理器与游戏反编译工程。
 | :--- | ---: | :--- |
 | [zeldaret/botw](https://github.com/zeldaret/botw) | 2,427 | 《旷野之息》1.5.0 反编译工程 |
 | [amakvana/SwitchEmuModDownloader](https://github.com/amakvana/SwitchEmuModDownloader) | 728 | 跨平台一键下载模拟器游戏 MOD |
-| [StevensND/switch-port-mods](https://github.com/StevensND/switch-port-mods) 🆕 | 632 | Nintendo Switch Mods for some games. Mainly made + focus on Switch Emulators. This is my main mods repository. However don't forget to check the UE repository too. |
+| [StevensND/switch-port-mods](https://github.com/StevensND/switch-port-mods) 🆕 | 632 | 一批 Switch 游戏 MOD 与移植，主要面向模拟器平台 |
 | [yuzu-mirror/yuzu-mod-archive](https://github.com/yuzu-mirror/yuzu-mod-archive) | 597 | yuzu 时代 MOD 的归档合集 |
 | [Raytwo/ARCropolis](https://github.com/Raytwo/ARCropolis) | 393 | 《大乱斗 终极版》MOD 框架 |
-| [TOM-BadEN/NX-Mod-Manager](https://github.com/TOM-BadEN/NX-Mod-Manager) 🆕 | 245 | Nintendo Switch Mod Manager |
+| [TOM-BadEN/NX-Mod-Manager](https://github.com/TOM-BadEN/NX-Mod-Manager) 🆕 | 245 | Switch MOD 管理器 |
 | [zaksabeast/CaptureSight](https://github.com/zaksabeast/CaptureSight) | 166 | 显示宝可梦游戏数据的 Tesla 覆盖层 |
 | [vasilvestre/totk-mod-manager-for-switch-emulators](https://github.com/vasilvestre/totk-mod-manager-for-switch-emulators) | 151 | 《王国之泪》MOD 管理器 |
 | [StevensND/ghidra-port-mods-guide](https://github.com/StevensND/ghidra-port-mods-guide) | 47 | 用 Ghidra / IDA 更新游戏 MOD 的指南 |
-| [pixelomer/Celeste-FMOD2](https://github.com/pixelomer/Celeste-FMOD2) 🆕 | 47 | Utilities for getting FMOD2 to work with Celeste's Linux build on the Nintendo Switch (and other devices as well) |
+| [pixelomer/Celeste-FMOD2](https://github.com/pixelomer/Celeste-FMOD2) 🆕 | 47 | 让《蔚蓝》Linux 版在 Switch 上跑通 FMOD2 的工具集 |
 
 ### 🧿 Amiibo 与 NFC
 
@@ -297,18 +297,18 @@ Amiibo 数据、写入工具、模拟器与 Flipper Zero 集成。
 | [Slluxx/AmiiboGenerator](https://github.com/Slluxx/AmiiboGenerator) 🪦 | 91 | 在主机上直接生成全部 Amiibo（已归档） |
 | [neverfa11ing/FlipperAmiibosNFC](https://github.com/neverfa11ing/FlipperAmiibosNFC) | 90 | 可直接用于模拟器的 .nfc 备份 |
 | [hax0kartik/amiibo-generator](https://github.com/hax0kartik/amiibo-generator) | 86 | 为 Wumiibo 生成 Amiibo 数据 |
-| [Xerxes3rd/Wifiibo](https://github.com/Xerxes3rd/Wifiibo) 🆕 | 74 | Application and supporting library to manage amiibos using an ESP8266 |
-| [arslan2012/CattleGrid](https://github.com/arslan2012/CattleGrid) 🆕 | 69 | CattleGrid, an app that makes amiibos using ntag215 on iPhones |
-| [nccgroup/proxmark3-amiimicyou](https://github.com/nccgroup/proxmark3-amiimicyou) 🆕 | 60 | Proxmark3 Amiibo simulator as shown at Recon Montreal 2018 |
-| [odwdinc/SSBU_Amiibo](https://github.com/odwdinc/SSBU_Amiibo) 🆕 | 55 | Just a start for the Amiibo editor  |
-| [DarkIrata/AmiiboSN-Changer](https://github.com/DarkIrata/AmiiboSN-Changer) 🆕 | 48 | Application to bulk change one or more (only gui) serial numbers of amiibos |
-| [codlab/amiibo](https://github.com/codlab/amiibo) 🆕 | 47 | AmiiManage, manage your amiibos |
-| [jozz024/smash-amiibo-editor](https://github.com/jozz024/smash-amiibo-editor) 🆕 | 44 | amiibo editor for Super Smash Bros. Ultimate |
-| [Gutierre0x80/FlipperAmiiboCollection](https://github.com/Gutierre0x80/FlipperAmiiboCollection) 🆕 | 44 | 900+ ready-to-use Amiibo NFC files for Flipper Zero, covering nearly the entire Nintendo Switch Amiibo catalog — cleaned, deduplicated, organized and NTAG215-fixed. |
-| [tobywf/pyamiibo](https://github.com/tobywf/pyamiibo) 🆕 | 42 | PyAmiibo is a library for manipulating Amiibo dumps. |
-| [EdwynZN/amiibo_network](https://github.com/EdwynZN/amiibo_network) 🆕 | 38 | Amiibo Network App  |
-| [Firefox2100/ami-tool](https://github.com/Firefox2100/ami-tool) 🆕 | 32 | An Amiibo toolkit app for Flipper Zero |
-| [kevinbrewster/TagWallet](https://github.com/kevinbrewster/TagWallet) 🆕 | 32 | TagWallet is an simple iOS app to manage MiFare NTAG215 NFC (e.g. Amiibo) tags. You can read tags, save the data dumps, and optionally write those data dumps to a new blank tag. |
+| [Xerxes3rd/Wifiibo](https://github.com/Xerxes3rd/Wifiibo) 🆕 | 74 | 用 ESP8266 管理 Amiibo 的应用与配套库 |
+| [arslan2012/CattleGrid](https://github.com/arslan2012/CattleGrid) 🆕 | 69 | 在 iPhone 上用 NTAG215 制作 Amiibo 的应用 |
+| [nccgroup/proxmark3-amiimicyou](https://github.com/nccgroup/proxmark3-amiimicyou) 🆕 | 60 | Proxmark3 的 Amiibo 模拟器（Recon Montreal 2018 演示） |
+| [odwdinc/SSBU_Amiibo](https://github.com/odwdinc/SSBU_Amiibo) 🆕 | 55 | 大乱斗 Amiibo 数据编辑器的起步实现 |
+| [DarkIrata/AmiiboSN-Changer](https://github.com/DarkIrata/AmiiboSN-Changer) 🆕 | 48 | 批量修改 Amiibo 序列号的工具（仅图形界面） |
+| [codlab/amiibo](https://github.com/codlab/amiibo) 🆕 | 47 | AmiiManage：管理自己的 Amiibo |
+| [jozz024/smash-amiibo-editor](https://github.com/jozz024/smash-amiibo-editor) 🆕 | 44 | 《任天堂明星大乱斗 特别版》Amiibo 编辑器 |
+| [Gutierre0x80/FlipperAmiiboCollection](https://github.com/Gutierre0x80/FlipperAmiiboCollection) 🆕 | 44 | 900+ 可直接写入 Flipper Zero 的 Amiibo NFC 文件，覆盖几乎全部 Switch Amiibo |
+| [tobywf/pyamiibo](https://github.com/tobywf/pyamiibo) 🆕 | 42 | 处理 Amiibo 转储文件的 Python 库 |
+| [EdwynZN/amiibo_network](https://github.com/EdwynZN/amiibo_network) 🆕 | 38 | 读取与写入 Amiibo 网络数据的应用 |
+| [Firefox2100/ami-tool](https://github.com/Firefox2100/ami-tool) 🆕 | 32 | Flipper Zero 上的 Amiibo 工具箱应用 |
+| [kevinbrewster/TagWallet](https://github.com/kevinbrewster/TagWallet) 🆕 | 32 | iOS 上读写 NTAG215（Amiibo）标签、保存与回写数据转储 |
 
 ### 🎛️ 手柄与输入
 
@@ -322,49 +322,49 @@ Joy-Con / Pro 手柄在 PC、手机上的驱动，以及手柄模拟与桥接。
 | [mart1nro/joycontrol](https://github.com/mart1nro/joycontrol) | 1,368 | 通过蓝牙把 PC 模拟成 Switch 手柄 |
 | [fossephate/JoyCon-Driver](https://github.com/fossephate/JoyCon-Driver) | 1,121 | 把 Joy-Con 与 Pro 手柄喂给 vJoy |
 | [Brikwerk/nxbt](https://github.com/Brikwerk/nxbt) | 1,043 | 通过网页、终端或宏控制主机 |
-| [JibbSmart/JoyShockMapper](https://github.com/JibbSmart/JoyShockMapper) 🆕 | 876 | A tool for PC gamers to play games with DualShock 4, DualSense, JoyCon, and Switch Pro Controllers. Gyro aiming, flick stick. |
-| [DanielOgorchock/joycond](https://github.com/DanielOgorchock/joycond) 🆕 | 543 | userspace daemon to combine joy-cons from the hid-nintendo kernel driver |
-| [TeamJCD/JoyConDroid](https://github.com/TeamJCD/JoyConDroid) 🆕 | 352 | **ROOT REQUIRED** Turn your Android device into a Controller for your Nintendo Switch |
-| [wchill/SwitchInputEmulator](https://github.com/wchill/SwitchInputEmulator) 🆕 | 318 | Nintendo Switch controller emulator that allows for serial input to control the Switch. Emulates a HORIPAD Wired Controller. |
-| [JibbSmart/JoyShockLibrary](https://github.com/JibbSmart/JoyShockLibrary) 🆕 | 317 | Read DualSense, DualShock 4, JoyCon, and Pro Controller input on PC -- compiled for Windows, but code should work on other platforms. |
-| [riking/joycon](https://github.com/riking/joycon) 🆕 | 297 | Joy-Con input driver for Linux |
-| [box2ai-robotics/joycon-robotics](https://github.com/box2ai-robotics/joycon-robotics) 🆕 | 256 | Joycon-Robotics: Low-Cost, Convenient Teleoperation for One- and Two-Arm Robots |
-| [DavidPagels/retro-pico-switch](https://github.com/DavidPagels/retro-pico-switch) 🆕 | 227 | Play Nintendo Switch Online N64 games using an Original N64 controller via a Raspberry Pi Pico! |
-| [xiyanxy/BetterJoy_CHS](https://github.com/xiyanxy/BetterJoy_CHS) 🆕 | 207 | 提供任天堂系列手柄与Cemu(搭配Cemuhook)、Citra、Dolphin、Yuzu等模拟器以及系统范围通用的XInput(DS4)支持，汉化定制版本 |
-| [suchipi/switch-joy-con](https://github.com/suchipi/switch-joy-con) 🆕 | 198 | Use Nintendo Switch Joy-Cons as input devices (Bluetooth) |
-| [tomayac/joy-con-webhid](https://github.com/tomayac/joy-con-webhid) 🆕 | 191 | Use the Nintendo Switch Joy-Cons via the WebHID API |
-| [tocoteron/joycon-python](https://github.com/tocoteron/joycon-python) 🆕 | 188 | driver for Joy-Con (Nintendo Switch) |
-| [magicien/JoyKeyMapper](https://github.com/magicien/JoyKeyMapper) 🆕 | 182 | Nintendo Joy-Con/ProController Key mapper for macOS |
-| [joaorb64/joycond-cemuhook](https://github.com/joaorb64/joycond-cemuhook) 🆕 | 177 | Support for cemuhook's UDP protocol for joycond devices |
-| [LuiCat/ArduinoTaikoController](https://github.com/LuiCat/ArduinoTaikoController) 🆕 | 161 | Sketch for Arduino based taiko game controller circuit for PC and Nintendo Switch |
-| [NathanReeves/BlueCubeMod](https://github.com/NathanReeves/BlueCubeMod) 🆕 | 159 | ESP32 GameCube Controller Bluetooth conversion for Nintendo Switch |
-| [TheFrano/joycon2cpp](https://github.com/TheFrano/joycon2cpp) 🆕 | 145 | repo for the joycon2cpp syncer script |
-| [redphx/joydance](https://github.com/redphx/joydance) 🆕 | 134 | Use Joy-Cons to play Ubisoft's Just Dance on all platforms |
-| [TheWaveWarden/SwitchProConLinuxUSB](https://github.com/TheWaveWarden/SwitchProConLinuxUSB) 🆕 | 131 | This repository aims to provide a linux driver for the Nintendo Switch Pro Controller when connected via USB. |
-| [KaiseiYokoyama/joycon-rs](https://github.com/KaiseiYokoyama/joycon-rs) 🆕 | 130 | Joy-Con library for Rust 🦀 🎮 |
-| [lefmarna/NintendoSwitchControlLibrary](https://github.com/lefmarna/NintendoSwitchControlLibrary) 🆕 | 126 | A library for microcontrollers that uses Arduino to automate Nintendo Switch games. |
-| [squirelo/Arduino-JoyCon-Library-for-Nintendo-Switch](https://github.com/squirelo/Arduino-JoyCon-Library-for-Nintendo-Switch) 🆕 | 123 | Transform your ATmega32u4 based Arduino boards into Nintendo Switch-compatible gamepads! This library enables the Arduino Leonardo, Micro, or compatible clones to be recognized as HID game controllers with customizable inputs. Featuring support for up to 16 buttons, a hat switch, and dual analog sticks with 8-bit precision |
+| [JibbSmart/JoyShockMapper](https://github.com/JibbSmart/JoyShockMapper) 🆕 | 876 | PC 上手柄映射工具，支持体感瞄准与 flick stick |
+| [DanielOgorchock/joycond](https://github.com/DanielOgorchock/joycond) 🆕 | 543 | 把 hid-nintendo 驱动的左右 Joy-Con 合并成一个手柄的用户态守护进程 |
+| [TeamJCD/JoyConDroid](https://github.com/TeamJCD/JoyConDroid) 🆕 | 352 | 把安卓手机变成 Switch 手柄（需要 ROOT） |
+| [wchill/SwitchInputEmulator](https://github.com/wchill/SwitchInputEmulator) 🆕 | 318 | 通过串口模拟 HORIPAD 有线手柄的输入模拟器 |
+| [JibbSmart/JoyShockLibrary](https://github.com/JibbSmart/JoyShockLibrary) 🆕 | 317 | PC 端读取 DualSense / DualShock 4 / Joy-Con / Pro 手柄输入的库 |
+| [riking/joycon](https://github.com/riking/joycon) 🆕 | 297 | Linux 的 Joy-Con 输入驱动 |
+| [box2ai-robotics/joycon-robotics](https://github.com/box2ai-robotics/joycon-robotics) 🆕 | 256 | 用 Joy-Con 低成本遥操单臂 / 双臂机器人 |
+| [DavidPagels/retro-pico-switch](https://github.com/DavidPagels/retro-pico-switch) 🆕 | 227 | 用树莓派 Pico 让原装 N64 手柄玩 Switch 线上库的 N64 游戏 |
+| [xiyanxy/BetterJoy_CHS](https://github.com/xiyanxy/BetterJoy_CHS) 🆕 | 207 | BetterJoy 汉化定制版，让任天堂手柄通用于 Cemu / Citra / Dolphin / Yuzu 与系统级 XInput |
+| [suchipi/switch-joy-con](https://github.com/suchipi/switch-joy-con) 🆕 | 198 | 通过蓝牙把 Joy-Con 当输入设备使用 |
+| [tomayac/joy-con-webhid](https://github.com/tomayac/joy-con-webhid) 🆕 | 191 | 用 WebHID API 在浏览器里读取 Joy-Con |
+| [tocoteron/joycon-python](https://github.com/tocoteron/joycon-python) 🆕 | 188 | Python 的 Joy-Con 驱动 |
+| [magicien/JoyKeyMapper](https://github.com/magicien/JoyKeyMapper) 🆕 | 182 | macOS 上的 Joy-Con / Pro 手柄按键映射工具 |
+| [joaorb64/joycond-cemuhook](https://github.com/joaorb64/joycond-cemuhook) 🆕 | 177 | 为 joycond 设备接入 cemuhook 的 UDP 体感协议 |
+| [LuiCat/ArduinoTaikoController](https://github.com/LuiCat/ArduinoTaikoController) 🆕 | 161 | Arduino 太鼓达人手柄（PC / Switch 通用） |
+| [NathanReeves/BlueCubeMod](https://github.com/NathanReeves/BlueCubeMod) 🆕 | 159 | 用 ESP32 把 GameCube 手柄改成 Switch 蓝牙手柄 |
+| [TheFrano/joycon2cpp](https://github.com/TheFrano/joycon2cpp) 🆕 | 145 | joycon2cpp 的配套同步脚本 |
+| [redphx/joydance](https://github.com/redphx/joydance) 🆕 | 134 | 在各平台用 Joy-Con 玩《舞力全开》 |
+| [TheWaveWarden/SwitchProConLinuxUSB](https://github.com/TheWaveWarden/SwitchProConLinuxUSB) 🆕 | 131 | USB 有线连接下 Switch Pro 手柄的 Linux 驱动 |
+| [KaiseiYokoyama/joycon-rs](https://github.com/KaiseiYokoyama/joycon-rs) 🆕 | 130 | Rust 语言的 Joy-Con 库 |
+| [lefmarna/NintendoSwitchControlLibrary](https://github.com/lefmarna/NintendoSwitchControlLibrary) 🆕 | 126 | 用 Arduino 自动化操作 Switch 游戏的控制库 |
+| [squirelo/Arduino-JoyCon-Library-for-Nintendo-Switch](https://github.com/squirelo/Arduino-JoyCon-Library-for-Nintendo-Switch) 🆕 | 123 | 把 ATmega32u4 开发板（Leonardo / Micro）变成 Switch 手柄的 Arduino 库 |
 | [LeonChrome/XinHeLianSheng-Pro2-Bridge](https://github.com/LeonChrome/XinHeLianSheng-Pro2-Bridge) | 90 | 让 Switch 2 Pro 手柄无线连接 Windows |
-| [barhatsor/joycon.js](https://github.com/barhatsor/joycon.js) 🆕 | 90 | Add controller functionality to your JavaScript game. |
-| [Inokinoki/libjoycon](https://github.com/Inokinoki/libjoycon) 🆕 | 89 | A lib to encode/decode Joycon Bluetooth packet. |
-| [yuk27/BetterJoyForDolphin](https://github.com/yuk27/BetterJoyForDolphin) 🆕 | 71 |  Allows the Nintendo Switch Pro Controller and Joycons to be used with the Dolphin Emulator |
-| [mzyy94/nscon](https://github.com/mzyy94/nscon) 🆕 | 70 | Nintendo Switch Controller simulator written in go |
-| [Sopsy/joycon-turnoff](https://github.com/Sopsy/joycon-turnoff) 🆕 | 63 | A simple program to shut down Nintendo Switch controllers to preserve their battery. |
-| [nobonobo/joycon](https://github.com/nobonobo/joycon) 🆕 | 62 | Device access library for Joycon(Nintendo Switch) |
-| [magicien/JoyConSwift](https://github.com/magicien/JoyConSwift) 🆕 | 59 | IOKit wrapper for Nintendo Joy-Con and ProController (macOS, Swift) |
-| [gdsports/NSGadget_Pi](https://github.com/gdsports/NSGadget_Pi) 🆕 | 59 | Raspberry Pi impersonates Nintendo Switch controller |
-| [dekuNukem/joyAnalog](https://github.com/dekuNukem/joyAnalog) 🆕 | 59 | Custom board for Joycon input automation |
-| [erikmwerner/QJoyControl](https://github.com/erikmwerner/QJoyControl) 🆕 | 55 | Use Nintendo Switch JoyCons to control your Mac |
-| [mzyy94/joycon-toolweb](https://github.com/mzyy94/joycon-toolweb) 🆕 | 49 | Joy-Con and Pro Controller color modification tool |
-| [jpdante/UE4-JoyConDriver](https://github.com/jpdante/UE4-JoyConDriver) 🆕 | 49 | Unreal Engine 4/5 Nintendo Switch Joy Con Driver |
-| [wwwwwwzx/NXController](https://github.com/wwwwwwzx/NXController) 🆕 | 48 | Use keyboard to play Switch games |
-| [knflrpn/SwiCC_RP2040](https://github.com/knflrpn/SwiCC_RP2040) 🆕 | 46 | Switch Controller Controller for RP2040 boards |
-| [mumumusuc/joycon-toolkit](https://github.com/mumumusuc/joycon-toolkit) 🆕 | 43 | Joy-Con toolkit for Linux & Android |
-| [mumumusuc/Bluetooth-Joycon](https://github.com/mumumusuc/Bluetooth-Joycon) 🆕 | 43 | 用蓝牙Android9/LinuxBluez模拟NintendoSwitch的Pro手柄(Using Bluetooth to simulate a NintendoSwitch Pro-Controller) |
-| [ToadKing/switch-pro-x](https://github.com/ToadKing/switch-pro-x) 🆕 | 42 | A userland driver for the Nintendo Switch Pro controller in wired mode |
-| [esp32beans/switch_ESP32](https://github.com/esp32beans/switch_ESP32) 🆕 | 41 | Nintendo Switch Gamepad Arduino Library For ESP32S3 and ESP32S2 |
-| [Yamakaky/joy](https://github.com/Yamakaky/joy) 🆕 | 40 | Library and tools for working with Nintendo Switch JoyCon/Pro Controller |
-| [wazho/ns-joycon](https://github.com/wazho/ns-joycon) 🆕 | 36 | Extract data from connected Jon-Con of Nintendo Switch. |
+| [barhatsor/joycon.js](https://github.com/barhatsor/joycon.js) 🆕 | 90 | 在 JS 游戏里接入 Joy-Con 输入的库 |
+| [Inokinoki/libjoycon](https://github.com/Inokinoki/libjoycon) 🆕 | 89 | 编解码 Joy-Con 蓝牙数据包的库 |
+| [yuk27/BetterJoyForDolphin](https://github.com/yuk27/BetterJoyForDolphin) 🆕 | 71 | 让 Pro 手柄与 Joy-Con 能在 Dolphin 模拟器里使用 |
+| [mzyy94/nscon](https://github.com/mzyy94/nscon) 🆕 | 70 | Go 写的 Switch 手柄模拟器 |
+| [Sopsy/joycon-turnoff](https://github.com/Sopsy/joycon-turnoff) 🆕 | 63 | 一键关闭 Switch 手柄以省电的小工具 |
+| [nobonobo/joycon](https://github.com/nobonobo/joycon) 🆕 | 62 | 访问 Joy-Con 设备数据的库 |
+| [magicien/JoyConSwift](https://github.com/magicien/JoyConSwift) 🆕 | 59 | Swift 的 IOKit 封装，读取 Joy-Con 与 Pro 手柄（macOS） |
+| [gdsports/NSGadget_Pi](https://github.com/gdsports/NSGadget_Pi) 🆕 | 59 | 让树莓派伪装成 Switch 手柄 |
+| [dekuNukem/joyAnalog](https://github.com/dekuNukem/joyAnalog) 🆕 | 59 | 用于 Joy-Con 输入自动化的自制板卡 |
+| [erikmwerner/QJoyControl](https://github.com/erikmwerner/QJoyControl) 🆕 | 55 | 用 Joy-Con 控制 Mac |
+| [mzyy94/joycon-toolweb](https://github.com/mzyy94/joycon-toolweb) 🆕 | 49 | 网页版 Joy-Con / Pro 手柄改色工具 |
+| [jpdante/UE4-JoyConDriver](https://github.com/jpdante/UE4-JoyConDriver) 🆕 | 49 | Unreal Engine 4 / 5 读取 Joy-Con 的输入驱动插件 |
+| [wwwwwwzx/NXController](https://github.com/wwwwwwzx/NXController) 🆕 | 48 | 用键盘鼠标玩 Switch 游戏 |
+| [knflrpn/SwiCC_RP2040](https://github.com/knflrpn/SwiCC_RP2040) 🆕 | 46 | 让 RP2040 开发板模拟 Switch 手柄的固件 |
+| [mumumusuc/joycon-toolkit](https://github.com/mumumusuc/joycon-toolkit) 🆕 | 43 | Linux 与安卓的 Joy-Con 工具箱 |
+| [mumumusuc/Bluetooth-Joycon](https://github.com/mumumusuc/Bluetooth-Joycon) 🆕 | 43 | 用蓝牙（安卓 9 / Linux BlueZ）模拟 Switch Pro 手柄 |
+| [ToadKing/switch-pro-x](https://github.com/ToadKing/switch-pro-x) 🆕 | 42 | 用户态的 Switch Pro 手柄有线模式驱动 |
+| [esp32beans/switch_ESP32](https://github.com/esp32beans/switch_ESP32) 🆕 | 41 | ESP32-S2 / S3 的 Switch 手柄 Arduino 库 |
+| [Yamakaky/joy](https://github.com/Yamakaky/joy) 🆕 | 40 | 处理 Joy-Con 与 Pro 手柄的库和工具集 |
+| [wazho/ns-joycon](https://github.com/wazho/ns-joycon) 🆕 | 36 | 提取 Switch 上已连接 Joy-Con 的数据 |
 
 ### 📡 串流与远程
 
@@ -374,13 +374,13 @@ Joy-Con / Pro 手柄在 PC、手机上的驱动，以及手柄模拟与桥接。
 | :--- | ---: | :--- |
 | [exelix11/SysDVR](https://github.com/exelix11/SysDVR) | 2,045 | 通过 USB 或网络把游戏画面串到 PC |
 | [XITRIX/Moonlight-Switch](https://github.com/XITRIX/Moonlight-Switch) | 1,681 | Moonlight 的 Switch 移植，串流 PC 游戏 |
-| [DevL0rd/SkyNX](https://github.com/DevL0rd/SkyNX) 🆕 | 645 | Stream your PC games to your Nintendo Switch without Android! |
-| [jakibaki/In-Home-Switching](https://github.com/jakibaki/In-Home-Switching) 🆕 | 440 | Allows you to stream your PC display to your Nintendo Switch! |
+| [DevL0rd/SkyNX](https://github.com/DevL0rd/SkyNX) 🆕 | 645 | 把 PC 游戏串流到 Switch 的 homebrew 客户端（无需安卓设备） |
+| [jakibaki/In-Home-Switching](https://github.com/jakibaki/In-Home-Switching) 🆕 | 440 | 把 PC 桌面串流到 Switch 屏幕上 |
 | [TomasUribe/switch-frame-tap](https://github.com/TomasUribe/switch-frame-tap) | 309 | 把主机画面采集串流到 PC |
 | [rmrf404/green-nx](https://github.com/rmrf404/green-nx) | 157 | Xbox Cloud Gaming 的 Switch 客户端 |
 | [ursusworks/libnxbox](https://github.com/ursusworks/libnxbox) | 132 | 在主机上串流 Xbox 云游戏 |
-| [javmarina/Nintendo-Switch-Remote-Control](https://github.com/javmarina/Nintendo-Switch-Remote-Control) 🆕 | 102 | Remote play system for the Nintendo Switch |
-| [kxn/nsteamlink](https://github.com/kxn/nsteamlink) 🆕 | 35 | Nintendo Switch Steam Remote Play client (homebrew, IHSlib + NVDEC + SDL2) |
+| [javmarina/Nintendo-Switch-Remote-Control](https://github.com/javmarina/Nintendo-Switch-Remote-Control) 🆕 | 102 | Switch 的远程控制串流方案 |
+| [kxn/nsteamlink](https://github.com/kxn/nsteamlink) 🆕 | 35 | Switch 上的 Steam Remote Play 客户端（IHSlib + NVDEC + SDL2） |
 
 ### 🌐 联机与账号
 
@@ -393,11 +393,11 @@ Joy-Con / Pro 手柄在 PC、手机上的驱动，以及手柄模拟与桥接。
 | [ZekeSnider/NintendoSwitchRESTAPI](https://github.com/ZekeSnider/NintendoSwitchRESTAPI) | 658 | 逆向得到的官方 App REST 接口 |
 | [samuelthomas2774/nxapi](https://github.com/samuelthomas2774/nxapi) | 634 | 任天堂手机 App 的逆向 API 与看板 |
 | [NextendoNetwork/Ryujinx-Nextendo](https://github.com/NextendoNetwork/Ryujinx-Nextendo) | 330 | 接入 Nextendo 账号系统的 Ryujinx 构建 |
-| [tornadus/frlg-ldn-trade](https://github.com/tornadus/frlg-ldn-trade) 🆕 | 169 | Proof-of-concept: a computer trading in FRLG with a real Switch/Switch 2 over local wireless (LDN) |
-| [retronx-team/mtp-server-nx](https://github.com/retronx-team/mtp-server-nx) 🆕 | 160 | A MTP Server implementation for Nintendo Switch |
-| [ramdock/nut-server](https://github.com/ramdock/nut-server) 🆕 | 38 | nut server docker image for serving switch nsp and xci to tinfoil on local network |
-| [Ryubing/LdnServer](https://github.com/Ryubing/LdnServer) 🆕 | 32 | A server that manages game sessions over LDN. Used by the Nintendo Switch 1 emulator, Ryujinx, for pseudo-online multiplayer gameplay. |
-| [TristanIsrael/NSParentalControl](https://github.com/TristanIsrael/NSParentalControl) 🆕 | 31 | A parental control system for the Nintendo Switch |
+| [tornadus/frlg-ldn-trade](https://github.com/tornadus/frlg-ldn-trade) 🆕 | 169 | PoC：电脑经本地无线（LDN）与真机 Switch / Switch 2 交换宝可梦 FRLG |
+| [retronx-team/mtp-server-nx](https://github.com/retronx-team/mtp-server-nx) 🆕 | 160 | Switch 上的 MTP 服务器，接上电脑即可当移动硬盘 |
+| [ramdock/nut-server](https://github.com/ramdock/nut-server) 🆕 | 38 | 在局域网给 Tinfoil 提供 NSP / XCI 的 nut server Docker 镜像 |
+| [Ryubing/LdnServer](https://github.com/Ryubing/LdnServer) 🆕 | 32 | 管理 LDN 游戏会话的服务端，Ryujinx 用它实现伪联机 |
+| [TristanIsrael/NSParentalControl](https://github.com/TristanIsrael/NSParentalControl) 🆕 | 31 | Switch 上的家长控制系统 |
 
 ### 📺 原生应用与商店
 
@@ -408,15 +408,15 @@ Joy-Con / Pro 手柄在 PC、手机上的驱动，以及手柄模拟与桥接。
 | [xfangfang/wiliwili](https://github.com/xfangfang/wiliwili) | 5,642 | 第三方 B 站客户端，含 Switch 版 |
 | [fortheusers/hb-appstore](https://github.com/fortheusers/hb-appstore) | 1,471 | 下载与管理 homebrew 的图形商店 |
 | [dragonflylee/switchfin](https://github.com/dragonflylee/switchfin) | 896 | Jellyfin 的 Switch 原生客户端 |
-| [proconsule/nxmp](https://github.com/proconsule/nxmp) 🆕 | 325 | NXMP is a video player for Nintendo Switch based on MPV |
-| [Xc1Ym/LumaNX](https://github.com/Xc1Ym/LumaNX) 🆕 | 245 | 璃游 LumaNX：nxnative 第三方 GUI，图形化构建 Switch 游戏，支持 macOS 运行与 iOS / iPadOS IPA 导出。A macOS GUI for nxnative: build Switch games for Mac, iPhone and iPad. |
-| [realdevon/SwitchRPC](https://github.com/realdevon/SwitchRPC) 🆕 | 216 | Discord Rich Presence integration for Nintendo Switch. |
-| [HookedBehemoth/sys-tune](https://github.com/HookedBehemoth/sys-tune) 🆕 | 186 | Background audio player for the Nintendo switch |
-| [averne/SwitchWave](https://github.com/averne/SwitchWave) 🆕 | 136 | Hardware-accelerated media player for the Nintendo Switch |
-| [pineappleEA/pineappleEA.github.io](https://github.com/pineappleEA/pineappleEA.github.io) 🆕 | 87 | Website made to store EA links for Yuzu |
-| [varyform/nx-native-wrapper](https://github.com/varyform/nx-native-wrapper) 🆕 | 81 | NX Play: a Mac app to build, play, install and manage Switch games with nxnative, on the Mac and on iPhone/iPad |
-| [NiftyNova/GPUBrewLauncher](https://github.com/NiftyNova/GPUBrewLauncher) 🆕 | 48 | Switch 2 program that can run custom apps using RAM and GPU Shaders through the SmileBASIC4 exploit. |
-| [Grarak/NXCord](https://github.com/Grarak/NXCord) 🆕 | 37 | Unofficial discord client for the Nintendo Switch |
+| [proconsule/nxmp](https://github.com/proconsule/nxmp) 🆕 | 325 | 基于 MPV 的 Switch 视频播放器 |
+| [Xc1Ym/LumaNX](https://github.com/Xc1Ym/LumaNX) 🆕 | 245 | nxnative 的第三方图形界面，可视化构建 Switch 游戏并导出 macOS / iOS IPA |
+| [realdevon/SwitchRPC](https://github.com/realdevon/SwitchRPC) 🆕 | 216 | Switch 的 Discord Rich Presence 集成 |
+| [HookedBehemoth/sys-tune](https://github.com/HookedBehemoth/sys-tune) 🆕 | 186 | Switch 上的后台音乐播放器 sysmodule |
+| [averne/SwitchWave](https://github.com/averne/SwitchWave) 🆕 | 136 | Switch 上的硬件加速多媒体播放器 |
+| [pineappleEA/pineappleEA.github.io](https://github.com/pineappleEA/pineappleEA.github.io) 🆕 | 87 | 汇总 Yuzu Early Access 测试版链接的站点 |
+| [varyform/nx-native-wrapper](https://github.com/varyform/nx-native-wrapper) 🆕 | 81 | NX Play：在 Mac 上构建、运行与管理 Switch 游戏并推到 iPhone / iPad |
+| [NiftyNova/GPUBrewLauncher](https://github.com/NiftyNova/GPUBrewLauncher) 🆕 | 48 | 借 SmileBASIC4 漏洞在 Switch 2 上用内存与 GPU shader 跑自制程序 |
+| [Grarak/NXCord](https://github.com/Grarak/NXCord) 🆕 | 37 | Switch 上的非官方 Discord 客户端 |
 
 ### 🛠️ 开发库与文档
 
@@ -426,14 +426,14 @@ libnx、devkitA64 示例、UI 框架与引擎。
 | :--- | ---: | :--- |
 | [switchbrew/libnx](https://github.com/switchbrew/libnx) | 1,477 | Switch homebrew 官方 C 库 |
 | [switchbrew/switch-examples](https://github.com/switchbrew/switch-examples) | 659 | devkitA64 与 libnx 的官方示例 |
-| [kwsch/SysBot.NET](https://github.com/kwsch/SysBot.NET) 🆕 | 579 | sys-botbase client for remote control automation of Nintendo Switch consoles. |
-| [progmem/Switch-Fightstick](https://github.com/progmem/Switch-Fightstick) 🆕 | 460 | Proof-of-Concept LUFA Project for the Nintendo Switch. Uses reverse-engineering of the Pokken Tournament Pro Pad for the Wii U and Switch System v3.0.0 |
-| [Adubbz/Ghidra-Switch-Loader](https://github.com/Adubbz/Ghidra-Switch-Loader) 🆕 | 381 | Nintendo Switch loader for Ghidra |
+| [kwsch/SysBot.NET](https://github.com/kwsch/SysBot.NET) 🆕 | 579 | 基于 sys-botbase 的 Switch 主机远程控制自动化客户端 |
+| [progmem/Switch-Fightstick](https://github.com/progmem/Switch-Fightstick) 🆕 | 460 | 逆向 Pokken Wii U / Switch 职业格斗棒做成的 LUFA 手柄改造 |
+| [Adubbz/Ghidra-Switch-Loader](https://github.com/Adubbz/Ghidra-Switch-Loader) 🆕 | 381 | Ghidra 的 Switch 二进制加载插件 |
 | [natinusala/borealis](https://github.com/natinusala/borealis) | 309 | 面向电视与手柄的硬件加速 UI 库 |
 | [XorTroll/Plutonium](https://github.com/XorTroll/Plutonium) | 306 | 基于 SDL2 的 homebrew UI 框架 |
 | [Is-Daouda/is-Engine](https://github.com/Is-Daouda/is-Engine) | 235 | C++ / SDL / SFML 的跨平台游戏引擎 |
-| [melogabriel/tinfoil-shops-status](https://github.com/melogabriel/tinfoil-shops-status) 🆕 | 226 | Tinfoil shops status. Check which tinfoil shops hosts are active and working for Nintendo Switch. |
-| [OpenNX/opennx.github.io](https://github.com/OpenNX/opennx.github.io) 🆕 | 182 | Tinfoil Switch Shop forwarder with .json file link to active and working tinfoil shops hosts for Nintendo Switch. |
+| [melogabriel/tinfoil-shops-status](https://github.com/melogabriel/tinfoil-shops-status) 🆕 | 226 | 汇总仍在运营的 Tinfoil 商店状态页 |
+| [OpenNX/opennx.github.io](https://github.com/OpenNX/opennx.github.io) 🆕 | 182 | Tinfoil 商店转发页，用 JSON 汇总可用的商店源 |
 
 ### 📚 教程与资料
 
@@ -444,9 +444,9 @@ libnx、devkitA64 示例、UI 框架与引擎。
 | [Abd-007/Switch-Emulators-Guide](https://github.com/Abd-007/Switch-Emulators-Guide) | 2,557 | yuzu 与 Ryujinx 的上手指南 |
 | [HerXayah/road-to-yuzu-without-switch](https://github.com/HerXayah/road-to-yuzu-without-switch) | 1,535 | 没有实机也能提取密钥跑 yuzu 的教程 |
 | [HerXayah/road-to-ryujinx-without-switch](https://github.com/HerXayah/road-to-ryujinx-without-switch) | 268 | Ryujinx 版的无实机密钥提取教程 |
-| [borntohonk/Switch-Ghidra-Guides](https://github.com/borntohonk/Switch-Ghidra-Guides) 🆕 | 172 | Various patches for the Nintendo Switch, and how to make them. |
+| [borntohonk/Switch-Ghidra-Guides](https://github.com/borntohonk/Switch-Ghidra-Guides) 🆕 | 172 | Switch 游戏补丁的做法与 Ghidra 指南 |
 | [HChenZ/Ryujinx-Guide](https://github.com/HChenZ/Ryujinx-Guide) | 60 | Windows 上安装与使用 Ryujinx 的中文指南 |
-| [sudofox/switch-browser](https://github.com/sudofox/switch-browser) 🆕 | 47 | Documentation for the Nintendo Switch's inbuilt browser applet, and tools for remote testing and debugging. |
+| [sudofox/switch-browser](https://github.com/sudofox/switch-browser) 🆕 | 47 | Switch 内置浏览器小程序的文档与远程调试工具 |
 
 ## 收录标准
 
