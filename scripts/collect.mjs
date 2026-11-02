@@ -1,0 +1,174 @@
+#!/usr/bin/env node
+// 采集 GitHub 上 star > 30 的 Nintendo Switch（一代 / 二代）相关项目，自动分类后合并进 data/projects.json。
+// 用法：node scripts/collect.mjs [--dry-run]
+import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
+import { dirname, join } from 'node:path';
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+const dataDir = join(root, 'data');
+const catalogPath = join(dataDir, 'projects.json');
+const catalog = JSON.parse(readFileSync(catalogPath, 'utf8'));
+const dryRun = process.argv.includes('--dry-run');
+
+const MIN_STARS = 30;
+const token = process.env.GITHUB_TOKEN || execFileSync('gh', ['auth', 'token'], { encoding: 'utf8' }).trim();
+const headers = { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json', 'User-Agent': 'awesome-ns' };
+
+const QUERIES = [
+  'nintendo switch stars:>30',
+  'switch homebrew stars:>30',
+  'topic:nintendo-switch stars:>30',
+  'topic:switch-homebrew stars:>30',
+  'topic:nintendo-switch-2 stars:>30',
+  'switch 2 stars:>30',
+  'atmosphere cfw stars:>30',
+  'hekate payload stars:>30',
+  'fusee stars:>30',
+  'ns2jb stars:>20',
+  'nsp installer stars:>30',
+  'nsz stars:>30',
+  'xci stars:>30',
+  'libnx stars:>30',
+  'tesla overlay stars:>30',
+  'sysmodule switch stars:>30',
+  'joycon stars:>30',
+  'amiibo stars:>30',
+  'switch cheats stars:>30',
+  'ryujinx stars:>30',
+  'yuzu stars:>30',
+  'eden switch emulator stars:>30',
+  'switch 2 emulator stars:>30'
+];
+
+// 只把「switch」当关键词的通用工具、日语分词器（Sudachi/Suyu 同名）、导购与 SEO 垃圾仓库
+const NOISE = [
+  /vpn|proxy|翻墙|fanqiang|socks|shadowsocks|加速|中转/i,
+  /shopping|amazon|walmart|best ?buy|ebay|scalping/i,
+  /crypto|bitcoin|bioinformatics|homework|course material|openwrt|\.config|dotfiles/i,
+  /tokeniz|morphological|japanese (nlp|language|text)|word embedding|elasticsearch|discord bot|natural language/i,
+  /terraform|\bphp\b|brew |home ?brew (install|switch)|version manager|node\.?js version|python version|switch versions/i,
+  /hexo theme|wordpress|chrome extension|browser for android|font detection|manga translation/i,
+  /cisco|cheatsheet|interview|roadmap|crm|saas|landing page|\bportfolio\b|resume/i,
+  /meta ?quest|oculus|spatial sdk|\b(xr|vr) (development|game|app)|virtual reality/i,
+  /trainer|mod menu|\besp\b|cheat database.*netflix|free download|crack|premium|keygen/i,
+  /rom download|roms? (for|site)|游戏下载|资源下载|全网最全|emulator.*\b20\d\d\b|\b20\d\d\b.*(best|top|alternative)/i,
+  /gamepad viewer|remote desktop|screen ?cast|virtual display/i,
+  /awesome list|\bnews\b|leaks?|release date|wallpaper|statue/i,
+  /ssl.?kill.?switch|ssl ?pinning|certificate (validation|pinning)|\bcydia\b/i,
+  /tegra ?3\b|nexus ?7|\bouya\b|debric(k|ing) (of |a )?(nexus|tegra|android)/i
+];
+
+// 账号名批量注册的特征：长数字串、-alt 后缀；仓库名里的年份是 SEO 垃圾的常见信号
+const SPAM_NAME = /\d{5,}|-alt$|-20\d\d|\b20\d\d\b|download(er)?-?bot|premium|cracked/i;
+
+// 必须直接命中 Switch 本体或生态；只写「switch」一词的通用项目不算
+const NS =
+  /\bnintendo switch\b|nintendo switch 2|\bswitch (1|2|homebrew|fw|cfw|nsp|xci|nsz|emulator|emulation|games?|titles?|pads?|controllers?)\b|\bns ?2\b|\bswitch ?2\b|\bhos\b|atmosphere-?nx|\bhekate\b|fusee|tegrarcm|\bsxos\b|joy-?con|pro controller|\bnsz\b|\bnsp\b|\bxcz?\b|\bhbl\b|hbmenu|libnx|devkit ?a64|switchbrew|ldn_mitm|tesla (overlay|menu)|\bnro\b|\bexefs\b|\bromfs\b|prod\.keys|hactool|\bounc(e|ing)\b|ryujinx|\byuzu\b|\bsuyu\b|\beden\b|amiibo|\bnxdump|\bsysmod/i;
+
+// 其他主机/平台：名称里没有 Switch、描述里又并列出现两个以上，说明是通用多平台项目
+const RIVAL = [/\bps[12345]\b|playstation/i, /\bxbox\b/i, /\bvita\b|ps vita/i, /\bwii\b|\bgc\b|gamecube|\bn64\b|\bnds\b|\b3ds\b/i, /steam|gamepass/i, /sega|\bmame\b|arcade/i];
+
+// 越具体的规则越靠前，避免「Switch 2 emulator」被通用的 emulator / tools 规则抢先命中
+const RULES = [
+  ['exploit', /exploit|jailbrok|jailbre?ak|fusee|\brcm\b|\bpoc\b|webkit|ns2jb|bootstrapper|vulnerabilit|\bcve-/i],
+  ['switch2', /\bswitch ?2\b|\bns2\b|\bounc(e|ing)\b|joy-?con 2|lullaby/i],
+  ['amiibo', /amiibo|\bnfc\b|nfp\b|flipper/i],
+  ['cfw', /atmosphere|custom firmware|\bcfw\b|bootloader|hekate|payload|homebrew (menu|launcher)|\bhbl\b|hbmenu|\bhac2l\b|firmware (image|archive|dump)/i],
+  ['emulator', /\bemulat|translation layer|compatibility layer|\brecomp|\bport(ed|ing)? .*(vita|xbox|pc|android|ios)/i],
+  ['onconsole', /retroarch|ppsspp|pcsx|duckstation|dolphin|devilution|easyrpg|emulation frontend|runs? on (the )?nintendo switch/i],
+  ['controller', /joy-?con|pro controller|gamepad|controller|bluetooth (pad|hid)|xinput|\bvjoy\b|hid\b/i],
+  ['cheat', /cheat|60 ?fps|fps unlock|resolution (cheat|patch)|memory (edit|hack|trainer)/i],
+  ['mod', /\bmods?\b|modding|decompil|texture|overlay.*info|\barc\b/i],
+  ['tools', /\bnsp\b|\bnsz\b|\bxcz?\b|dump|packager|installer|compress|decrypt|hactool|nand|title key|exefs|romfs|library manager/i],
+  ['module', /sysmodule|overlay|\btesla\b|save (manager|editor|block)|overclock|\bmitm\b|\bftpd?\b|theme/i],
+  ['streaming', /stream|capture card|moonlight|remote play|\bdvr\b|cloud gaming|frame ?tap|discord presence/i],
+  ['online', /online|multiplayer|local wireless|server|account|rest api|parental/i],
+  ['dev', /\blibrary\b|\bsdk\b|engine|framework|examples|header|toolchain|devkit/i],
+  ['apps', /\bapp\b|client|player|media|jellyfin|bilibili|store|launcher|file manager/i],
+  ['guide', /guide|documentation|reverse engineering|tutorial|handbook|wiki|explained/i]
+];
+
+// 仓库名是最强的分类信号，先按名称匹配，再用名称+描述+话题兜底
+const classify = (name, hay) => {
+  for (const probe of [name, hay]) {
+    for (const [cat, re] of RULES) if (re.test(probe)) return cat;
+  }
+  return null;
+};
+
+const known = new Set(catalog.projects.map((p) => p.repo.toLowerCase()));
+// 人工判定不收的仓库（含原因）写在这里，脚本永远不会再把它们捡回来
+const blockedPath = join(dataDir, 'blocked.json');
+const blocked = existsSync(blockedPath) ? JSON.parse(readFileSync(blockedPath, 'utf8')).blocked : [];
+for (const b of blocked) known.add(b.repo.toLowerCase());
+const added = [];
+const skipped = new Set();
+
+for (const q of QUERIES) {
+  for (let page = 1; page <= 2; page++) {
+    const url = `https://api.github.com/search/repositories?q=${encodeURIComponent(q)}&per_page=100&page=${page}&sort=stars&order=desc`;
+    const res = await fetch(url, { headers });
+    if (!res.ok) {
+      console.error(`⚠️  搜索失败：${q} p${page} (${res.status})`);
+      break;
+    }
+    const json = await res.json();
+    const items = json.items ?? [];
+    for (const item of items) {
+      const name = item.full_name;
+      if (item.stargazers_count <= MIN_STARS) continue;
+      if (known.has(name.toLowerCase()) || skipped.has(name)) continue;
+      const title = `${name} ${item.description ?? ''}`;
+      const hay = `${title} ${(item.topics ?? []).join(' ')}`;
+      const keep = (why) => {
+        skipped.add(name);
+        if (process.env.COLLECT_DEBUG) console.log(`  – ${name} → ${why}`);
+      };
+      const rivals = RIVAL.filter((re) => re.test(title)).length;
+      if (item.archived || item.fork || /^fork of\b/i.test(item.description ?? '')) keep('归档、fork 或搬运');
+      else if (!item.description) keep('无描述');
+      else if (SPAM_NAME.test(name)) keep('疑似垃圾仓库');
+      else if (NOISE.some((re) => re.test(hay))) keep('噪音黑名单');
+      else if (!NS.test(title)) keep('名称与描述未提及 Switch');
+      else if (rivals >= 2 && !NS.test(name)) keep('并列多平台，Switch 只是其一');
+      else {
+        const cat = classify(name, hay);
+        if (!cat) keep('无法分类');
+        else {
+          known.add(name.toLowerCase());
+          added.push({ repo: name, cat, zh: item.description, en: item.description, auto: true });
+        }
+      }
+    }
+    if (items.length < 100) break;
+    await new Promise((r) => setTimeout(r, 3000));
+  }
+}
+
+if (skipped.size) console.log(`跳过 ${skipped.size} 个候选（设 COLLECT_DEBUG=1 查看原因）`);
+
+if (!added.length) {
+  console.log('✅ 没有新项目');
+  process.exit(0);
+}
+
+const byCat = {};
+for (const a of added) byCat[a.cat] = (byCat[a.cat] ?? 0) + 1;
+console.log(`发现 ${added.length} 个新项目：`);
+for (const [cat, n] of Object.entries(byCat)) console.log(`  ${cat}: ${n}`);
+for (const a of added) console.log(`  + [${a.cat}] ${a.repo} (${a.zh.slice(0, 60)})`);
+
+if (dryRun) {
+  console.log('（dry-run，未写入 data/projects.json）');
+  process.exit(0);
+}
+
+catalog.projects.push(...added);
+const dump = (obj) =>
+  `{\n "categories": [\n${obj.categories.map((c) => '  ' + JSON.stringify(c)).join(',\n')}\n ],\n "projects": [\n${obj.projects
+    .map((p) => '  ' + JSON.stringify(p))
+    .join(',\n')}\n ]\n}\n`;
+writeFileSync(catalogPath, dump(catalog));
+console.log(`✅ 已写入 data/projects.json（共 ${catalog.projects.length} 个项目），记得运行 node scripts/update.mjs`);

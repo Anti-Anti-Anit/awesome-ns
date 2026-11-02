@@ -1,0 +1,246 @@
+#!/usr/bin/env node
+// 拉取 GitHub 元数据并重新生成 README。用法：node scripts/update.mjs
+import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
+import { dirname, join } from 'node:path';
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+const dataDir = join(root, 'data');
+const catalog = JSON.parse(readFileSync(join(dataDir, 'projects.json'), 'utf8'));
+const cachePath = join(dataDir, 'stars.json');
+const cache = existsSync(cachePath) ? JSON.parse(readFileSync(cachePath, 'utf8')) : {};
+
+const token = process.env.GITHUB_TOKEN || execFileSync('gh', ['auth', 'token'], { encoding: 'utf8' }).trim();
+const headers = { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json', 'User-Agent': 'awesome-ns' };
+
+const MIN_STARS = 30;
+
+async function getRepo(fullName) {
+  const res = await fetch(`https://api.github.com/repos/${fullName}`, { headers });
+  if (!res.ok) return null;
+  return res.json();
+}
+
+async function mapLimit(items, limit, fn) {
+  const out = [];
+  let i = 0;
+  const workers = Array.from({ length: limit }, async () => {
+    while (i < items.length) {
+      const idx = i++;
+      out[idx] = await fn(items[idx]);
+    }
+  });
+  await Promise.all(workers);
+  return out;
+}
+
+const missing = [];
+const fetched = await mapLimit(catalog.projects, 6, async (p) => {
+  const repo = await getRepo(p.repo);
+  if (!repo) {
+    missing.push(p.repo);
+    return { ...p, stars: 0, archived: false, pushed: null, desc: '' };
+  }
+  return {
+    ...p,
+    stars: repo.stargazers_count,
+    archived: repo.archived,
+    pushed: repo.pushed_at?.slice(0, 10) ?? null,
+    desc: repo.description ?? ''
+  };
+});
+
+if (missing.length) {
+  console.error(`⚠️  找不到以下仓库（检查 owner/repo 拼写或是否已删除）：\n  ${missing.join('\n  ')}`);
+}
+
+const noZh = fetched.filter((p) => !p.zh).map((p) => p.repo);
+if (noZh.length) console.error(`⚠️  ${noZh.length} 条条目缺少中文简介：\n  ${noZh.join('\n  ')}`);
+const autoNoZh = fetched.filter((p) => p.auto && (!p.zh || p.zh === p.en)).map((p) => p.repo);
+if (autoNoZh.length) {
+  console.error(`⚠️  ${autoNoZh.length} 条自动收录条目还没有中文简介：\n  ${autoNoZh.join('\n  ')}`);
+}
+for (const p of fetched) p.en = p.en || cache[p.repo]?.desc || p.desc || '';
+
+const lowStars = fetched.filter((p) => p.stars <= MIN_STARS && !missing.includes(p.repo)).sort((a, b) => a.stars - b.stars);
+if (lowStars.length) {
+  console.error(`⚠️  低于 ${MIN_STARS} star 的项目：\n${lowStars.map((p) => `  ${p.repo} (${p.stars})`).join('\n')}`);
+}
+
+const now = new Date();
+const stars = Object.fromEntries(
+  fetched.map((p) => [p.repo, { stars: p.stars, archived: p.archived, pushed: p.pushed, desc: p.desc, synced: now.toISOString().slice(0, 10) }])
+);
+writeFileSync(cachePath, JSON.stringify(stars, null, 2) + '\n');
+
+const fmt = (n) => n.toLocaleString('en-US');
+const totalStars = fetched.reduce((s, p) => s + p.stars, 0);
+const sorted = [...fetched].sort((a, b) => b.stars - a.stars);
+
+// 与 GitHub 的 github-slugger 保持一致：去掉符号与标点，空格转连字符
+const slug = (text) =>
+  text
+    .replace(/[️︎‍]/g, '')
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}\p{M}\s_-]/gu, '')
+    .replace(/\s/g, '-');
+
+const toc = (lang) =>
+  catalog.categories
+    .filter((c) => sorted.some((p) => p.cat === c.key))
+    .map((c) => {
+      const title = lang === 'zh' ? c.title : c.titleEn;
+      return `- [${c.icon} ${title}](#${slug(`${c.icon} ${title}`)})`;
+    })
+    .join('\n');
+
+const sections = (lang) =>
+  catalog.categories
+    .filter((c) => sorted.some((p) => p.cat === c.key))
+    .map((c) => {
+      const title = lang === 'zh' ? c.title : c.titleEn;
+      const desc = lang === 'zh' ? c.desc : c.descEn;
+      const head = lang === 'zh' ? '| 项目 | Star | 说明 |' : '| Project | Star | Description |';
+      const rows = sorted
+        .filter((p) => p.cat === c.key)
+        .map((p) => {
+          const name = `[${p.repo}](https://github.com/${p.repo})${p.archived ? ' 🪦' : ''}${p.auto ? ' 🆕' : ''}`;
+          return `| ${name} | ${fmt(p.stars)} | ${lang === 'zh' ? p.zh : p.en} |`;
+        })
+        .join('\n');
+      return `### ${c.icon} ${title}\n\n${desc}\n\n${head}\n| :--- | ---: | :--- |\n${rows}`;
+    })
+    .join('\n\n');
+
+const archivedCount = fetched.filter((p) => p.archived).length;
+const autoCount = fetched.filter((p) => p.auto).length;
+const date = now.toISOString().slice(0, 10);
+const LANG_LINE = {
+  en: '**English** · [简体中文](README.zh-CN.md)',
+  zh: '[English](README.md) · **简体中文**'
+};
+
+const text = {
+  en: {
+    lang: LANG_LINE.en,
+    intro: `> Every GitHub project related to the Nintendo Switch and Switch 2 with **more than ${MIN_STARS} stars** — custom firmware, exploits, emulators, homebrew, dumping and packing tools, cheats, Amiibo, controllers and streaming.`,
+    stats: [
+      `**${fetched.length}** projects · **${fmt(totalStars)}** stars in total`,
+      `Data synced on ${date}${archivedCount ? ` · ${archivedCount} archived repositories (🪦)` : ''}${autoCount ? ` · ${autoCount} auto-collected entries (🆕)` : ''}`,
+      `Sorted by stars; new repositories are harvested and classified, and star counts are refreshed, every 24 hours by GitHub Actions`
+    ],
+    tocTitle: 'Contents',
+    criteriaTitle: 'Inclusion criteria',
+    criteria: [
+      'The project must be directly about the Nintendo Switch or Switch 2: the consoles themselves (firmware, exploits, homebrew, hardware), their software formats (NSP / NSZ / XCI), or the surrounding ecosystem (controllers, Amiibo, streaming, online).',
+      `More than ${MIN_STARS} stars and publicly accessible on GitHub.`,
+      'Projects that merely mention a Switch in their README (generic "switch between versions" CLIs, Japanese tokenizers named Sudachi, generic shopping bots) are excluded.',
+      'Plain forks and rebrands of an already listed project are excluded unless they are clearly better maintained.',
+      'yuzu, Ryujinx and suyu were taken down by Nintendo DMCA and Eden develops on GitLab, so this list indexes the GitHub projects that still exist — including forks, installers and guides around them.',
+      'Entries marked 🆕 were harvested and classified automatically; a pull request correcting their section or wording is always welcome.'
+    ],
+    disclaimerTitle: 'Disclaimer',
+    disclaimer:
+      "This list is an index only and hosts no game content. Modifying a console, installing custom firmware or downloading games you do not own may violate Nintendo's terms of service, void your warranty and get your console banned from online services. Proceed at your own risk, only on hardware you own, and follow local law.",
+    contributeTitle: 'Contributing',
+    contributeIntro: 'Missing a project, or one has dropped below the star threshold? Open an issue or PR:',
+    contributeSteps: [
+      'Add an entry to [data/projects.json](data/projects.json) with its category and a one-line description (`zh` + `en`).',
+      'Run `node scripts/update.mjs` to regenerate both READMEs.',
+      'Open the PR.'
+    ],
+    updateTitle: 'Updating',
+    updateIntro:
+      'A [GitHub Action](.github/workflows/update.yml) runs both scripts every 24 hours and commits the result, so the list stays current on its own. To do it locally:',
+    updateComments: ['# collect new projects and auto-classify them', '# refresh stars and both READMEs'],
+    licenseTitle: 'License'
+  },
+  zh: {
+    lang: LANG_LINE.zh,
+    intro: `> 收录 GitHub 上所有 **star 数 > ${MIN_STARS}** 的 Nintendo Switch / Switch 2 相关项目，覆盖自制固件、漏洞破解、模拟器、homebrew、转储打包工具、金手指、Amiibo、手柄与串流生态。`,
+    stats: [
+      `共 **${fetched.length}** 个项目，合计 **${fmt(totalStars)}** star`,
+      `数据同步于 ${date}${archivedCount ? `，其中 ${archivedCount} 个仓库已归档（🪦）` : ''}${autoCount ? `，${autoCount} 条由脚本自动收录（🆕）` : ''}`,
+      `表格按 star 数排序；GitHub Actions 每 24 小时自动采集新仓库、分类并刷新 star 数`
+    ],
+    tocTitle: '目录',
+    criteriaTitle: '收录标准',
+    criteria: [
+      '项目主题必须与 Switch 一代或二代直接相关：主机本体（固件、漏洞、homebrew、硬件）、软件格式（NSP / NSZ / XCI）或周边生态（手柄、Amiibo、串流、联机）。',
+      `star 数 > ${MIN_STARS}，仓库在 GitHub 上公开可访问。`,
+      '仅顺带提到 switch 的项目不收：通用「切换版本」命令行工具、同名日语分词器（Sudachi / suyu）、通用购物机器人等。',
+      '同一项目的普通 fork 与换皮版不收，除非维护状况明显更好。',
+      'yuzu、Ryujinx、suyu 已被任天堂 DMCA 下架，Eden 主仓库在 GitLab；本表只收 GitHub 上仍然存在的仓库，包括它们的分支、安装器与相关教程。',
+      '标注 🆕 的条目由脚本自动采集并分类，欢迎提 PR 修正其分类与描述。'
+    ],
+    disclaimerTitle: '免责声明',
+    disclaimer:
+      '本项目仅做索引，不托管任何游戏内容。破解主机、安装自制固件或下载未拥有的游戏可能违反任天堂的服务条款、导致保修失效或主机被封禁线上服务，风险自负。请仅在你自己拥有的设备上操作，并遵守当地法律。',
+    contributeTitle: '贡献',
+    contributeIntro: '发现遗漏或 star 数已跌破门槛的项目，欢迎提 Issue / PR：',
+    contributeSteps: [
+      '在 [data/projects.json](data/projects.json) 中按分类追加条目（仓库名 + 一句话中英说明）。',
+      '运行 `node scripts/update.mjs` 重新生成两个 README。',
+      '提交 PR。'
+    ],
+    updateTitle: '更新',
+    updateIntro:
+      '[GitHub Action](.github/workflows/update.yml) 每 24 小时执行一次下面两个脚本并自动提交，让列表自行保持更新。本地手动执行：',
+    updateComments: ['# 采集新仓库并自动分类', '# 刷新 star 数与两个 README'],
+    licenseTitle: '许可证'
+  }
+};
+
+const render = (lang) => {
+  const t = text[lang];
+  return `# Awesome NS [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+${t.lang}
+
+![Projects](https://img.shields.io/badge/projects-${fetched.length}-brightgreen)
+![Stars](https://img.shields.io/badge/stars-${totalStars}-yellow)
+![Updated](https://img.shields.io/badge/updated-${date}-blue)
+
+${t.intro}
+
+${t.stats.map((s) => `- ${s}`).join('\n')}
+
+## ${t.tocTitle}
+
+${toc(lang)}
+
+${sections(lang)}
+
+## ${t.criteriaTitle}
+
+${t.criteria.map((s) => `- ${s}`).join('\n')}
+
+## ${t.disclaimerTitle}
+
+${t.disclaimer}
+
+## ${t.contributeTitle}
+
+${t.contributeIntro}
+
+${t.contributeSteps.map((s, i) => `${i + 1}. ${s}`).join('\n')}
+
+## ${t.updateTitle}
+
+${t.updateIntro}
+
+\`\`\`bash
+node scripts/collect.mjs  ${t.updateComments[0]}
+node scripts/update.mjs   ${t.updateComments[1]}
+\`\`\`
+
+## ${t.licenseTitle}
+
+[![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
+`;
+};
+
+writeFileSync(join(root, 'README.md'), render('en'));
+writeFileSync(join(root, 'README.zh-CN.md'), render('zh'));
+console.log(`✅ README 已更新：${fetched.length} 个项目，${fmt(totalStars)} star（README.md / README.zh-CN.md）`);

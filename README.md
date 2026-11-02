@@ -1,0 +1,483 @@
+# Awesome NS [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+**English** · [简体中文](README.zh-CN.md)
+
+![Projects](https://img.shields.io/badge/projects-305-brightgreen)
+![Stars](https://img.shields.io/badge/stars-186167-yellow)
+![Updated](https://img.shields.io/badge/updated-2026-11-02-blue)
+
+> Every GitHub project related to the Nintendo Switch and Switch 2 with **more than 30 stars** — custom firmware, exploits, emulators, homebrew, dumping and packing tools, cheats, Amiibo, controllers and streaming.
+
+- **305** projects · **186,167** stars in total
+- Data synced on 2026-11-02 · 15 archived repositories (🪦) · 132 auto-collected entries (🆕)
+- Sorted by stars; new repositories are harvested and classified, and star counts are refreshed, every 24 hours by GitHub Actions
+
+## Contents
+
+- [🧬 Custom Firmware & Boot Chain](#-custom-firmware--boot-chain)
+- [🔓 Exploits & Jailbreak](#-exploits--jailbreak)
+- [🆕 Nintendo Switch 2](#-nintendo-switch-2)
+- [🎮 Emulators on PC & Mobile](#-emulators-on-pc--mobile)
+- [🕹️ Ports & Recompilations on Switch](#-ports--recompilations-on-switch)
+- [🧩 Sysmodules, Overlays & Saves](#-sysmodules-overlays--saves)
+- [📦 Dumping, Packing & Filesystem](#-dumping-packing--filesystem)
+- [🧪 Cheats, 60FPS & Patches](#-cheats-60fps--patches)
+- [🎨 Mods & Decompilation](#-mods--decompilation)
+- [🧿 Amiibo & NFC](#-amiibo--nfc)
+- [🎛️ Controllers & Input](#-controllers--input)
+- [📡 Streaming & Remote Play](#-streaming--remote-play)
+- [🌐 Online & Accounts](#-online--accounts)
+- [📺 Native Apps & Stores](#-native-apps--stores)
+- [🛠️ Libraries & Development](#-libraries--development)
+- [📚 Guides & Documentation](#-guides--documentation)
+
+### 🧬 Custom Firmware & Boot Chain
+
+Atmosphere, hekate, the Homebrew Launcher and firmware tooling.
+
+| Project | Star | Description |
+| :--- | ---: | :--- |
+| [Atmosphere-NX/Atmosphere](https://github.com/Atmosphere-NX/Atmosphere) | 20,275 | The main custom firmware for the Nintendo Switch |
+| [CTCaer/hekate](https://github.com/CTCaer/hekate) | 8,948 | GUI-based bootloader for payloads and dual-boot |
+| [THZoria/NX_Firmware](https://github.com/THZoria/NX_Firmware) | 4,874 | Archive of system firmware images |
+| [XorTroll/Goldleaf](https://github.com/XorTroll/Goldleaf) | 3,051 | Multipurpose installer and title manager |
+| [AtlasNX/Kosmos](https://github.com/AtlasNX/Kosmos) 🪦 | 2,093 | All-in-one CFW package (archived) |
+| [Team-Neptune/DeepSea](https://github.com/Team-Neptune/DeepSea) 🪦 | 2,021 | All-in-one CFW package (archived) |
+| [HamletDuFromage/aio-switch-updater](https://github.com/HamletDuFromage/aio-switch-updater) | 1,615 | Update CFW, cheats and firmware straight from the console |
+| [switchbrew/nx-hbmenu](https://github.com/switchbrew/nx-hbmenu) | 1,407 | The official Nintendo Switch homebrew menu |
+| [NaGaa95/sphaira](https://github.com/NaGaa95/sphaira) | 919 | Modern third-party homebrew launcher |
+| [rashevskyv/4IFIR](https://github.com/rashevskyv/4IFIR) 🆕 | 498 | Guide for using 4IFIR - ultimate CFW for overlocking Nintendo Switch |
+| [CatcherITGF/NX-Venom](https://github.com/CatcherITGF/NX-Venom) 🆕 | 427 | The ultimate all-in-one bundle for overclocking Nintendo Switch devices running Atmosphere CFW |
+| [switchbrew/nx-hbloader](https://github.com/switchbrew/nx-hbloader) | 416 | Host process that loads homebrew NROs |
+| [hanai3Bi/Switch-OC-Suite](https://github.com/hanai3Bi/Switch-OC-Suite) 🆕 | 359 | Overclocking suite for Nintendo Switch devices running Atmosphere CFW |
+| [Switch-Bros/Switch-Firmware](https://github.com/Switch-Bros/Switch-Firmware) | 234 | Another system firmware mirror |
+| [mologie/nxboot](https://github.com/mologie/nxboot) 🆕 | 197 | NXBoot is a Tegra (Nintendo Switch) payload injector for iOS and macOS devices. |
+| [vncsmnl/GNX](https://github.com/vncsmnl/GNX) 🆕 | 176 | 🎮 Brazilian All-in-One CFW package for the Nintendo Switch. |
+| [Atmosphere-NX/Atmosphere-libs](https://github.com/Atmosphere-NX/Atmosphere-libs) 🆕 | 173 | A collection of C++ libraries for development of system modules for the Nintendo Switch. |
+| [shadowninja108/exlaunch](https://github.com/shadowninja108/exlaunch) | 168 | Framework for injecting C/C++ into game processes |
+| [AfterHrs/prodkeys](https://github.com/AfterHrs/prodkeys) | 153 | prod.keys collection per firmware version |
+| [prayerie/CrystalRCM](https://github.com/prayerie/CrystalRCM) 🆕 | 130 | Native macOS Nintendo Switch payload launcher GUI which requires no dependencies |
+| [rajkosto/ChoiDujour](https://github.com/rajkosto/ChoiDujour) | 125 | Convert firmware update packages into installable images |
+| [blawar/goldbricks](https://github.com/blawar/goldbricks) | 114 | Community successor fork of Goldleaf |
+| [CaramelDunes/prodinfo_gen](https://github.com/CaramelDunes/prodinfo_gen) 🆕 | 94 | A Nintendo Switch payload that can generate minimal, console-unique, PRODINFO files. |
+| [fraxalotl/SwitchScript](https://github.com/fraxalotl/SwitchScript) 🆕 | 66 | A script to download the latest Hekate/Nyx, Atmosphere, and SigPatches, and set the correct .ini's and payloads etc. |
+| [Atmosphere-NX/hac2l](https://github.com/Atmosphere-NX/hac2l) | 58 | Next-generation rewrite of hactool |
+| [mlemiam/Vanillatmosphere](https://github.com/mlemiam/Vanillatmosphere) 🆕 | 42 | A truly atmosphere cfw vanilla pack for the Nintendo switch  |
+| [kingkundo/super-payload-launcher](https://github.com/kingkundo/super-payload-launcher) 🆕 | 34 | A new, pretty, simple, cross-platform GUI-based tool for injecting payloads onto your Switch to boot into Atmosphere, Hekate, Android etc! Available for Windows, MacOS and Linux. |
+
+### 🔓 Exploits & Jailbreak
+
+Fusée Gelée, payload injectors, exploit toolkits and the Switch 2 ns2jb chain.
+
+| Project | Star | Description |
+| :--- | ---: | :--- |
+| [eliboa/TegraRcmGUI](https://github.com/eliboa/TegraRcmGUI) | 2,329 | Windows GUI for sending Fusée Gelée payloads |
+| [MenosGrante/Rekado](https://github.com/MenosGrante/Rekado) | 1,345 | Payload launcher and serial-number checker |
+| [reswitched/pegaswitch](https://github.com/reswitched/pegaswitch) 🪦 | 938 | Early WebKit exploit toolkit (archived) |
+| [DavidBuchanan314/NXLoader](https://github.com/DavidBuchanan314/NXLoader) | 561 | Trigger Fusée payloads from stock Android |
+| [Ginurx/fusee_gelee_explained_in_chinese](https://github.com/Ginurx/fusee_gelee_explained_in_chinese) | 222 | Chinese deep-dive into the Fusée Gelée exploit |
+| [LiveOverflow/lo_nintendoswitch](https://github.com/LiveOverflow/lo_nintendoswitch) 🆕 | 212 | Some of my PoC stuff for the Nintendo Switch |
+| [atlas44/web-fusee-launcher](https://github.com/atlas44/web-fusee-launcher) | 179 | Send Fusée payloads straight from a browser |
+| [rajkosto/TegraRcmSmash](https://github.com/rajkosto/TegraRcmSmash) | 163 | C++ reimplementation of fusee-launcher |
+| [nh-server/fusee-interfacee-tk](https://github.com/nh-server/fusee-interfacee-tk) 🪦 | 148 | macOS payload injector (archived) |
+| [DialingSpoon527/seedsow-lua-editor](https://github.com/DialingSpoon527/seedsow-lua-editor) | 143 | Lua export and editor for the seedsow demo exploit |
+| [rajkosto/memloader](https://github.com/rajkosto/memloader) 🆕 | 123 | fusee payload that loads payloads from microsd/USB and boots them on the AArch64 CPU of the Nintendo Switch |
+| [DavidBuchanan314/fusee-nano](https://github.com/DavidBuchanan314/fusee-nano) | 98 | Minimal Fusée reimplementation for cheap routers |
+| [mhzsajan/ns2jb](https://github.com/mhzsajan/ns2jb) | 83 | Reworked Switch 2 filesystem jailbreak (ns2jb) |
+| [DavidBuchanan314/fusee-lede](https://github.com/DavidBuchanan314/fusee-lede) | 55 | Turn cheap routers into Fusée payload injectors |
+| [atlas44/sam-fusee-launcher](https://github.com/atlas44/sam-fusee-launcher) 🆕 | 54 | Fusee Launcher for the SparkFun SAMD21 breakout boards |
+| [rajkosto/briccmii](https://github.com/rajkosto/briccmii) 🆕 | 50 | fusee payload that corrupts (or fixes) the first byte of every BCT's pubkey in BOOT0 of a Nintendo Switch. |
+| [cpypwn/elf2jb](https://github.com/cpypwn/elf2jb) | 38 | Standalone ns2jb host for jailbroken PS5 consoles |
+| [NX2-Homebrew-Research/nx2-jailbreak-bootstrapper](https://github.com/NX2-Homebrew-Research/nx2-jailbreak-bootstrapper) | 35 | USB-C jailbreak bootstrapper for Switch 2 up to 23.0.1 |
+
+### 🆕 Nintendo Switch 2
+
+Emulators, jailbreaks, controller drivers and hardware for the second-gen console.
+
+| Project | Star | Description |
+| :--- | ---: | :--- |
+| [Djihads80/Eglantine](https://github.com/Djihads80/Eglantine) | 2,146 | VERY experimental Nintendo Switch 2 emulator |
+| [0xNikilite/oboromi](https://github.com/0xNikilite/oboromi) | 1,403 | Proof-of-concept Switch 2 emulator |
+| [pound-emu/pound](https://github.com/pound-emu/pound) | 1,235 | Open-source emulator targeting Switch 1 and 2 |
+| [misshexa66/OunceCake](https://github.com/misshexa66/OunceCake) 🆕 | 564 | Tool to dump unencrypted romFS and exeFS for Switch 2 games |
+| [NVNTLabs/switch2-SDEX2M2](https://github.com/NVNTLabs/switch2-SDEX2M2) | 537 | Micro SD Express to M.2 NVMe adapter for Switch 2 |
+| [8borane8/s2pipe](https://github.com/8borane8/s2pipe) | 120 | Self-hosted cloud gaming for a Nintendo Switch 2 |
+| [shuffle2/nx2elf](https://github.com/shuffle2/nx2elf) | 115 | Convert Switch 2 executables into ELF files |
+| [a55uka/nup](https://github.com/a55uka/nup) | 114 | Clean-room container format for unencrypted NX binaries |
+| [heydemoura/EglantinePS5](https://github.com/heydemoura/EglantinePS5) 🆕 | 103 | VERY experimental Nintendo Switch 2 emulator port for PS5 |
+| [OZORDI/JoyCon2Mac](https://github.com/OZORDI/JoyCon2Mac) | 88 | DriverKit app for Joy-Con 2 on macOS |
+| [JoeGeC/joycon2android](https://github.com/JoeGeC/joycon2android) | 66 | Use Joy-Con 2 as a system-wide gamepad on Android |
+| [dougchansan/ns2-savekit](https://github.com/dougchansan/ns2-savekit) | 59 | Read and write Switch 2 saves over an ns2jb session |
+| [Nohzockt/Switch2-Controllers](https://github.com/Nohzockt/Switch2-Controllers) | 53 | Collection of Switch 2 controller tools with a GUI |
+| [alula/beetool](https://github.com/alula/beetool) | 47 | hactool with Nintendo Switch 2 (Ounce) support |
+| [PHENGOX/Instaurix](https://github.com/PHENGOX/Instaurix) 🆕 | 47 | Experimental C++20 emulator targeting the Nintendo Switch 2. ARM64 interpreter, ELF/NRO loading, and HLE system services are under development. No games are currently compatible. |
+| [murphyjt/wavebird](https://github.com/murphyjt/wavebird) | 42 | Switch 2 controller bridge for macOS |
+| [Jmesmykil/switch2-captive-portal-research](https://github.com/Jmesmykil/switch2-captive-portal-research) 🆕 | 38 | Local captive portal and browser research bench for reproducible Switch 2 observations |
+| [mlstr0m/switch2bridge-macos](https://github.com/mlstr0m/switch2bridge-macos) 🆕 | 36 | Bluetooth bridge for the Nintendo Switch 2 Pro Controller on macOS. |
+| [Stewared/MiiJS](https://github.com/Stewared/MiiJS) 🆕 | 33 | MiiJS is a comprehensive JavaScript library for reading, writing, converting, and rendering Nintendo Mii data. Supports Wii, DS, 3DS, Wii U, Switch, Switch 2, Amiibo, Tomodachi Life, Miitomo, QR Codes, Studio Codes, Special Miis, and virtually every known Mii format. Powering https://infinimii.com |
+
+### 🎮 Emulators on PC & Mobile
+
+Running Switch games on PC, Android and iOS, including forks and installers.
+
+| Project | Star | Description |
+| :--- | ---: | :--- |
+| [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) | 2,838 | Play your own Switch games on iPhone and iPad |
+| [strato-emu/strato](https://github.com/strato-emu/strato) | 2,352 | Run Switch homebrew and games on Android |
+| [V380-Ori/Astris.Binaries](https://github.com/V380-Ori/Astris.Binaries) | 1,509 | Ryujinx-based Astris emulator binaries |
+| [xerpi/vita2hos](https://github.com/xerpi/vita2hos) | 1,254 | PlayStation Vita to Horizon OS translation layer |
+| [shirai91/nx2android](https://github.com/shirai91/nx2android) 🆕 | 607 | A compatibility layer for porting Switch games to Android, one game at a time |
+| [SamoZ256/hydra](https://github.com/SamoZ256/hydra) 🆕 | 474 | A Nintendo Switch emulator for macOS |
+| [mamcjr/BOTWRecompAndroid](https://github.com/mamcjr/BOTWRecompAndroid) 🆕 | 467 | Static recompilation of The Legend of Zelda: Breath of the Wild (Switch 1.0.0 / 1.6.0 / 1.8.2) for Android - no game files included |
+| [new-coke/strikers](https://github.com/new-coke/strikers) 🆕 | 376 | Super Mario Strikers for PC, Mac, Linux & Nintendo Switch. Ported from decompiled code. Not a recompilation. |
+| [amakvana/EzYuzu](https://github.com/amakvana/EzYuzu) | 305 | Portable updater for standalone yuzu builds |
+| [Ghael-V/Lemon-Project](https://github.com/Ghael-V/Lemon-Project) | 285 | Android-only Switch emulator for Adreno GPUs |
+| [kentjhall/mizu](https://github.com/kentjhall/mizu) | 234 | GPU emulation and loader to run apps under Horizon Linux |
+| [sinscove/Yuzu-Updater](https://github.com/sinscove/Yuzu-Updater) 🪦 | 206 | Updater for yuzu Early Access (archived) |
+| [vricosti/ruzu-emu](https://github.com/vricosti/ruzu-emu) | 198 | Switch emulator written in Rust, ported from yuzu and eden |
+| [RKX1209/nsemu](https://github.com/RKX1209/nsemu) 🆕 | 197 | Experimental Nintendo Switch emulator |
+| [nullstalgia/UARTSwitchCon](https://github.com/nullstalgia/UARTSwitchCon) 🆕 | 179 | ESP32 and Arduino (AVR) compatible, UART controlled Nintendo Switch controller emulators. |
+| [bgyss/SwitchRecomp](https://github.com/bgyss/SwitchRecomp) 🆕 | 129 | Preservation-focused static recompilation research for Nintendo Switch. |
+| [MostlyWhat/128Bit-Yuzu-Installer](https://github.com/MostlyWhat/128Bit-Yuzu-Installer) 🪦 | 112 | Installer for yuzu Early Access (archived) |
+| [Glumboi/GlumSak](https://github.com/Glumboi/GlumSak) 🪦 | 109 | Shader setup helper for yuzu and Ryujinx (archived) |
+| [chiyuki0325/RyujinxCN](https://github.com/chiyuki0325/RyujinxCN) | 103 | Simplified Chinese localization of the Ryujinx GTK UI |
+| [noumidev/Nozomi](https://github.com/noumidev/Nozomi) 🆕 | 98 | Experimental HLE Switch emulator |
+| [HimDek/yuzu-Early-Access-Launcher](https://github.com/HimDek/yuzu-Early-Access-Launcher) | 90 | Launcher that fetches yuzu Early Access builds and keys |
+| [Cor3Duo/kirikae](https://github.com/Cor3Duo/kirikae) 🆕 | 83 | Static recompiler that turns Nintendo Switch executables into native PC programs, written in Rust. |
+| [edisionnano/Pine-jinx](https://github.com/edisionnano/Pine-jinx) | 60 | A local Ryujinx installer for Linux |
+| [JDHatten/Switch-Save-Game-Transfer](https://github.com/JDHatten/Switch-Save-Game-Transfer) 🆕 | 59 | This script will allow you to easily transfer your game save files between Ryujinx and Yuzu Switch emulators. |
+| [IamSanjid/RMB](https://github.com/IamSanjid/RMB) | 47 | Mouse panning helper for Ryujinx |
+| [zhuowei/ryujinx-ios](https://github.com/zhuowei/ryujinx-ios) | 46 | Experiment porting Ryujinx to Apple Silicon and iOS |
+| [K4rian/docker-yuzu-room](https://github.com/K4rian/docker-yuzu-room) 🆕 | 46 | A Docker image for the yuzu dedicated multiplayer server based on Alpine Linux. |
+| [alechurri/nx-on-orbis](https://github.com/alechurri/nx-on-orbis) | 45 | Eden Switch emulator ported to a jailbroken PS4 Pro |
+
+### 🕹️ Ports & Recompilations on Switch
+
+Other platforms' games and emulation frontends running as Switch homebrew.
+
+| Project | Star | Description |
+| :--- | ---: | :--- |
+| [ticohq/tico](https://github.com/ticohq/tico) | 1,428 | Controller-first custom emulation frontend for Switch |
+| [EasyRPG/Player](https://github.com/EasyRPG/Player) | 1,252 | RPG Maker 2000/2003 interpreter with a Switch build |
+| [lantus/devilution-nx](https://github.com/lantus/devilution-nx) | 890 | Diablo ported to run natively on Switch |
+| [StevensND/nfsmw-nx](https://github.com/StevensND/nfsmw-nx) 🆕 | 259 | A native Nintendo Switch port of Need For Speed Most Wanted 2005 (Xbox 360 Version) |
+| [antoxa2584x/nfsu2-sw](https://github.com/antoxa2584x/nfsu2-sw) | 188 | Need for Speed Underground 2 port from the original Xbox |
+| [dougchansan/mk8-recomp](https://github.com/dougchansan/mk8-recomp) | 141 | Mario Kart 8 AArch64 code statically recompiled to x86-64 |
+| [SirSamael/ppsspp-switch-community-build](https://github.com/SirSamael/ppsspp-switch-community-build) | 112 | Modern community PPSSPP build for Switch |
+| [HDErick/BO2-Requiem-NX](https://github.com/HDErick/BO2-Requiem-NX) | 107 | Black Ops 2 Requiem port for the Nintendo Switch |
+| [centollOS/SwitchWaker](https://github.com/centollOS/SwitchWaker) | 96 | The Wind Waker GameCube build running natively on Switch |
+| [cutarev/sh2-nx](https://github.com/cutarev/sh2-nx) | 53 | Silent Hill 2 statically recompiled to run on Switch |
+
+### 🧩 Sysmodules, Overlays & Saves
+
+Overclocking, FTP, cheat engines, Tesla overlays and save managers.
+
+| Project | Star | Description |
+| :--- | ---: | :--- |
+| [BernardoGiordano/Checkpoint](https://github.com/BernardoGiordano/Checkpoint) | 3,118 | Fast homebrew save manager for 3DS and Switch |
+| [J-D-K/JKSV](https://github.com/J-D-K/JKSV) | 1,934 | Save manager for dumping and restoring saves |
+| [WerWolv/EdiZon](https://github.com/WerWolv/EdiZon) | 1,303 | Save editor and memory trainer frontend |
+| [exelix11/SwitchThemeInjector](https://github.com/exelix11/SwitchThemeInjector) | 1,263 | Create and inject custom system themes |
+| [retronx-team/sys-clk](https://github.com/retronx-team/sys-clk) | 1,179 | Overclocking and underclocking sysmodule with a frontend |
+| [WerWolv/Tesla-Menu](https://github.com/WerWolv/Tesla-Menu) | 1,126 | The Nintendo Switch overlay menu |
+| [cathery/sys-con](https://github.com/cathery/sys-con) | 1,114 | Sysmodule adding third-party controller support |
+| [joel16/NX-Shell](https://github.com/joel16/NX-Shell) | 1,076 | A multi-purpose file manager |
+| [Horizon-OC/Horizon-OC](https://github.com/Horizon-OC/Horizon-OC) | 265 | Open-source overclocking tool for Atmosphere |
+| [WerWolv/libtesla](https://github.com/WerWolv/libtesla) 🆕 | 253 | The support library for Tesla overlays |
+| [n00mkrad/tesla-overlays-list](https://github.com/n00mkrad/tesla-overlays-list) | 231 | Central list of all Tesla overlays |
+| [jakibaki/sys-netcheat](https://github.com/jakibaki/sys-netcheat) | 227 | Open-source cheat engine running on the console |
+| [jakibaki/sys-ftpd](https://github.com/jakibaki/sys-ftpd) | 130 | FTP daemon as a Switch sysmodule |
+| [misson20000/exefs_patches](https://github.com/misson20000/exefs_patches) | 130 | ExeFS patches loaded by Atmosphere |
+| [SunResearchInstitute/SwitchPresence-Rewritten](https://github.com/SunResearchInstitute/SwitchPresence-Rewritten) 🪦 | 130 | Rewritten Discord presence server (archived) |
+| [jakibaki/hid-mitm](https://github.com/jakibaki/hid-mitm) | 105 | Mitm the Horizon HID service for third-party controllers |
+| [Random06457/SwitchPresence](https://github.com/Random06457/SwitchPresence) | 85 | Custom sysmodule for Discord Rich Presence |
+| [J-D-K/PNGShot](https://github.com/J-D-K/PNGShot) | 80 | Sysmodule that exports screenshots as PNG |
+| [WerWolv/Tesla-Template](https://github.com/WerWolv/Tesla-Template) 🆕 | 51 | A template repository for Tesla Overlay Homebrews |
+| [yellows8/switch_sysmodule](https://github.com/yellows8/switch_sysmodule) 🆕 | 47 | Custom sysmodule for Nintendo Switch for native RPC. |
+| [nookingtons/network_mitm](https://github.com/nookingtons/network_mitm) 🆕 | 40 | Nintendo Switch Network mitm sysmodule |
+
+### 📦 Dumping, Packing & Filesystem
+
+Parse, compress, install and back up NSP, NSZ and XCI files.
+
+| Project | Star | Description |
+| :--- | ---: | :--- |
+| [nicoboss/nsz](https://github.com/nicoboss/nsz) | 2,456 | Homebrew-compatible NSP and XCI compressor |
+| [julesontheroad/NSC_BUILDER](https://github.com/julesontheroad/NSC_BUILDER) | 2,075 | Batch clean, compress and rebuild game dumps |
+| [Huntereb/Awoo-Installer](https://github.com/Huntereb/Awoo-Installer) | 1,935 | No-nonsense NSP, NSZ, XCI and XCZ installer |
+| [DarkMatterCore/nxdumptool](https://github.com/DarkMatterCore/nxdumptool) 🪦 | 1,359 | Dump XCI, NSP and HFS0 data from the console (archived) |
+| [SciresM/hactool](https://github.com/SciresM/hactool) | 1,266 | Parse, decrypt and extract common Switch file formats |
+| [eliboa/NxNandManager](https://github.com/eliboa/NxNandManager) | 987 | Explore, back up, mount and resize the NAND |
+| [a1ex4/ownfoil](https://github.com/a1ex4/ownfoil) | 952 | Library manager with automated maintenance tasks |
+| [GerbilSoft/rom-properties](https://github.com/GerbilSoft/rom-properties) | 673 | ROM properties shell extension with NX image support |
+| [StudentBlake/XCI-Explorer](https://github.com/StudentBlake/XCI-Explorer) | 447 | Browse the contents of XCI dumps |
+| [luketanti/CyberFoil](https://github.com/luketanti/CyberFoil) | 384 | Another NSP, NSZ, XCI and XCZ installer |
+| [blawar/tinleaf](https://github.com/blawar/tinleaf) | 304 | Awoo-derived installer |
+| [Root-MtX/Nro2Nsp](https://github.com/Root-MtX/Nro2Nsp) | 290 | Wrap homebrew NROs into installable NSPs |
+| [nozwock/yanu](https://github.com/nozwock/yanu) 🆕 | 268 | Yet Another NSP Updater for Skyline |
+| [wetor/ONScripter-jh-Switch](https://github.com/wetor/ONScripter-jh-Switch) 🆕 | 221 | ONScripter-jh for Nintendo Switch |
+| [smarkyie/NSP-Box](https://github.com/smarkyie/NSP-Box) | 173 | Experimental Switch 2 game packager |
+| [sthetix/NANDFixPro](https://github.com/sthetix/NANDFixPro) 🆕 | 130 | A comprehensive GUI tool for Nintendo Switch NAND repair, designed to simplify complex recovery processes into a user-friendly, step-by-step interface. |
+| [rajkosto/biskeydump](https://github.com/rajkosto/biskeydump) 🆕 | 130 | fusee payload that dumps your BIS keys |
+| [Destiny1984/XCI-Cutter](https://github.com/Destiny1984/XCI-Cutter) 🪦 | 129 | Trim unused space from XCI dumps (archived) |
+| [ignasurba/mmcblkNX](https://github.com/ignasurba/mmcblkNX) 🆕 | 119 | Hardware eMMC reader capable of reading Nintendo Switch boot0, boot1 and rawnand |
+| [ivaano/NsxLibraryManager](https://github.com/ivaano/NsxLibraryManager) | 109 | Another library manager for NSP and NSZ files |
+| [vinicioslc/tinfoil-hat](https://github.com/vinicioslc/tinfoil-hat) | 100 | Serve your dumps from a personal server |
+| [nicoboss/nsZip](https://github.com/nicoboss/nsZip) 🆕 | 94 | nsZip is a tool to compress/decompress Nintendo Switch games using the here specified NSZ file format |
+| [duck-psycho/nsz-converter](https://github.com/duck-psycho/nsz-converter) 🆕 | 71 | Android application for converting(decompressing) NSZ files to NSP |
+| [FerasArabiat/SplitNSP-Swift-GUI](https://github.com/FerasArabiat/SplitNSP-Swift-GUI) 🆕 | 49 | MacOS Split Nintendo Switch NSP to FAT32 friendly sizes. |
+| [CNX17/NSP-Auto-Installer-Maker](https://github.com/CNX17/NSP-Auto-Installer-Maker) 🆕 | 38 | App to create a  Installer NSP with content like retroroms or Homebrews for Nintendo Switch |
+| [choss/java-xci-splitter](https://github.com/choss/java-xci-splitter) 🆕 | 34 | split, trim xci & nsp files for nintendo switch, written in java |
+| [micherwa/nsz-to-nsp](https://github.com/micherwa/nsz-to-nsp) 🆕 | 33 | 高效、可靠的 NSZ文件批量转换工具 |
+| [davFaithid/NSP-to-XCI-Converter](https://github.com/davFaithid/NSP-to-XCI-Converter) 🆕 | 31 | Converts NSP (Nintendo Switch Package) a.k.a. eShop games or DLC to XCI (NX Cartridge Image) Format |
+
+### 🧪 Cheats, 60FPS & Patches
+
+Cheat databases, graphics patches and automatic updaters.
+
+| Project | Star | Description |
+| :--- | ---: | :--- |
+| [ChanseyIsTheBest/NX-60FPS-RES-GFX-Cheats](https://github.com/ChanseyIsTheBest/NX-60FPS-RES-GFX-Cheats) | 895 | Database of 60FPS, resolution and graphics cheats |
+| [ibnux/switch-cheat](https://github.com/ibnux/switch-cheat) | 700 | Nintendo Switch cheat database |
+| [bad1dea/NXCheats](https://github.com/bad1dea/NXCheats) | 679 | Community collection of cheats |
+| [WerWolv/EdiZon_CheatsConfigsAndScripts](https://github.com/WerWolv/EdiZon_CheatsConfigsAndScripts) | 545 | Official EdiZon configs and editor scripts |
+| [HamletDuFromage/switch-cheats-db](https://github.com/HamletDuFromage/switch-cheats-db) | 424 | A database of cheats for the Nintendo Switch |
+| [skylar2k/SXOS-CheatDB](https://github.com/skylar2k/SXOS-CheatDB) | 358 | Cheat database for Team Xecuter's SXOS |
+| [zzpong/Interactive-ASM-Cheats-Updater](https://github.com/zzpong/Interactive-ASM-Cheats-Updater) | 257 | One-click updater for interactive ASM cheats |
+| [tomvita/MyNXCheats](https://github.com/tomvita/MyNXCheats) | 239 | Cheats collected and written by tomvita |
+| [StevensND/ue4-emuswitch-60fps](https://github.com/StevensND/ue4-emuswitch-60fps) | 155 | 60FPS mods for Unreal Engine titles locked to 30FPS |
+| [Arch9SK7/MyNXCheats](https://github.com/Arch9SK7/MyNXCheats) | 151 | Atmosphere cheat codes for various games |
+| [HamletDuFromage/switch-cheats-updater](https://github.com/HamletDuFromage/switch-cheats-updater) 🪦 | 147 | On-console cheat updater (archived) |
+| [tomvita/NXCheatCode](https://github.com/tomvita/NXCheatCode) | 107 | Cheat code collection for Switch titles |
+| [solleo1989/SwitchCheatCodeManager](https://github.com/solleo1989/SwitchCheatCodeManager) 🆕 | 40 | A Nintendo Switch Cheat Code Management Tool |
+
+### 🎨 Mods & Decompilation
+
+Modding frameworks, mod managers and game decompilation projects.
+
+| Project | Star | Description |
+| :--- | ---: | :--- |
+| [zeldaret/botw](https://github.com/zeldaret/botw) | 2,427 | Decompilation of Breath of the Wild 1.5.0 |
+| [amakvana/SwitchEmuModDownloader](https://github.com/amakvana/SwitchEmuModDownloader) | 728 | Cross-platform one-click mod downloader |
+| [StevensND/switch-port-mods](https://github.com/StevensND/switch-port-mods) 🆕 | 632 | Nintendo Switch Mods for some games. Mainly made + focus on Switch Emulators. This is my main mods repository. However don't forget to check the UE repository too. |
+| [yuzu-mirror/yuzu-mod-archive](https://github.com/yuzu-mirror/yuzu-mod-archive) | 597 | Archive of mods from the yuzu era |
+| [Raytwo/ARCropolis](https://github.com/Raytwo/ARCropolis) | 393 | Modding framework for Super Smash Bros. Ultimate |
+| [TOM-BadEN/NX-Mod-Manager](https://github.com/TOM-BadEN/NX-Mod-Manager) 🆕 | 245 | Nintendo Switch Mod Manager |
+| [zaksabeast/CaptureSight](https://github.com/zaksabeast/CaptureSight) | 166 | Tesla overlay showing Pokémon game info |
+| [vasilvestre/totk-mod-manager-for-switch-emulators](https://github.com/vasilvestre/totk-mod-manager-for-switch-emulators) | 151 | Mod manager for Tears of the Kingdom |
+| [StevensND/ghidra-port-mods-guide](https://github.com/StevensND/ghidra-port-mods-guide) | 47 | Ghidra and IDA guide for updating game mods |
+| [pixelomer/Celeste-FMOD2](https://github.com/pixelomer/Celeste-FMOD2) 🆕 | 47 | Utilities for getting FMOD2 to work with Celeste's Linux build on the Nintendo Switch (and other devices as well) |
+
+### 🧿 Amiibo & NFC
+
+Amiibo data, writers, emulation and Flipper Zero integrations.
+
+| Project | Star | Description |
+| :--- | ---: | :--- |
+| [Gioman101/FlipperAmiibo](https://github.com/Gioman101/FlipperAmiibo) | 3,648 | Amiibo data prepared for the Flipper Zero |
+| [HiddenRamblings/TagMo](https://github.com/HiddenRamblings/TagMo) | 3,222 | PC-side tool for writing Amiibo tags |
+| [AmiiboDB/Amiibo](https://github.com/AmiiboDB/Amiibo) | 2,386 | Database of Amiibo .bin and .nfc files |
+| [solosky/pixl.js](https://github.com/solosky/pixl.js) | 1,443 | An Amiibo emulator in software |
+| [miffycs/Animal-Crossing-Amiibo](https://github.com/miffycs/Animal-Crossing-Amiibo) | 988 | Step-by-step guide to Animal Crossing Amiibo cards |
+| [N3evin/AmiiboAPI](https://github.com/N3evin/AmiiboAPI) 🪦 | 567 | A RESTful API for Amiibo data (archived) |
+| [hax0kartik/wumiibo](https://github.com/hax0kartik/wumiibo) | 497 | Amiibo emulation for the Nintendo 3DS |
+| [socram8888/amiitool](https://github.com/socram8888/amiitool) | 309 | Reverse-engineered Amiibo cryptography |
+| [Grewdon/AmiiboGhost](https://github.com/Grewdon/AmiiboGhost) | 241 | A repository gathering Amiibo .bin dumps |
+| [CompSciOrBust/Amiigo](https://github.com/CompSciOrBust/Amiigo) | 233 | On-console NFC emulation UI |
+| [AcK77/AmiiBomb-uino](https://github.com/AcK77/AmiiBomb-uino) 🪦 | 222 | Amiibo cloning with an Arduino (archived) |
+| [Lucaslhm/AmiiboFlipperConverter](https://github.com/Lucaslhm/AmiiboFlipperConverter) | 202 | Convert Amiibo .bin files for the Flipper Zero |
+| [Gustavas007/flipper_zero_amiibo](https://github.com/Gustavas007/flipper_zero_amiibo) | 190 | All Amiibo figures for Flipper Zero emulation |
+| [FuryBaguette/AmiiSwap](https://github.com/FuryBaguette/AmiiSwap) 🪦 | 173 | On-console Amiibo manager for Emuiibo (archived) |
+| [SkyoKen/RasCon_NS](https://github.com/SkyoKen/RasCon_NS) | 171 | Raspberry Pi controller with Amiibo emulation |
+| [Lanjelin/AmiiboConverter](https://github.com/Lanjelin/AmiiboConverter) | 165 | Convert, duplicate and randomize Amiibo data |
+| [HiddenRamblings/Thenaya](https://github.com/HiddenRamblings/Thenaya) | 137 | TagMo for the 3DS, proof of concept |
+| [cmdwtf/Odiin](https://github.com/cmdwtf/Odiin) | 135 | ISO 14443-A magic-card implementation on nRF52840 |
+| [garrett-davidson/pimiibo](https://github.com/garrett-davidson/pimiibo) | 128 | A tool to create your own Amiibo |
+| [konstantin-kelemen/arduino-amiibo-tools](https://github.com/konstantin-kelemen/arduino-amiibo-tools) | 117 | Arduino sketches to play with Amiibo |
+| [Slluxx/AmiiboGenerator](https://github.com/Slluxx/AmiiboGenerator) 🪦 | 91 | Generate every Amiibo directly on the console (archived) |
+| [neverfa11ing/FlipperAmiibosNFC](https://github.com/neverfa11ing/FlipperAmiibosNFC) | 90 | .nfc dumps usable by emulators and Flipper |
+| [hax0kartik/amiibo-generator](https://github.com/hax0kartik/amiibo-generator) | 86 | Amiibo generator for Wumiibo |
+| [Xerxes3rd/Wifiibo](https://github.com/Xerxes3rd/Wifiibo) 🆕 | 74 | Application and supporting library to manage amiibos using an ESP8266 |
+| [arslan2012/CattleGrid](https://github.com/arslan2012/CattleGrid) 🆕 | 69 | CattleGrid, an app that makes amiibos using ntag215 on iPhones |
+| [nccgroup/proxmark3-amiimicyou](https://github.com/nccgroup/proxmark3-amiimicyou) 🆕 | 60 | Proxmark3 Amiibo simulator as shown at Recon Montreal 2018 |
+| [odwdinc/SSBU_Amiibo](https://github.com/odwdinc/SSBU_Amiibo) 🆕 | 55 | Just a start for the Amiibo editor  |
+| [DarkIrata/AmiiboSN-Changer](https://github.com/DarkIrata/AmiiboSN-Changer) 🆕 | 48 | Application to bulk change one or more (only gui) serial numbers of amiibos |
+| [codlab/amiibo](https://github.com/codlab/amiibo) 🆕 | 47 | AmiiManage, manage your amiibos |
+| [jozz024/smash-amiibo-editor](https://github.com/jozz024/smash-amiibo-editor) 🆕 | 44 | amiibo editor for Super Smash Bros. Ultimate |
+| [Gutierre0x80/FlipperAmiiboCollection](https://github.com/Gutierre0x80/FlipperAmiiboCollection) 🆕 | 44 | 900+ ready-to-use Amiibo NFC files for Flipper Zero, covering nearly the entire Nintendo Switch Amiibo catalog — cleaned, deduplicated, organized and NTAG215-fixed. |
+| [tobywf/pyamiibo](https://github.com/tobywf/pyamiibo) 🆕 | 42 | PyAmiibo is a library for manipulating Amiibo dumps. |
+| [EdwynZN/amiibo_network](https://github.com/EdwynZN/amiibo_network) 🆕 | 38 | Amiibo Network App  |
+| [Firefox2100/ami-tool](https://github.com/Firefox2100/ami-tool) 🆕 | 32 | An Amiibo toolkit app for Flipper Zero |
+| [kevinbrewster/TagWallet](https://github.com/kevinbrewster/TagWallet) 🆕 | 32 | TagWallet is an simple iOS app to manage MiFare NTAG215 NFC (e.g. Amiibo) tags. You can read tags, save the data dumps, and optionally write those data dumps to a new blank tag. |
+
+### 🎛️ Controllers & Input
+
+Joy-Con and Pro Controller drivers, emulation and bridges.
+
+| Project | Star | Description |
+| :--- | ---: | :--- |
+| [Davidobot/BetterJoy](https://github.com/Davidobot/BetterJoy) | 4,810 | Use Switch Pro, Joy-Con and SNES pads on Windows |
+| [dekuNukem/Nintendo_Switch_Reverse_Engineering](https://github.com/dekuNukem/Nintendo_Switch_Reverse_Engineering) | 3,802 | A look at the inner workings of Joy-Con and the console |
+| [ndeadly/MissionControl](https://github.com/ndeadly/MissionControl) | 3,601 | Use other consoles' controllers natively on Switch |
+| [mart1nro/joycontrol](https://github.com/mart1nro/joycontrol) | 1,368 | Emulate Switch controllers over Bluetooth |
+| [fossephate/JoyCon-Driver](https://github.com/fossephate/JoyCon-Driver) | 1,121 | vJoy feeder for Joy-Cons and the Pro Controller |
+| [Brikwerk/nxbt](https://github.com/Brikwerk/nxbt) | 1,043 | Control the console from a website, terminal or macro |
+| [JibbSmart/JoyShockMapper](https://github.com/JibbSmart/JoyShockMapper) 🆕 | 876 | A tool for PC gamers to play games with DualShock 4, DualSense, JoyCon, and Switch Pro Controllers. Gyro aiming, flick stick. |
+| [DanielOgorchock/joycond](https://github.com/DanielOgorchock/joycond) 🆕 | 543 | userspace daemon to combine joy-cons from the hid-nintendo kernel driver |
+| [TeamJCD/JoyConDroid](https://github.com/TeamJCD/JoyConDroid) 🆕 | 352 | **ROOT REQUIRED** Turn your Android device into a Controller for your Nintendo Switch |
+| [wchill/SwitchInputEmulator](https://github.com/wchill/SwitchInputEmulator) 🆕 | 318 | Nintendo Switch controller emulator that allows for serial input to control the Switch. Emulates a HORIPAD Wired Controller. |
+| [JibbSmart/JoyShockLibrary](https://github.com/JibbSmart/JoyShockLibrary) 🆕 | 317 | Read DualSense, DualShock 4, JoyCon, and Pro Controller input on PC -- compiled for Windows, but code should work on other platforms. |
+| [riking/joycon](https://github.com/riking/joycon) 🆕 | 297 | Joy-Con input driver for Linux |
+| [box2ai-robotics/joycon-robotics](https://github.com/box2ai-robotics/joycon-robotics) 🆕 | 256 | Joycon-Robotics: Low-Cost, Convenient Teleoperation for One- and Two-Arm Robots |
+| [DavidPagels/retro-pico-switch](https://github.com/DavidPagels/retro-pico-switch) 🆕 | 227 | Play Nintendo Switch Online N64 games using an Original N64 controller via a Raspberry Pi Pico! |
+| [xiyanxy/BetterJoy_CHS](https://github.com/xiyanxy/BetterJoy_CHS) 🆕 | 207 | 提供任天堂系列手柄与Cemu(搭配Cemuhook)、Citra、Dolphin、Yuzu等模拟器以及系统范围通用的XInput(DS4)支持，汉化定制版本 |
+| [suchipi/switch-joy-con](https://github.com/suchipi/switch-joy-con) 🆕 | 198 | Use Nintendo Switch Joy-Cons as input devices (Bluetooth) |
+| [tomayac/joy-con-webhid](https://github.com/tomayac/joy-con-webhid) 🆕 | 191 | Use the Nintendo Switch Joy-Cons via the WebHID API |
+| [tocoteron/joycon-python](https://github.com/tocoteron/joycon-python) 🆕 | 188 | driver for Joy-Con (Nintendo Switch) |
+| [magicien/JoyKeyMapper](https://github.com/magicien/JoyKeyMapper) 🆕 | 182 | Nintendo Joy-Con/ProController Key mapper for macOS |
+| [joaorb64/joycond-cemuhook](https://github.com/joaorb64/joycond-cemuhook) 🆕 | 177 | Support for cemuhook's UDP protocol for joycond devices |
+| [LuiCat/ArduinoTaikoController](https://github.com/LuiCat/ArduinoTaikoController) 🆕 | 161 | Sketch for Arduino based taiko game controller circuit for PC and Nintendo Switch |
+| [NathanReeves/BlueCubeMod](https://github.com/NathanReeves/BlueCubeMod) 🆕 | 159 | ESP32 GameCube Controller Bluetooth conversion for Nintendo Switch |
+| [TheFrano/joycon2cpp](https://github.com/TheFrano/joycon2cpp) 🆕 | 145 | repo for the joycon2cpp syncer script |
+| [redphx/joydance](https://github.com/redphx/joydance) 🆕 | 134 | Use Joy-Cons to play Ubisoft's Just Dance on all platforms |
+| [TheWaveWarden/SwitchProConLinuxUSB](https://github.com/TheWaveWarden/SwitchProConLinuxUSB) 🆕 | 131 | This repository aims to provide a linux driver for the Nintendo Switch Pro Controller when connected via USB. |
+| [KaiseiYokoyama/joycon-rs](https://github.com/KaiseiYokoyama/joycon-rs) 🆕 | 130 | Joy-Con library for Rust 🦀 🎮 |
+| [lefmarna/NintendoSwitchControlLibrary](https://github.com/lefmarna/NintendoSwitchControlLibrary) 🆕 | 126 | A library for microcontrollers that uses Arduino to automate Nintendo Switch games. |
+| [squirelo/Arduino-JoyCon-Library-for-Nintendo-Switch](https://github.com/squirelo/Arduino-JoyCon-Library-for-Nintendo-Switch) 🆕 | 123 | Transform your ATmega32u4 based Arduino boards into Nintendo Switch-compatible gamepads! This library enables the Arduino Leonardo, Micro, or compatible clones to be recognized as HID game controllers with customizable inputs. Featuring support for up to 16 buttons, a hat switch, and dual analog sticks with 8-bit precision |
+| [LeonChrome/XinHeLianSheng-Pro2-Bridge](https://github.com/LeonChrome/XinHeLianSheng-Pro2-Bridge) | 90 | Bridge the Switch 2 Pro Controller to Windows wirelessly |
+| [barhatsor/joycon.js](https://github.com/barhatsor/joycon.js) 🆕 | 90 | Add controller functionality to your JavaScript game. |
+| [Inokinoki/libjoycon](https://github.com/Inokinoki/libjoycon) 🆕 | 89 | A lib to encode/decode Joycon Bluetooth packet. |
+| [yuk27/BetterJoyForDolphin](https://github.com/yuk27/BetterJoyForDolphin) 🆕 | 71 |  Allows the Nintendo Switch Pro Controller and Joycons to be used with the Dolphin Emulator |
+| [mzyy94/nscon](https://github.com/mzyy94/nscon) 🆕 | 70 | Nintendo Switch Controller simulator written in go |
+| [Sopsy/joycon-turnoff](https://github.com/Sopsy/joycon-turnoff) 🆕 | 63 | A simple program to shut down Nintendo Switch controllers to preserve their battery. |
+| [nobonobo/joycon](https://github.com/nobonobo/joycon) 🆕 | 62 | Device access library for Joycon(Nintendo Switch) |
+| [magicien/JoyConSwift](https://github.com/magicien/JoyConSwift) 🆕 | 59 | IOKit wrapper for Nintendo Joy-Con and ProController (macOS, Swift) |
+| [gdsports/NSGadget_Pi](https://github.com/gdsports/NSGadget_Pi) 🆕 | 59 | Raspberry Pi impersonates Nintendo Switch controller |
+| [dekuNukem/joyAnalog](https://github.com/dekuNukem/joyAnalog) 🆕 | 59 | Custom board for Joycon input automation |
+| [erikmwerner/QJoyControl](https://github.com/erikmwerner/QJoyControl) 🆕 | 55 | Use Nintendo Switch JoyCons to control your Mac |
+| [mzyy94/joycon-toolweb](https://github.com/mzyy94/joycon-toolweb) 🆕 | 49 | Joy-Con and Pro Controller color modification tool |
+| [jpdante/UE4-JoyConDriver](https://github.com/jpdante/UE4-JoyConDriver) 🆕 | 49 | Unreal Engine 4/5 Nintendo Switch Joy Con Driver |
+| [wwwwwwzx/NXController](https://github.com/wwwwwwzx/NXController) 🆕 | 48 | Use keyboard to play Switch games |
+| [knflrpn/SwiCC_RP2040](https://github.com/knflrpn/SwiCC_RP2040) 🆕 | 46 | Switch Controller Controller for RP2040 boards |
+| [mumumusuc/joycon-toolkit](https://github.com/mumumusuc/joycon-toolkit) 🆕 | 43 | Joy-Con toolkit for Linux & Android |
+| [mumumusuc/Bluetooth-Joycon](https://github.com/mumumusuc/Bluetooth-Joycon) 🆕 | 43 | 用蓝牙Android9/LinuxBluez模拟NintendoSwitch的Pro手柄(Using Bluetooth to simulate a NintendoSwitch Pro-Controller) |
+| [ToadKing/switch-pro-x](https://github.com/ToadKing/switch-pro-x) 🆕 | 42 | A userland driver for the Nintendo Switch Pro controller in wired mode |
+| [esp32beans/switch_ESP32](https://github.com/esp32beans/switch_ESP32) 🆕 | 41 | Nintendo Switch Gamepad Arduino Library For ESP32S3 and ESP32S2 |
+| [Yamakaky/joy](https://github.com/Yamakaky/joy) 🆕 | 40 | Library and tools for working with Nintendo Switch JoyCon/Pro Controller |
+| [wazho/ns-joycon](https://github.com/wazho/ns-joycon) 🆕 | 36 | Extract data from connected Jon-Con of Nintendo Switch. |
+
+### 📡 Streaming & Remote Play
+
+Send console video to a PC, or play cloud games on the console.
+
+| Project | Star | Description |
+| :--- | ---: | :--- |
+| [exelix11/SysDVR](https://github.com/exelix11/SysDVR) | 2,045 | Stream games to a PC over USB or the network |
+| [XITRIX/Moonlight-Switch](https://github.com/XITRIX/Moonlight-Switch) | 1,681 | Moonlight client ported to the Nintendo Switch |
+| [DevL0rd/SkyNX](https://github.com/DevL0rd/SkyNX) 🆕 | 645 | Stream your PC games to your Nintendo Switch without Android! |
+| [jakibaki/In-Home-Switching](https://github.com/jakibaki/In-Home-Switching) 🆕 | 440 | Allows you to stream your PC display to your Nintendo Switch! |
+| [TomasUribe/switch-frame-tap](https://github.com/TomasUribe/switch-frame-tap) | 309 | Stream console video to a PC at up to 60FPS |
+| [rmrf404/green-nx](https://github.com/rmrf404/green-nx) | 157 | Xbox Cloud Gaming client for the Nintendo Switch |
+| [ursusworks/libnxbox](https://github.com/ursusworks/libnxbox) | 132 | Xbox Cloud Streaming client for the Nintendo Switch |
+| [javmarina/Nintendo-Switch-Remote-Control](https://github.com/javmarina/Nintendo-Switch-Remote-Control) 🆕 | 102 | Remote play system for the Nintendo Switch |
+| [kxn/nsteamlink](https://github.com/kxn/nsteamlink) 🆕 | 35 | Nintendo Switch Steam Remote Play client (homebrew, IHSlib + NVDEC + SDL2) |
+
+### 🌐 Online & Accounts
+
+Local-wireless over the internet, reverse-engineered account APIs and private servers.
+
+| Project | Star | Description |
+| :--- | ---: | :--- |
+| [Pugmatt/BedrockConnect](https://github.com/Pugmatt/BedrockConnect) | 2,189 | Join any Minecraft Bedrock server from a Switch |
+| [spacemeowx2/ldn_mitm](https://github.com/spacemeowx2/ldn_mitm) | 947 | Play local-wireless supported games online |
+| [ZekeSnider/NintendoSwitchRESTAPI](https://github.com/ZekeSnider/NintendoSwitchRESTAPI) | 658 | Reverse engineered REST API used by the official app |
+| [samuelthomas2774/nxapi](https://github.com/samuelthomas2774/nxapi) | 634 | Reverse-engineered Nintendo Switch app APIs |
+| [NextendoNetwork/Ryujinx-Nextendo](https://github.com/NextendoNetwork/Ryujinx-Nextendo) | 330 | Ryujinx build wired to the Nextendo network |
+| [tornadus/frlg-ldn-trade](https://github.com/tornadus/frlg-ldn-trade) 🆕 | 169 | Proof-of-concept: a computer trading in FRLG with a real Switch/Switch 2 over local wireless (LDN) |
+| [retronx-team/mtp-server-nx](https://github.com/retronx-team/mtp-server-nx) 🆕 | 160 | A MTP Server implementation for Nintendo Switch |
+| [ramdock/nut-server](https://github.com/ramdock/nut-server) 🆕 | 38 | nut server docker image for serving switch nsp and xci to tinfoil on local network |
+| [Ryubing/LdnServer](https://github.com/Ryubing/LdnServer) 🆕 | 32 | A server that manages game sessions over LDN. Used by the Nintendo Switch 1 emulator, Ryujinx, for pseudo-online multiplayer gameplay. |
+| [TristanIsrael/NSParentalControl](https://github.com/TristanIsrael/NSParentalControl) 🆕 | 31 | A parental control system for the Nintendo Switch |
+
+### 📺 Native Apps & Stores
+
+Media clients and homebrew distribution running on the console.
+
+| Project | Star | Description |
+| :--- | ---: | :--- |
+| [xfangfang/wiliwili](https://github.com/xfangfang/wiliwili) | 5,642 | Third-party bilibili client that also runs on Switch |
+| [fortheusers/hb-appstore](https://github.com/fortheusers/hb-appstore) | 1,471 | GUI for downloading and managing homebrew apps |
+| [dragonflylee/switchfin](https://github.com/dragonflylee/switchfin) | 896 | Third-party native Jellyfin client for Switch |
+| [proconsule/nxmp](https://github.com/proconsule/nxmp) 🆕 | 325 | NXMP is a video player for Nintendo Switch based on MPV |
+| [Xc1Ym/LumaNX](https://github.com/Xc1Ym/LumaNX) 🆕 | 245 | 璃游 LumaNX：nxnative 第三方 GUI，图形化构建 Switch 游戏，支持 macOS 运行与 iOS / iPadOS IPA 导出。A macOS GUI for nxnative: build Switch games for Mac, iPhone and iPad. |
+| [realdevon/SwitchRPC](https://github.com/realdevon/SwitchRPC) 🆕 | 216 | Discord Rich Presence integration for Nintendo Switch. |
+| [HookedBehemoth/sys-tune](https://github.com/HookedBehemoth/sys-tune) 🆕 | 186 | Background audio player for the Nintendo switch |
+| [averne/SwitchWave](https://github.com/averne/SwitchWave) 🆕 | 136 | Hardware-accelerated media player for the Nintendo Switch |
+| [pineappleEA/pineappleEA.github.io](https://github.com/pineappleEA/pineappleEA.github.io) 🆕 | 87 | Website made to store EA links for Yuzu |
+| [varyform/nx-native-wrapper](https://github.com/varyform/nx-native-wrapper) 🆕 | 81 | NX Play: a Mac app to build, play, install and manage Switch games with nxnative, on the Mac and on iPhone/iPad |
+| [NiftyNova/GPUBrewLauncher](https://github.com/NiftyNova/GPUBrewLauncher) 🆕 | 48 | Switch 2 program that can run custom apps using RAM and GPU Shaders through the SmileBASIC4 exploit. |
+| [Grarak/NXCord](https://github.com/Grarak/NXCord) 🆕 | 37 | Unofficial discord client for the Nintendo Switch |
+
+### 🛠️ Libraries & Development
+
+libnx, devkitA64 examples, UI frameworks and engines.
+
+| Project | Star | Description |
+| :--- | ---: | :--- |
+| [switchbrew/libnx](https://github.com/switchbrew/libnx) | 1,477 | The official library for Switch homebrew |
+| [switchbrew/switch-examples](https://github.com/switchbrew/switch-examples) | 659 | Official examples for devkitA64 and libnx |
+| [kwsch/SysBot.NET](https://github.com/kwsch/SysBot.NET) 🆕 | 579 | sys-botbase client for remote control automation of Nintendo Switch consoles. |
+| [progmem/Switch-Fightstick](https://github.com/progmem/Switch-Fightstick) 🆕 | 460 | Proof-of-Concept LUFA Project for the Nintendo Switch. Uses reverse-engineering of the Pokken Tournament Pro Pad for the Wii U and Switch System v3.0.0 |
+| [Adubbz/Ghidra-Switch-Loader](https://github.com/Adubbz/Ghidra-Switch-Loader) 🆕 | 381 | Nintendo Switch loader for Ghidra |
+| [natinusala/borealis](https://github.com/natinusala/borealis) | 309 | Hardware-accelerated, controller-oriented UI library |
+| [XorTroll/Plutonium](https://github.com/XorTroll/Plutonium) | 306 | Easy-to-use SDL2-based UI framework for homebrew |
+| [Is-Daouda/is-Engine](https://github.com/Is-Daouda/is-Engine) | 235 | C++, SDL and SFML engine targeting Switch and PC |
+| [melogabriel/tinfoil-shops-status](https://github.com/melogabriel/tinfoil-shops-status) 🆕 | 226 | Tinfoil shops status. Check which tinfoil shops hosts are active and working for Nintendo Switch. |
+| [OpenNX/opennx.github.io](https://github.com/OpenNX/opennx.github.io) 🆕 | 182 | Tinfoil Switch Shop forwarder with .json file link to active and working tinfoil shops hosts for Nintendo Switch. |
+
+### 📚 Guides & Documentation
+
+Getting-started guides, key extraction walkthroughs and RE notes.
+
+| Project | Star | Description |
+| :--- | ---: | :--- |
+| [Abd-007/Switch-Emulators-Guide](https://github.com/Abd-007/Switch-Emulators-Guide) | 2,557 | Guide to getting yuzu or Ryujinx running on PC |
+| [HerXayah/road-to-yuzu-without-switch](https://github.com/HerXayah/road-to-yuzu-without-switch) | 1,535 | How to get yuzu keys and games without owning a Switch |
+| [HerXayah/road-to-ryujinx-without-switch](https://github.com/HerXayah/road-to-ryujinx-without-switch) | 268 | The same key-extraction walkthrough for Ryujinx |
+| [borntohonk/Switch-Ghidra-Guides](https://github.com/borntohonk/Switch-Ghidra-Guides) 🆕 | 172 | Various patches for the Nintendo Switch, and how to make them. |
+| [HChenZ/Ryujinx-Guide](https://github.com/HChenZ/Ryujinx-Guide) | 60 | Chinese guide to installing and using Ryujinx on Windows |
+| [sudofox/switch-browser](https://github.com/sudofox/switch-browser) 🆕 | 47 | Documentation for the Nintendo Switch's inbuilt browser applet, and tools for remote testing and debugging. |
+
+## Inclusion criteria
+
+- The project must be directly about the Nintendo Switch or Switch 2: the consoles themselves (firmware, exploits, homebrew, hardware), their software formats (NSP / NSZ / XCI), or the surrounding ecosystem (controllers, Amiibo, streaming, online).
+- More than 30 stars and publicly accessible on GitHub.
+- Projects that merely mention a Switch in their README (generic "switch between versions" CLIs, Japanese tokenizers named Sudachi, generic shopping bots) are excluded.
+- Plain forks and rebrands of an already listed project are excluded unless they are clearly better maintained.
+- yuzu, Ryujinx and suyu were taken down by Nintendo DMCA and Eden develops on GitLab, so this list indexes the GitHub projects that still exist — including forks, installers and guides around them.
+- Entries marked 🆕 were harvested and classified automatically; a pull request correcting their section or wording is always welcome.
+
+## Disclaimer
+
+This list is an index only and hosts no game content. Modifying a console, installing custom firmware or downloading games you do not own may violate Nintendo's terms of service, void your warranty and get your console banned from online services. Proceed at your own risk, only on hardware you own, and follow local law.
+
+## Contributing
+
+Missing a project, or one has dropped below the star threshold? Open an issue or PR:
+
+1. Add an entry to [data/projects.json](data/projects.json) with its category and a one-line description (`zh` + `en`).
+2. Run `node scripts/update.mjs` to regenerate both READMEs.
+3. Open the PR.
+
+## Updating
+
+A [GitHub Action](.github/workflows/update.yml) runs both scripts every 24 hours and commits the result, so the list stays current on its own. To do it locally:
+
+```bash
+node scripts/collect.mjs  # collect new projects and auto-classify them
+node scripts/update.mjs   # refresh stars and both READMEs
+```
+
+## License
+
+[![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)

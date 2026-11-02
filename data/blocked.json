@@ -1,0 +1,192 @@
+{
+  "blocked": [
+    {
+      "repo": "WorksApplications/Sudachi",
+      "why": "日语分词器，与 suyu/模拟器同名无关"
+    },
+    {
+      "repo": "WorksApplications/sudachi.rs",
+      "why": "日语分词器 Rust 版，与 Switch 无关"
+    },
+    {
+      "repo": "suyu-ai/chatGPT-apiKey",
+      "why": "借 suyu 之名的 OpenAI 中转服务广告"
+    },
+    {
+      "repo": "winston779/suyunti",
+      "why": "借 suyu 之名的中转服务引流仓库"
+    },
+    {
+      "repo": "JeffersonQin/YuzuMarker",
+      "why": "漫画翻译工具，与 yuzu 模拟器同名无关"
+    },
+    {
+      "repo": "hazuki0x0/YuzuBrowser",
+      "why": "Android 浏览器，与 yuzu 同名无关"
+    },
+    {
+      "repo": "Cerallin/hexo-theme-yuzu",
+      "why": "Hexo 主题，与 yuzu 同名无关"
+    },
+    {
+      "repo": "warrensbox/terraform-switcher",
+      "why": "Terraform 版本切换工具，通用 switch 语义"
+    },
+    {
+      "repo": "philcook/brew-php-switcher",
+      "why": "PHP 版本切换脚本，通用 switch 语义"
+    },
+    {
+      "repo": "nicoverbruggen/phpmon",
+      "why": "PHP 开发环境工具，通用 switch 语义"
+    },
+    {
+      "repo": "YuzukiHD/YuzukiLOHCC-PRO",
+      "why": "采集卡硬件，与主机破解生态无关"
+    },
+    {
+      "repo": "mirrank/doc",
+      "why": "游戏资源下载导航，盗版引流"
+    },
+    {
+      "repo": "edenswitchnintendo/Eden-Switch-Emulator",
+      "why": "Eden 换皮 SEO 仓库，无源码"
+    },
+    {
+      "repo": "Flizorules05/ROM-MGBA-Pokemon-Emulator-PC",
+      "why": "ROM 下载引流仓库"
+    },
+    {
+      "repo": "rishanpatel71-cyber/old-school-emu-vault",
+      "why": "标题堆砌年份的模拟器推荐垃圾仓库"
+    },
+    {
+      "repo": "mariebohler80443324189/OmniEmu-Universal-Emulator-2026",
+      "why": "账号名含长数字串，通用模拟器引流仓库"
+    },
+    {
+      "repo": "ademola200/Switch-Emulator-Mod-Database",
+      "why": "描述单薄，疑似资源引流"
+    },
+    {
+      "repo": "medinacristofer034-art/SwitchOptimizerMods",
+      "why": "西语 SEO 优化补丁仓库，无源码价值"
+    },
+    {
+      "repo": "MurasameCyan/AL-YuzuNyaa-DL",
+      "why": "无描述的下载器引流仓库"
+    },
+    {
+      "repo": "TeamRocketNS2/Kanto",
+      "why": "宣称 Switch 2 首个越狱，star 极低且无实现细节"
+    },
+    {
+      "repo": "Cellenseres/ns2jb",
+      "why": "ns2jb 私有分支，无公开价值"
+    },
+    {
+      "repo": "shafazil/ns2jb",
+      "why": "ns2jb 无描述搬运"
+    },
+    {
+      "repo": "SwitchFW-Tools/switch2-bootstrapper",
+      "why": "无描述，无法判断实现内容"
+    },
+    {
+      "repo": "agentsmino-hash/switch-stream-deck",
+      "why": "账号名可疑、描述堆砌年份，疑似引流"
+    },
+    {
+      "repo": "TarbleFR/RewindBox",
+      "why": "通用 iOS 模拟前端，非 Switch 专属"
+    },
+    {
+      "repo": "nostlan/nostlan",
+      "why": "通用模拟器启动器，非 Switch 专属"
+    },
+    {
+      "repo": "pod-arcade/pod-arcade",
+      "why": "浏览器复古游戏合集，与 Switch 无关"
+    },
+    {
+      "repo": "SukkoPera/MegaDrivePlusPlus",
+      "why": "世嘉主机改装，描述里的 switch 是 50/60Hz 切换"
+    },
+    {
+      "repo": "egoist/joycon",
+      "why": "同名的 Node.js 配置加载器，与手柄无关"
+    },
+    {
+      "repo": "zhouxiyu1997/friendmaker",
+      "why": "像素图 / ESP32 工具，与主机无关"
+    },
+    {
+      "repo": "Weiss-UltimateSavior/Tyranor-Next",
+      "why": "Android 视觉小说启动器，非 Switch 专属"
+    },
+    {
+      "repo": "god-jester/D3StudioFork",
+      "why": "暗黑 3 存档编辑器，主打 PlayStation"
+    },
+    {
+      "repo": "d2r-mobile/d2r-mobile",
+      "why": "Diablo II 移动版移植，与 Switch 无关"
+    },
+    {
+      "repo": "itsbjoern/switch-gba",
+      "why": "浏览器里的 Switch 风格 GBA 界面，与主机无关"
+    },
+    {
+      "repo": "mattytrog/FUSEE_SUITE",
+      "why": "描述过薄（Part 1 and part 2），无法判断内容"
+    },
+    {
+      "repo": "romangalaxys10-spec/AnyPS5-OSX",
+      "why": "PS5 可执行文件移植工具，与 Switch 无关"
+    },
+    {
+      "repo": "Matteo842/SaveState",
+      "why": "通用存档备份工具，非 Switch 专属"
+    },
+    {
+      "repo": "jonosellier/toggle-theme-playnite",
+      "why": "Playnite 主题，只是外观借鉴掌机"
+    },
+    {
+      "repo": "AinzOoalGown-fun/Nsp-XCI-Nca-unpack",
+      "why": "描述仅 tuto，无实际内容"
+    },
+    {
+      "repo": "zortos293/Eglantine",
+      "why": "Djihads80/Eglantine 的换皮 fork"
+    },
+    {
+      "repo": "realskyrin/ns-game-apple-arm-port",
+      "why": "宣称用 agent 移植 Switch 游戏，来源与合法性不明"
+    },
+    {
+      "repo": "FUSEEProjectTeam/Fusee",
+      "why": "同名 3D 引擎，与 Fusée Gelée 无关"
+    },
+    {
+      "repo": "dmemsys/FUSEE",
+      "why": "FAST23 内存解耦论文项目，与主机无关"
+    },
+    {
+      "repo": "Hassaku-Emulator/Hassaku-Emulator",
+      "why": "宣称首个 Switch 2 模拟器，2025 年即建库，无实质实现"
+    },
+    {
+      "repo": "nat-carbonara/NYx-2-Emulator",
+      "why": "宣称 Python 写的 Switch 2 模拟器，无实质实现"
+    },
+    {
+      "repo": "nabla-c0d3/ssl-kill-switch2",
+      "why": "iOS/macOS 的 SSL pinning 绕过工具，只因仓库名里的 switch2 命中"
+    },
+    {
+      "repo": "tofurky/tegra30_debrick",
+      "why": "Tegra 3（2012 Nexus 7 / Ouya）救砖，与 Switch 无关"
+    }
+  ]
+}
