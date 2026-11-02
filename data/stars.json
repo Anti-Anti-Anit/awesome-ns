@@ -217,7 +217,7 @@
     "synced": "2026-11-02"
   },
   "Djihads80/Eglantine": {
-    "stars": 2146,
+    "stars": 2147,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "VERY experimental Nintendo Switch 2 emulator",
@@ -308,7 +308,7 @@
     "synced": "2026-11-02"
   },
   "LNPANDY/NX2Apple": {
-    "stars": 2838,
+    "stars": 2839,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game.",
@@ -644,7 +644,7 @@
     "synced": "2026-11-02"
   },
   "smarkyie/NSP-Box": {
-    "stars": 173,
+    "stars": 175,
     "archived": false,
     "pushed": "2026-11-01",
     "desc": "NSP Box: A Switch 2 Game Packager. Experimental Windows tool for lawfully obtained game snapshots and extracted DLC, with reversible emulator patching.",
