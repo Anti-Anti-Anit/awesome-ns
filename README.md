@@ -3,12 +3,12 @@
 **English** · [简体中文](README.zh-CN.md)
 
 ![Projects](https://img.shields.io/badge/projects-372-brightgreen)
-![Stars](https://img.shields.io/badge/stars-192977-yellow)
+![Stars](https://img.shields.io/badge/stars-192983-yellow)
 ![Updated](https://img.shields.io/badge/updated-2026-11-02-blue)
 
 > Every GitHub project related to the Nintendo Switch and Switch 2 with **more than 30 stars** — custom firmware, exploits, emulators, homebrew, dumping and packing tools, cheats, Amiibo, controllers, hardware mods and streaming.
 
-- **372** projects · **192,977** stars in total
+- **372** projects · **192,983** stars in total
 - Data synced on 2026-11-02 · 15 archived repositories (🪦) · 199 auto-collected entries (🆕)
 - Sorted by stars; new repositories are harvested and classified, and star counts are refreshed, every 24 hours by GitHub Actions
 
@@ -99,12 +99,12 @@ Emulators, jailbreaks, controller drivers and hardware for the second-gen consol
 
 | Project | Star | Description |
 | :--- | ---: | :--- |
-| [Djihads80/Eglantine](https://github.com/Djihads80/Eglantine) | 2,199 | VERY experimental Nintendo Switch 2 emulator |
+| [Djihads80/Eglantine](https://github.com/Djihads80/Eglantine) | 2,202 | VERY experimental Nintendo Switch 2 emulator |
 | [0xNikilite/oboromi](https://github.com/0xNikilite/oboromi) | 1,403 | Proof-of-concept Switch 2 emulator |
 | [pound-emu/pound](https://github.com/pound-emu/pound) | 1,236 | Open-source emulator targeting Switch 1 and 2 |
 | [misshexa66/OunceCake](https://github.com/misshexa66/OunceCake) 🆕 | 566 | Tool to dump unencrypted romFS and exeFS for Switch 2 games |
 | [NVNTLabs/switch2-SDEX2M2](https://github.com/NVNTLabs/switch2-SDEX2M2) | 539 | Micro SD Express to M.2 NVMe adapter for Switch 2 |
-| [a55uka/nup](https://github.com/a55uka/nup) | 120 | Clean-room container format for unencrypted NX binaries |
+| [a55uka/nup](https://github.com/a55uka/nup) | 121 | Clean-room container format for unencrypted NX binaries |
 | [8borane8/s2pipe](https://github.com/8borane8/s2pipe) | 120 | Self-hosted cloud gaming for a Nintendo Switch 2 |
 | [shuffle2/nx2elf](https://github.com/shuffle2/nx2elf) | 115 | Convert Switch 2 executables into ELF files |
 | [heydemoura/EglantinePS5](https://github.com/heydemoura/EglantinePS5) 🆕 | 107 | VERY experimental Nintendo Switch 2 emulator port for PS5 |
@@ -237,7 +237,7 @@ Parse, compress, install and back up NSP, NSZ and XCI files.
 | [julesontheroad/NSC_BUILDER](https://github.com/julesontheroad/NSC_BUILDER) | 2,075 | Batch clean, compress and rebuild game dumps |
 | [Huntereb/Awoo-Installer](https://github.com/Huntereb/Awoo-Installer) | 1,935 | No-nonsense NSP, NSZ, XCI and XCZ installer |
 | [DarkMatterCore/nxdumptool](https://github.com/DarkMatterCore/nxdumptool) 🪦 | 1,359 | Dump XCI, NSP and HFS0 data from the console (archived) |
-| [SciresM/hactool](https://github.com/SciresM/hactool) | 1,267 | Parse, decrypt and extract common Switch file formats |
+| [SciresM/hactool](https://github.com/SciresM/hactool) | 1,268 | Parse, decrypt and extract common Switch file formats |
 | [eliboa/NxNandManager](https://github.com/eliboa/NxNandManager) | 987 | Explore, back up, mount and resize the NAND |
 | [a1ex4/ownfoil](https://github.com/a1ex4/ownfoil) | 952 | Library manager with automated maintenance tasks |
 | [GerbilSoft/rom-properties](https://github.com/GerbilSoft/rom-properties) | 673 | ROM properties shell extension with NX image support |
@@ -247,7 +247,7 @@ Parse, compress, install and back up NSP, NSZ and XCI files.
 | [Root-MtX/Nro2Nsp](https://github.com/Root-MtX/Nro2Nsp) | 290 | Wrap homebrew NROs into installable NSPs |
 | [nozwock/yanu](https://github.com/nozwock/yanu) 🆕 | 268 | Yet Another NSP Updater for Skyline |
 | [wetor/ONScripter-jh-Switch](https://github.com/wetor/ONScripter-jh-Switch) 🆕 | 221 | ONScripter-jh for Nintendo Switch |
-| [smarkyie/NSP-Box](https://github.com/smarkyie/NSP-Box) | 215 | Experimental Switch 2 game packager |
+| [smarkyie/NSP-Box](https://github.com/smarkyie/NSP-Box) | 216 | Experimental Switch 2 game packager |
 | [rajkosto/biskeydump](https://github.com/rajkosto/biskeydump) 🆕 | 130 | fusee payload that dumps your BIS keys |
 | [Destiny1984/XCI-Cutter](https://github.com/Destiny1984/XCI-Cutter) 🪦 | 129 | Trim unused space from XCI dumps (archived) |
 | [ivaano/NsxLibraryManager](https://github.com/ivaano/NsxLibraryManager) | 109 | Another library manager for NSP and NSZ files |

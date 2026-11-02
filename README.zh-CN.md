@@ -3,12 +3,12 @@
 [English](README.md) · **简体中文**
 
 ![Projects](https://img.shields.io/badge/projects-372-brightgreen)
-![Stars](https://img.shields.io/badge/stars-192977-yellow)
+![Stars](https://img.shields.io/badge/stars-192983-yellow)
 ![Updated](https://img.shields.io/badge/updated-2026-11-02-blue)
 
 > 收录 GitHub 上所有 **star 数 > 30** 的 Nintendo Switch / Switch 2 相关项目，覆盖自制固件、漏洞破解、模拟器、homebrew、转储打包工具、金手指、Amiibo、手柄、硬件改造与串流生态。
 
-- 共 **372** 个项目，合计 **192,977** star
+- 共 **372** 个项目，合计 **192,983** star
 - 数据同步于 2026-11-02，其中 15 个仓库已归档（🪦），199 条由脚本自动收录（🆕）
 - 表格按 star 数排序；GitHub Actions 每 24 小时自动采集新仓库、分类并刷新 star 数
 
@@ -99,12 +99,12 @@ Fusée Gelée、载荷注入器、WebKit 工具包与 Switch 2 的 ns2jb 类漏�
 
 | 项目 | Star | 说明 |
 | :--- | ---: | :--- |
-| [Djihads80/Eglantine](https://github.com/Djihads80/Eglantine) | 2,199 | 极早期的 Switch 2 模拟器 |
+| [Djihads80/Eglantine](https://github.com/Djihads80/Eglantine) | 2,202 | 极早期的 Switch 2 模拟器 |
 | [0xNikilite/oboromi](https://github.com/0xNikilite/oboromi) | 1,403 | Switch 2 模拟器概念验证 |
 | [pound-emu/pound](https://github.com/pound-emu/pound) | 1,236 | 同时面向 Switch 1 与 2 的开源模拟器 |
 | [misshexa66/OunceCake](https://github.com/misshexa66/OunceCake) 🆕 | 566 | 导出 Switch 2 游戏未加密 romFS / exeFS 的工具 |
 | [NVNTLabs/switch2-SDEX2M2](https://github.com/NVNTLabs/switch2-SDEX2M2) | 539 | Micro SD Express 转 M.2 NVMe 的扩展板 |
-| [a55uka/nup](https://github.com/a55uka/nup) | 120 | 未加密 NX 二进制容器的 clean-room 格式 |
+| [a55uka/nup](https://github.com/a55uka/nup) | 121 | 未加密 NX 二进制容器的 clean-room 格式 |
 | [8borane8/s2pipe](https://github.com/8borane8/s2pipe) | 120 | 家里自托管的 Switch 2 云游戏方案 |
 | [shuffle2/nx2elf](https://github.com/shuffle2/nx2elf) | 115 | 把 Switch 2 可执行文件转换成 ELF |
 | [heydemoura/EglantinePS5](https://github.com/heydemoura/EglantinePS5) 🆕 | 107 | Eglantine Switch 2 模拟器的 PS5 移植 |
@@ -237,7 +237,7 @@ NSP / NSZ / XCI 的解析、压缩、安装与 NAND 管理。
 | [julesontheroad/NSC_BUILDER](https://github.com/julesontheroad/NSC_BUILDER) | 2,075 | 批量清洗、压缩与打包游戏镜像 |
 | [Huntereb/Awoo-Installer](https://github.com/Huntereb/Awoo-Installer) | 1,935 | NSP / NSZ / XCI / XCZ 安装器 |
 | [DarkMatterCore/nxdumptool](https://github.com/DarkMatterCore/nxdumptool) 🪦 | 1,359 | 从主机转储 XCI / NSP / ExeFS 等（已归档） |
-| [SciresM/hactool](https://github.com/SciresM/hactool) | 1,267 | 解析、解密并提取各类 Switch 文件格式 |
+| [SciresM/hactool](https://github.com/SciresM/hactool) | 1,268 | 解析、解密并提取各类 Switch 文件格式 |
 | [eliboa/NxNandManager](https://github.com/eliboa/NxNandManager) | 987 | NAND 浏览、备份、挂载与扩容 |
 | [a1ex4/ownfoil](https://github.com/a1ex4/ownfoil) | 952 | 带自动化任务的游戏库管理器 |
 | [GerbilSoft/rom-properties](https://github.com/GerbilSoft/rom-properties) | 673 | 支持 NX 镜像格式的 ROM 属性页扩展 |
@@ -247,7 +247,7 @@ NSP / NSZ / XCI 的解析、压缩、安装与 NAND 管理。
 | [Root-MtX/Nro2Nsp](https://github.com/Root-MtX/Nro2Nsp) | 290 | 把 homebrew NRO 打包成 NSP |
 | [nozwock/yanu](https://github.com/nozwock/yanu) 🆕 | 268 | Skyline 模拟器的 NSP 更新工具 |
 | [wetor/ONScripter-jh-Switch](https://github.com/wetor/ONScripter-jh-Switch) 🆕 | 221 | ONScripter-jh 视觉小说引擎的 Switch 移植 |
-| [smarkyie/NSP-Box](https://github.com/smarkyie/NSP-Box) | 215 | 实验性的 Switch 2 游戏包制作工具 |
+| [smarkyie/NSP-Box](https://github.com/smarkyie/NSP-Box) | 216 | 实验性的 Switch 2 游戏包制作工具 |
 | [rajkosto/biskeydump](https://github.com/rajkosto/biskeydump) 🆕 | 130 | 导出 BIS 密钥的 fusee payload |
 | [Destiny1984/XCI-Cutter](https://github.com/Destiny1984/XCI-Cutter) 🪦 | 129 | 裁掉 XCI 转储里的未用空间（已归档） |
 | [ivaano/NsxLibraryManager](https://github.com/ivaano/NsxLibraryManager) | 109 | NSP / NSZ 游戏库管理工具 |

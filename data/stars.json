@@ -217,7 +217,7 @@
     "synced": "2026-11-02"
   },
   "Djihads80/Eglantine": {
-    "stars": 2199,
+    "stars": 2202,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "VERY experimental Nintendo Switch 2 emulator",
@@ -259,7 +259,7 @@
     "synced": "2026-11-02"
   },
   "a55uka/nup": {
-    "stars": 120,
+    "stars": 121,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "NUP is a clean-room container format for unencrypted NX (Nintendo Switch 1/2) game dumps.",
@@ -602,7 +602,7 @@
     "synced": "2026-11-02"
   },
   "SciresM/hactool": {
-    "stars": 1267,
+    "stars": 1268,
     "archived": false,
     "pushed": "2023-12-04",
     "desc": "hactool is a tool to view information about, decrypt, and extract common file formats for the Nintendo Switch, especially Nintendo Content Archives.",
@@ -644,7 +644,7 @@
     "synced": "2026-11-02"
   },
   "smarkyie/NSP-Box": {
-    "stars": 215,
+    "stars": 216,
     "archived": false,
     "pushed": "2026-11-01",
     "desc": "NSP Box: A Switch 2 Game Packager. Experimental Windows tool for lawfully obtained game snapshots and extracted DLC, with reversible emulator patching.",
