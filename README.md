@@ -3,12 +3,12 @@
 **English** · [简体中文](README.zh-CN.md)
 
 ![Projects](https://img.shields.io/badge/projects-573-brightgreen)
-![Stars](https://img.shields.io/badge/stars-265487-yellow)
+![Stars](https://img.shields.io/badge/stars-265492-yellow)
 ![Updated](https://img.shields.io/badge/updated-2026-11-03-blue)
 
 > Every GitHub project related to the Nintendo Switch and Switch 2 with **more than 30 stars** — custom firmware, exploits, emulators, homebrew, dumping and packing tools, cheats, Amiibo, controllers, hardware mods and streaming.
 
-- **573** projects · **265,487** stars in total
+- **573** projects · **265,492** stars in total
 - Data synced on 2026-11-03 · 15 archived repositories (🪦) · 314 auto-collected entries (🆕)
 - Sorted by stars; new repositories are harvested and classified, and star counts are refreshed, every 24 hours by GitHub Actions
 
@@ -113,14 +113,14 @@ Emulators, jailbreaks, controller drivers and hardware for the second-gen consol
 
 | Project | Star | Description |
 | :--- | ---: | :--- |
-| [Djihads80/Eglantine](https://github.com/Djihads80/Eglantine) | 2,725 | VERY experimental Nintendo Switch 2 emulator |
+| [Djihads80/Eglantine](https://github.com/Djihads80/Eglantine) | 2,726 | VERY experimental Nintendo Switch 2 emulator |
 | [0xNikilite/oboromi](https://github.com/0xNikilite/oboromi) | 1,405 | Proof-of-concept Switch 2 emulator |
 | [pound-emu/pound](https://github.com/pound-emu/pound) | 1,237 | Open-source emulator targeting Switch 1 and 2 |
 | [misshexa66/OunceCake](https://github.com/misshexa66/OunceCake) 🆕 | 577 | Tool to dump unencrypted romFS and exeFS for Switch 2 games |
 | [NVNTLabs/switch2-SDEX2M2](https://github.com/NVNTLabs/switch2-SDEX2M2) | 542 | Micro SD Express to M.2 NVMe adapter for Switch 2 |
 | [a55uka/nup](https://github.com/a55uka/nup) | 199 | Clean-room container format for unencrypted NX binaries |
 | [heydemoura/EglantinePS5](https://github.com/heydemoura/EglantinePS5) 🆕 | 141 | VERY experimental Nintendo Switch 2 emulator port for PS5 |
-| [xFractals/pokopia-native](https://github.com/xFractals/pokopia-native) 🆕 | 122 | Build Pokémon Pokopia (Switch 2) into a native Mac app and iPhone app from your own dump. Tools only; no game content. |
+| [xFractals/pokopia-native](https://github.com/xFractals/pokopia-native) 🆕 | 123 | Build Pokémon Pokopia (Switch 2) into a native Mac app and iPhone app from your own dump. Tools only; no game content. |
 | [8borane8/s2pipe](https://github.com/8borane8/s2pipe) | 120 | Self-hosted cloud gaming for a Nintendo Switch 2 |
 | [shuffle2/nx2elf](https://github.com/shuffle2/nx2elf) | 115 | Convert Switch 2 executables into ELF files |
 | [Logan-Gaillard/Joy2Win](https://github.com/Logan-Gaillard/Joy2Win) 🆕 | 104 | An experimental project to use the Joy-Con 2 controllers on Windows |
@@ -134,7 +134,6 @@ Emulators, jailbreaks, controller drivers and hardware for the second-gen consol
 | [Jmesmykil/switch2-captive-portal-research](https://github.com/Jmesmykil/switch2-captive-portal-research) 🆕 | 41 | Local captive portal and browser research bench for reproducible Switch 2 observations |
 | [mlstr0m/switch2bridge-macos](https://github.com/mlstr0m/switch2bridge-macos) 🆕 | 36 | Bluetooth bridge for the Nintendo Switch 2 Pro Controller on macOS. |
 | [Stewared/MiiJS](https://github.com/Stewared/MiiJS) 🆕 | 33 | MiiJS is a comprehensive JavaScript library for reading, writing, converting, and rendering Nintendo Mii data. Supports Wii, DS, 3DS, Wii U, Switch, Switch 2, Amiibo, Tomodachi Life, Miitomo, QR Codes, Studio Codes, Special Miis, and virtually every known Mii format. Powering https://infinimii.com |
-| [0CBH0/nsnsotool](https://github.com/0CBH0/nsnsotool) 🆕 | 33 | Compress/decompress NSO files for Nintendo Switch/Switch2 |
 | [coffincolors/jc2mouse](https://github.com/coffincolors/jc2mouse) 🆕 | 31 | Joy-Con 2 optical Bluetooth mouse driver (bondless) with session-mode BlueZ takeover |
 
 ### 🎮 Emulators on PC & Mobile
@@ -144,14 +143,14 @@ Running Switch games on PC, Android and iOS, including forks and installers.
 | Project | Star | Description |
 | :--- | ---: | :--- |
 | [K11MCH1/AdrenoToolsDrivers](https://github.com/K11MCH1/AdrenoToolsDrivers) 🆕 | 5,166 | A repository for Skyline, Strato, Vita3K and Yuzu Android compatible Adreno drivers. |
-| [valentderah/totk-pc-recomp](https://github.com/valentderah/totk-pc-recomp) | 4,245 | Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64. |
+| [valentderah/totk-pc-recomp](https://github.com/valentderah/totk-pc-recomp) | 4,246 | Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64. |
 | [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) | 3,130 | Play your own Switch games on iPhone and iPad |
 | [Revivedx/SavageWindRecomp](https://github.com/Revivedx/SavageWindRecomp) | 2,928 | Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows. |
 | [strato-emu/strato](https://github.com/strato-emu/strato) | 2,352 | Run Switch homebrew and games on Android |
 | [peiikai/LASRecomp](https://github.com/peiikai/LASRecomp) | 2,106 | Static recompilation of Link's Awakening (Switch) to native macOS, Windows and Linux. |
 | [V380-Ori/Astris.Binaries](https://github.com/V380-Ori/Astris.Binaries) | 1,514 | Ryujinx-based Astris emulator binaries |
 | [xerpi/vita2hos](https://github.com/xerpi/vita2hos) | 1,254 | PlayStation Vita to Horizon OS translation layer |
-| [shirai91/nx2android](https://github.com/shirai91/nx2android) 🆕 | 704 | A compatibility layer for porting Switch games to Android, one game at a time |
+| [shirai91/nx2android](https://github.com/shirai91/nx2android) 🆕 | 705 | A compatibility layer for porting Switch games to Android, one game at a time |
 | [kuraeow/ultratears](https://github.com/kuraeow/ultratears) | 664 | Unofficial native Windows port of Tears of the Kingdom 1.4.3 built locally from your own dump. No game files. |
 | [OpenSmash-Ultimate/ssbu-recomp](https://github.com/OpenSmash-Ultimate/ssbu-recomp) | 583 | Static recompilation of Super Smash Bros. Ultimate 13.0.4 to a native Windows program: tools and runtime. |
 | [K0NL/B2recomp](https://github.com/K0NL/B2recomp) | 541 | Unofficial static recompilation of Bayonetta 2 (Switch) for Windows, built from your own copy. |
@@ -375,6 +374,7 @@ Parse, compress, install and back up NSP, NSZ and XCI files.
 | [diegotl/Empusa](https://github.com/diegotl/Empusa) | 34 | macOS tool that downloads and lays out the latest payloads, NSPs and homebrew straight onto the SD card. |
 | [micherwa/nsz-to-nsp](https://github.com/micherwa/nsz-to-nsp) 🆕 | 33 | Batch-convert NSZ files back to NSP |
 | [nintendo-switch-homebrew/XCI_Converter](https://github.com/nintendo-switch-homebrew/XCI_Converter) 🆕 | 33 | Convert your .xci backup to playable Nintendo Switch games 💰 (For linux and mac) |
+| [0CBH0/nsnsotool](https://github.com/0CBH0/nsnsotool) 🆕 | 33 | Compress and decompress NSO files, for both Switch generations |
 | [davFaithid/NSP-to-XCI-Converter](https://github.com/davFaithid/NSP-to-XCI-Converter) 🆕 | 31 | Converts NSP (Nintendo Switch Package) a.k.a. eShop games or DLC to XCI (NX Cartridge Image) Format |
 
 ### 🧪 Cheats, 60FPS & Patches
@@ -414,7 +414,7 @@ Modding frameworks, mod managers and game decompilation projects.
 | [amakvana/SwitchEmuModDownloader](https://github.com/amakvana/SwitchEmuModDownloader) | 728 | Cross-platform one-click mod downloader |
 | [StevensND/switch-port-mods](https://github.com/StevensND/switch-port-mods) 🆕 | 633 | Nintendo Switch Mods for some games. Mainly made + focus on Switch Emulators. This is my main mods repository. However don't forget to check the UE repository too. |
 | [yuzu-mirror/yuzu-mod-archive](https://github.com/yuzu-mirror/yuzu-mod-archive) | 599 | Archive of mods from the yuzu era |
-| [nadrino/SimpleModManager](https://github.com/nadrino/SimpleModManager) | 474 | Homebrew mod manager that toggles zipped mods straight from the SD card. |
+| [nadrino/SimpleModManager](https://github.com/nadrino/SimpleModManager) | 475 | Homebrew mod manager that toggles zipped mods straight from the SD card. |
 | [kwsch/pkNX](https://github.com/kwsch/pkNX) 🆕 | 458 | Pokémon (Nintendo Switch) ROM Editor & Randomizer |
 | [Raytwo/ARCropolis](https://github.com/Raytwo/ARCropolis) | 393 | Modding framework for Super Smash Bros. Ultimate |
 | [open-ead/sead](https://github.com/open-ead/sead) 🆕 | 256 | Decompilation of sead: the standard C++ library for first-party Nintendo games |
