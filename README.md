@@ -3,12 +3,12 @@
 **English** · [简体中文](README.zh-CN.md)
 
 ![Projects](https://img.shields.io/badge/projects-416-brightgreen)
-![Stars](https://img.shields.io/badge/stars-205848-yellow)
+![Stars](https://img.shields.io/badge/stars-205851-yellow)
 ![Updated](https://img.shields.io/badge/updated-2026-11-03-blue)
 
 > Every GitHub project related to the Nintendo Switch and Switch 2 with **more than 30 stars** — custom firmware, exploits, emulators, homebrew, dumping and packing tools, cheats, Amiibo, controllers, hardware mods and streaming.
 
-- **416** projects · **205,848** stars in total
+- **416** projects · **205,851** stars in total
 - Data synced on 2026-11-03 · 15 archived repositories (🪦) · 226 auto-collected entries (🆕)
 - Sorted by stars; new repositories are harvested and classified, and star counts are refreshed, every 24 hours by GitHub Actions
 
@@ -133,11 +133,11 @@ Running Switch games on PC, Android and iOS, including forks and installers.
 
 | Project | Star | Description |
 | :--- | ---: | :--- |
-| [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) | 3,050 | Play your own Switch games on iPhone and iPad |
+| [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) | 3,051 | Play your own Switch games on iPhone and iPad |
 | [strato-emu/strato](https://github.com/strato-emu/strato) | 2,352 | Run Switch homebrew and games on Android |
 | [V380-Ori/Astris.Binaries](https://github.com/V380-Ori/Astris.Binaries) | 1,512 | Ryujinx-based Astris emulator binaries |
 | [xerpi/vita2hos](https://github.com/xerpi/vita2hos) | 1,254 | PlayStation Vita to Horizon OS translation layer |
-| [shirai91/nx2android](https://github.com/shirai91/nx2android) 🆕 | 690 | A compatibility layer for porting Switch games to Android, one game at a time |
+| [shirai91/nx2android](https://github.com/shirai91/nx2android) 🆕 | 691 | A compatibility layer for porting Switch games to Android, one game at a time |
 | [mamcjr/BOTWRecompAndroid](https://github.com/mamcjr/BOTWRecompAndroid) 🆕 | 490 | Static recompilation of The Legend of Zelda: Breath of the Wild (Switch 1.0.0 / 1.6.0 / 1.8.2) for Android - no game files included |
 | [SamoZ256/hydra](https://github.com/SamoZ256/hydra) 🆕 | 473 | A Nintendo Switch emulator for macOS |
 | [new-coke/strikers](https://github.com/new-coke/strikers) 🆕 | 379 | Super Mario Strikers for PC, Mac, Linux & Nintendo Switch. Ported from decompiled code. Not a recompilation. |

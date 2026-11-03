@@ -3,12 +3,12 @@
 [English](README.md) · **简体中文**
 
 ![Projects](https://img.shields.io/badge/projects-416-brightgreen)
-![Stars](https://img.shields.io/badge/stars-205848-yellow)
+![Stars](https://img.shields.io/badge/stars-205851-yellow)
 ![Updated](https://img.shields.io/badge/updated-2026-11-03-blue)
 
 > 收录 GitHub 上所有 **star 数 > 30** 的 Nintendo Switch / Switch 2 相关项目，覆盖自制固件、漏洞破解、模拟器、homebrew、转储打包工具、金手指、Amiibo、手柄、硬件改造与串流生态。
 
-- 共 **416** 个项目，合计 **205,848** star
+- 共 **416** 个项目，合计 **205,851** star
 - 数据同步于 2026-11-03，其中 15 个仓库已归档（🪦），226 条由脚本自动收录（🆕）
 - 表格按 star 数排序；GitHub Actions 每 24 小时自动采集新仓库、分类并刷新 star 数
 
@@ -35,7 +35,7 @@
 
 ## 📈 数据统计
 
-- **416** 个项目 · 合计 **205,848** star · 中位数 **131** star
+- **416** 个项目 · 合计 **205,851** star · 中位数 **131** star
 - **38%** 的项目在 90 天内有过提交，15 个已归档（🪦），226 条由脚本自动收录（🆕）
 
 ### 分区分布
@@ -195,11 +195,11 @@ Fusée Gelée、载荷注入器、WebKit 工具包与 Switch 2 的 ns2jb 类漏�
 
 | 项目 | Star | 说明 |
 | :--- | ---: | :--- |
-| [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) | 3,050 | 一键把自有 Switch 游戏跑在 iPhone / iPad 上 |
+| [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) | 3,051 | 一键把自有 Switch 游戏跑在 iPhone / iPad 上 |
 | [strato-emu/strato](https://github.com/strato-emu/strato) | 2,352 | 在 Android 设备上运行 Switch 游戏 |
 | [V380-Ori/Astris.Binaries](https://github.com/V380-Ori/Astris.Binaries) | 1,512 | 基于 Ryujinx 的 Astris 模拟器发行版 |
 | [xerpi/vita2hos](https://github.com/xerpi/vita2hos) | 1,254 | PS Vita 到 Horizon OS 的转译层 |
-| [shirai91/nx2android](https://github.com/shirai91/nx2android) 🆕 | 690 | 把 Switch 游戏移植到安卓的兼容层 |
+| [shirai91/nx2android](https://github.com/shirai91/nx2android) 🆕 | 691 | 把 Switch 游戏移植到安卓的兼容层 |
 | [mamcjr/BOTWRecompAndroid](https://github.com/mamcjr/BOTWRecompAndroid) 🆕 | 490 | 《塞尔达传说：旷野之息》1.0.0 / 1.6.0 / 1.8.2 静态重编译到安卓（不含游戏文件） |
 | [SamoZ256/hydra](https://github.com/SamoZ256/hydra) 🆕 | 473 | 面向 macOS 的 Switch 模拟器 |
 | [new-coke/strikers](https://github.com/new-coke/strikers) 🆕 | 379 | 《超级马里奥竞技足球》基于反编译代码移植（非重编译），支持 PC / Mac / Linux / Switch |
