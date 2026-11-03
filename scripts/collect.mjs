@@ -149,11 +149,17 @@ const EXCLUSIVE =
   /\b(tears of the kingdom|super smash bros ultimate|smash (bros )?ultimate|animal crossing|new horizons|bayonetta 3|xenoblade (chronicles )?(2|3|x|definitive)|mario kart 8 deluxe|splatoon (2|3)|metroid dread|donkey kong (bananza|tropical)|pokopia|tomodachi life|pikmin 4|super mario (odyssey|maker 2)|kirby (and the forgotten star|star allies)|fire emblem (three houses|engage)|luigi'?s mansion 3|mario \+ rabbids|pokemon (sword|shield|scarlet|violet|legends arceus))\b/i;
 
 // 已知作者与组织：按账号搜 star > 30 的仓库，捞关键词搜不到的移植与 sysmodule
+// 名单按目录自身统计扩过一轮：已经收录两条以上、却没进 AUTHORS 的账号，
+// 他们的其余仓库同样值得由作者来作证（zeldamods、sthetix、StevensND 这些）。
 const AUTHORS = [
   'switchbrew', 'Atmosphere-NX', 'retronx-team', 'CTCaer', 'eliboa', 'rajkosto', 'WerWolv',
   'ndeadly', 'DarkMatterCore', 'masagrator', 'Hanai3Bi', 'shinyquagsire23', 'J-D-K', 'blawar',
   'exelix11', 'fincs', 'Ryubing', 'NaGaa95', 'lantus', 'kwsch', 'proconsule', 'HookedBehemoth',
-  'XorTroll', 'Project-Lighthouse', 'Cpasjuste', 'suchmememanyskill', 'jakibaki', 'BernardoGiordano'
+  'XorTroll', 'Project-Lighthouse', 'Cpasjuste', 'suchmememanyskill', 'jakibaki', 'BernardoGiordano',
+  'zeldamods', 'HamletDuFromage', 'StevensND', 'sthetix', 'ppkantorski', 'DavidBuchanan314',
+  'antoxa2584x', 'mumumusuc', 'TooTallNate', 'PoloNX', 'shadowninja108', 'reswitched', 'dougchansan',
+  'strato-emu', 'xerpi', 'cutarev', 'centollOS', 'joel16', 'nicoboss', 'tomvita', 'hax0kartik',
+  'FuryBaguette', 'CompSciOrBust', 'cathery', 'atlas44', 'HiddenRamblings'
 ];
 
 // 别人手工维护的 Switch 策展列表：里面的仓库已经过一轮人工筛选，

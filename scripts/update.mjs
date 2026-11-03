@@ -71,6 +71,9 @@ if (autoNoZh.length) {
   console.error(`⚠️  ${autoNoZh.length} 条自动收录条目还没有中文简介：\n  ${autoNoZh.join('\n  ')}`);
 }
 for (const p of fetched) p.en = p.en || cache[p.repo]?.desc || p.desc || '';
+// 中文开发者的 GitHub 原始描述本身就是中文，直接抄进 en 会让英文 README 里冒出中文
+const cnInEn = fetched.filter((p) => /[\u4e00-\u9fff]/.test(p.en ?? '')).map((p) => p.repo);
+if (cnInEn.length) console.error(`⚠️  ${cnInEn.length} 条条目的英文简介夹着中文：\n  ${cnInEn.join('\n  ')}`);
 
 const lowStars = fetched.filter((p) => p.stars <= MIN_STARS && !missing.includes(p.repo)).sort((a, b) => a.stars - b.stars);
 if (lowStars.length) {

@@ -217,7 +217,7 @@
     "synced": "2026-11-03"
   },
   "Djihads80/Eglantine": {
-    "stars": 2706,
+    "stars": 2715,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "VERY experimental Nintendo Switch 2 emulator",
@@ -308,9 +308,9 @@
     "synced": "2026-11-03"
   },
   "LNPANDY/NX2Apple": {
-    "stars": 3119,
+    "stars": 3123,
     "archived": false,
-    "pushed": "2026-11-02",
+    "pushed": "2026-11-03",
     "desc": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game.",
     "synced": "2026-11-03"
   },
@@ -644,7 +644,7 @@
     "synced": "2026-11-03"
   },
   "smarkyie/NSP-Box": {
-    "stars": 358,
+    "stars": 359,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "NSP Box: A Switch 2 Game Packager. Experimental Windows tool for lawfully obtained game snapshots and extracted DLC, with reversible emulator patching.",
@@ -1722,7 +1722,7 @@
     "synced": "2026-11-03"
   },
   "shirai91/nx2android": {
-    "stars": 703,
+    "stars": 704,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "A compatibility layer for porting Switch games to Android, one game at a time",
@@ -2604,7 +2604,7 @@
     "synced": "2026-11-03"
   },
   "Lucas-blip-png/dkb-pc-recomp": {
-    "stars": 96,
+    "stars": 99,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows with Vulkan. The 3D tutorial renders; not playable yet. No game files included.",
@@ -2884,14 +2884,14 @@
     "synced": "2026-11-03"
   },
   "xFractals/pokopia-native": {
-    "stars": 119,
+    "stars": 121,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Build Pokémon Pokopia (Switch 2) into a native Mac app and iPhone app from your own dump. Tools only; no game content.",
     "synced": "2026-11-03"
   },
   "drakolordx7/pokopia-recomp": {
-    "stars": 134,
+    "stars": 137,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "Pokémon Pokopia (Switch 2) recompiled to run natively on Windows.",
@@ -2912,7 +2912,7 @@
     "synced": "2026-11-03"
   },
   "valentderah/totk-pc-recomp": {
-    "stars": 4219,
+    "stars": 4230,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
@@ -2926,14 +2926,14 @@
     "synced": "2026-11-03"
   },
   "peiikai/LASRecomp": {
-    "stars": 2103,
+    "stars": 2104,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Static recompilation of Link's Awakening (Switch) to native macOS, Windows and Linux",
     "synced": "2026-11-03"
   },
   "kuraeow/ultratears": {
-    "stars": 660,
+    "stars": 663,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Unofficial native Windows port of Tears of the Kingdom 1.4.3 using static recompilation. Builds locally from the player's own extracted game dump; no game files included.",
@@ -2968,7 +2968,7 @@
     "synced": "2026-11-03"
   },
   "jmars125/xcx-recomp": {
-    "stars": 156,
+    "stars": 158,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Static recompilation of Xenoblade Chronicles X : Definitive Edition to native Windows x86-64, with a Vulkan renderer. Game files not included.",
@@ -3080,7 +3080,7 @@
     "synced": "2026-11-03"
   },
   "robzilla10001/SwitchPorts": {
-    "stars": 585,
+    "stars": 584,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "List of Software Ported to Nintendo Switch",
@@ -3381,7 +3381,7 @@
     "synced": "2026-11-03"
   },
   "ihhub/fheroes2": {
-    "stars": 3707,
+    "stars": 3708,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "fheroes2 is a recreation of Heroes of Might and Magic II game engine",
@@ -3973,6 +3973,34 @@
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "Call of Duty: Zombies demake, powered by various Quake sourceports. https://docs.nzp.gay/",
+    "synced": "2026-11-03"
+  },
+  "sthetix/Hekatos": {
+    "stars": 44,
+    "archived": false,
+    "pushed": "2026-10-22",
+    "desc": "An unofficial Hekate fork",
+    "synced": "2026-11-03"
+  },
+  "sthetix/FuseCheck": {
+    "stars": 31,
+    "archived": false,
+    "pushed": "2026-10-02",
+    "desc": "Nintendo Switch Fuse Compatibility Checker",
+    "synced": "2026-11-03"
+  },
+  "mumumusuc/pi-joystick": {
+    "stars": 55,
+    "archived": false,
+    "pushed": "2019-10-31",
+    "desc": "使用raspberry zero模拟nintendo switch的手柄与声卡",
+    "synced": "2026-11-03"
+  },
+  "shadowninja108/Starlight": {
+    "stars": 78,
+    "archived": false,
+    "pushed": "2020-08-09",
+    "desc": "An enviroment for linking to Splatoon 2’s executable and implementing hooks.",
     "synced": "2026-11-03"
   }
 }

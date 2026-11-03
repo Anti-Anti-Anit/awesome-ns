@@ -483,6 +483,10 @@
     {
       "repo": "pilout/YuzuUpdater",
       "why": "为来路不明的 Yuzu EA 分支做自动更新，2023 年 6 月后停更，更新器已由 EzYuzu / Yuzu-Updater 覆盖"
+    },
+    {
+      "repo": "sthetix/PROD.KEYS",
+      "why": "仓库只有 prod.keys 转储，功能与已收录的 AfterHrs/prodkeys 重复，2024 年 5 月后再未更新"
     }
   ]
 }
