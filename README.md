@@ -3,12 +3,12 @@
 **English** · [简体中文](README.zh-CN.md)
 
 ![Projects](https://img.shields.io/badge/projects-416-brightgreen)
-![Stars](https://img.shields.io/badge/stars-205859-yellow)
+![Stars](https://img.shields.io/badge/stars-205846-yellow)
 ![Updated](https://img.shields.io/badge/updated-2026-11-03-blue)
 
 > Every GitHub project related to the Nintendo Switch and Switch 2 with **more than 30 stars** — custom firmware, exploits, emulators, homebrew, dumping and packing tools, cheats, Amiibo, controllers, hardware mods and streaming.
 
-- **416** projects · **205,859** stars in total
+- **416** projects · **205,846** stars in total
 - Data synced on 2026-11-03 · 15 archived repositories (🪦) · 226 auto-collected entries (🆕)
 - Sorted by stars; new repositories are harvested and classified, and star counts are refreshed, every 24 hours by GitHub Actions
 
@@ -104,17 +104,17 @@ Emulators, jailbreaks, controller drivers and hardware for the second-gen consol
 
 | Project | Star | Description |
 | :--- | ---: | :--- |
-| [Djihads80/Eglantine](https://github.com/Djihads80/Eglantine) | 2,619 | VERY experimental Nintendo Switch 2 emulator |
+| [Djihads80/Eglantine](https://github.com/Djihads80/Eglantine) | 2,617 | VERY experimental Nintendo Switch 2 emulator |
 | [0xNikilite/oboromi](https://github.com/0xNikilite/oboromi) | 1,405 | Proof-of-concept Switch 2 emulator |
 | [pound-emu/pound](https://github.com/pound-emu/pound) | 1,237 | Open-source emulator targeting Switch 1 and 2 |
 | [misshexa66/OunceCake](https://github.com/misshexa66/OunceCake) 🆕 | 575 | Tool to dump unencrypted romFS and exeFS for Switch 2 games |
 | [NVNTLabs/switch2-SDEX2M2](https://github.com/NVNTLabs/switch2-SDEX2M2) | 542 | Micro SD Express to M.2 NVMe adapter for Switch 2 |
-| [a55uka/nup](https://github.com/a55uka/nup) | 185 | Clean-room container format for unencrypted NX binaries |
+| [a55uka/nup](https://github.com/a55uka/nup) | 183 | Clean-room container format for unencrypted NX binaries |
 | [heydemoura/EglantinePS5](https://github.com/heydemoura/EglantinePS5) 🆕 | 135 | VERY experimental Nintendo Switch 2 emulator port for PS5 |
 | [8borane8/s2pipe](https://github.com/8borane8/s2pipe) | 120 | Self-hosted cloud gaming for a Nintendo Switch 2 |
 | [shuffle2/nx2elf](https://github.com/shuffle2/nx2elf) | 115 | Convert Switch 2 executables into ELF files |
 | [Logan-Gaillard/Joy2Win](https://github.com/Logan-Gaillard/Joy2Win) 🆕 | 104 | An experimental project to use the Joy-Con 2 controllers on Windows |
-| [xFractals/pokopia-native](https://github.com/xFractals/pokopia-native) 🆕 | 101 | Build Pokémon Pokopia (Switch 2) into a native Mac app and iPhone app from your own dump. Tools only; no game content. |
+| [xFractals/pokopia-native](https://github.com/xFractals/pokopia-native) 🆕 | 100 | Build Pokémon Pokopia (Switch 2) into a native Mac app and iPhone app from your own dump. Tools only; no game content. |
 | [OZORDI/JoyCon2Mac](https://github.com/OZORDI/JoyCon2Mac) | 89 | DriverKit app for Joy-Con 2 on macOS |
 | [JoeGeC/joycon2android](https://github.com/JoeGeC/joycon2android) | 66 | Use Joy-Con 2 as a system-wide gamepad on Android |
 | [dougchansan/ns2-savekit](https://github.com/dougchansan/ns2-savekit) | 61 | Read and write Switch 2 saves over an ns2jb session |
@@ -133,11 +133,11 @@ Running Switch games on PC, Android and iOS, including forks and installers.
 
 | Project | Star | Description |
 | :--- | ---: | :--- |
-| [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) | 3,052 | Play your own Switch games on iPhone and iPad |
+| [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) | 3,050 | Play your own Switch games on iPhone and iPad |
 | [strato-emu/strato](https://github.com/strato-emu/strato) | 2,352 | Run Switch homebrew and games on Android |
 | [V380-Ori/Astris.Binaries](https://github.com/V380-Ori/Astris.Binaries) | 1,512 | Ryujinx-based Astris emulator binaries |
 | [xerpi/vita2hos](https://github.com/xerpi/vita2hos) | 1,254 | PlayStation Vita to Horizon OS translation layer |
-| [shirai91/nx2android](https://github.com/shirai91/nx2android) 🆕 | 691 | A compatibility layer for porting Switch games to Android, one game at a time |
+| [shirai91/nx2android](https://github.com/shirai91/nx2android) 🆕 | 690 | A compatibility layer for porting Switch games to Android, one game at a time |
 | [mamcjr/BOTWRecompAndroid](https://github.com/mamcjr/BOTWRecompAndroid) 🆕 | 490 | Static recompilation of The Legend of Zelda: Breath of the Wild (Switch 1.0.0 / 1.6.0 / 1.8.2) for Android - no game files included |
 | [SamoZ256/hydra](https://github.com/SamoZ256/hydra) 🆕 | 473 | A Nintendo Switch emulator for macOS |
 | [new-coke/strikers](https://github.com/new-coke/strikers) 🆕 | 379 | Super Mario Strikers for PC, Mac, Linux & Nintendo Switch. Ported from decompiled code. Not a recompilation. |
@@ -156,6 +156,7 @@ Running Switch games on PC, Android and iOS, including forks and installers.
 | [Glumboi/GlumSak](https://github.com/Glumboi/GlumSak) 🪦 | 109 | Shader setup helper for yuzu and Ryujinx (archived) |
 | [drakolordx7/pokopia-recomp](https://github.com/drakolordx7/pokopia-recomp) 🆕 | 104 | Pokémon Pokopia (Switch 2) recompiled to run natively on Windows. |
 | [chiyuki0325/RyujinxCN](https://github.com/chiyuki0325/RyujinxCN) | 103 | Simplified Chinese localization of the Ryujinx GTK UI |
+| [drakolordx7/pokopia-recomp](https://github.com/drakolordx7/pokopia-recomp) 🆕 | 103 | Pokémon Pokopia (Switch 2) recompiled to run natively on Windows. |
 | [noumidev/Nozomi](https://github.com/noumidev/Nozomi) 🆕 | 98 | Experimental HLE Switch emulator |
 | [HimDek/yuzu-Early-Access-Launcher](https://github.com/HimDek/yuzu-Early-Access-Launcher) | 90 | Launcher that fetches yuzu Early Access builds and keys |
 | [Cor3Duo/kirikae](https://github.com/Cor3Duo/kirikae) 🆕 | 85 | Static recompiler that turns Nintendo Switch executables into native PC programs, written in Rust. |
@@ -168,7 +169,7 @@ Running Switch games on PC, Android and iOS, including forks and installers.
 | [zhuowei/ryujinx-ios](https://github.com/zhuowei/ryujinx-ios) | 46 | Experiment porting Ryujinx to Apple Silicon and iOS |
 | [alechurri/nx-on-orbis](https://github.com/alechurri/nx-on-orbis) | 46 | Eden Switch emulator ported to a jailbroken PS4 Pro |
 | [K4rian/docker-yuzu-room](https://github.com/K4rian/docker-yuzu-room) 🆕 | 46 | A Docker image for the yuzu dedicated multiplayer server based on Alpine Linux. |
-| [Coz-0/smo-recomp](https://github.com/Coz-0/smo-recomp) 🆕 | 46 | Static recompilation of Super Mario Odyssey (Switch, 1.4.1) to native Windows x64. No game data included; bring your own dump. |
+| [Coz-0/smo-recomp](https://github.com/Coz-0/smo-recomp) 🆕 | 45 | Static recompilation of Super Mario Odyssey (Switch, 1.4.1) to native Windows x64. No game data included; bring your own dump. |
 | [voland-emu/Voland](https://github.com/voland-emu/Voland) 🆕 | 34 | Nintendo Switch emulator for the web, and everywhere else. |
 
 ### 🕹️ Ports & Recompilations on Switch
@@ -264,7 +265,7 @@ Parse, compress, install and back up NSP, NSZ and XCI files.
 | [GerbilSoft/rom-properties](https://github.com/GerbilSoft/rom-properties) | 674 | ROM properties shell extension with NX image support |
 | [StudentBlake/XCI-Explorer](https://github.com/StudentBlake/XCI-Explorer) | 447 | Browse the contents of XCI dumps |
 | [luketanti/CyberFoil](https://github.com/luketanti/CyberFoil) | 386 | Another NSP, NSZ, XCI and XCZ installer |
-| [smarkyie/NSP-Box](https://github.com/smarkyie/NSP-Box) | 342 | Experimental Switch 2 game packager |
+| [smarkyie/NSP-Box](https://github.com/smarkyie/NSP-Box) | 341 | Experimental Switch 2 game packager |
 | [developersu/ns-usbloader-mobile](https://github.com/developersu/ns-usbloader-mobile) 🆕 | 306 | Android Tinfoil/Awoo/GoldLeaf files uploader |
 | [blawar/tinleaf](https://github.com/blawar/tinleaf) | 304 | Awoo-derived installer |
 | [Root-MtX/Nro2Nsp](https://github.com/Root-MtX/Nro2Nsp) | 290 | Wrap homebrew NROs into installable NSPs |
