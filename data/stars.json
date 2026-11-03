@@ -308,7 +308,7 @@
     "synced": "2026-11-03"
   },
   "LNPANDY/NX2Apple": {
-    "stars": 3050,
+    "stars": 3051,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game.",
@@ -1722,7 +1722,7 @@
     "synced": "2026-11-03"
   },
   "shirai91/nx2android": {
-    "stars": 690,
+    "stars": 691,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "A compatibility layer for porting Switch games to Android, one game at a time",
