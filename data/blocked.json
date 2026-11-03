@@ -467,6 +467,22 @@
     {
       "repo": "UNDERdecoded/Gen2Recomped",
       "why": "只写是 Gen1Recomp 的改版，未说明 Switch 版本，且属于重编译搬运"
+    },
+    {
+      "repo": "Ryubing/RyujinxHelper",
+      "why": "Ryujinx 服务器的 Discord 管理机器人，本身不是 Switch 项目"
+    },
+    {
+      "repo": "Sunshinin11/Ryujinx_Neo",
+      "why": "2026-09 出现的 Ryujinx 换皮仓库，无描述无话题，Ryubing 系分支已在列表内"
+    },
+    {
+      "repo": "Qubzy/Yuzu-Prodkeys",
+      "why": "仓库里只有 prod.keys 与 title.keys 两个转储，功能与已收录的 AfterHrs/prodkeys 重复"
+    },
+    {
+      "repo": "pilout/YuzuUpdater",
+      "why": "为来路不明的 Yuzu EA 分支做自动更新，2023 年 6 月后停更，更新器已由 EzYuzu / Yuzu-Updater 覆盖"
     }
   ]
 }

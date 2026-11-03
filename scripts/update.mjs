@@ -208,7 +208,7 @@ const text = {
       'yuzu, Ryujinx and suyu were taken down by Nintendo DMCA and Eden develops on GitLab, so this list indexes the GitHub projects that still exist — including forks, installers and guides around them.',
       'Besides keyword search, the collector scans the repositories of known authors and community-maintained Switch curated lists; repositories younger than 30 days are held back until they look real.',
       'A repository that only names a Switch-exclusive title (Tears of the Kingdom, Smash Ultimate, Animal Crossing…) still counts as a port or recompile when no other console appears in its description, and no single author takes more than eight slots.',
-      'Entries marked 🆕 were harvested and classified automatically; a pull request correcting their section or wording is always welcome.'
+      'Entries marked 🆕 were harvested and classified automatically; a pull request correcting their section or wording is always welcome. A repository that clears every check but matches no classifier keyword is filed under a default section rather than dropped — better to triage it by hand than lose it.'
     ],
     disclaimerTitle: 'Disclaimer',
     disclaimer:
@@ -244,7 +244,7 @@ const text = {
       'yuzu、Ryujinx、suyu 已被任天堂 DMCA 下架，Eden 主仓库在 GitLab；本表只收 GitHub 上仍然存在的仓库，包括它们的分支、安装器与相关教程。',
       '除关键词检索外，脚本还会扫已知作者的仓库和别人维护的 Switch 策展列表；成立不满 30 天的新仓库先观察一段，用来挡掉刷星号与来路不明的编译分发。',
       '只写 Switch 独占游戏名（《王国之泪》《大乱斗 特别版》《动物森友会》……）、描述里不提任何别的主机的仓库，也会被当作移植或重编译项目收录；同一位作者在列表里最多占 8 条。',
-      '标注 🆕 的条目由脚本自动采集并分类，欢迎提 PR 修正其分类与描述。'
+      '标注 🆕 的条目由脚本自动采集并分类，欢迎提 PR 修正其分类与描述。过了全部校验、只是分类词表没命中的仓库不会被丢掉，而是先进默认分区等人来挪——证据成立的项目没理由在采集阶段悄悄扔掉。'
     ],
     disclaimerTitle: '免责声明',
     disclaimer:
