@@ -3,12 +3,12 @@
 [English](README.md) · **简体中文**
 
 ![Projects](https://img.shields.io/badge/projects-485-brightgreen)
-![Stars](https://img.shields.io/badge/stars-239748-yellow)
+![Stars](https://img.shields.io/badge/stars-239780-yellow)
 ![Updated](https://img.shields.io/badge/updated-2026-11-03-blue)
 
 > 收录 GitHub 上所有 **star 数 > 30** 的 Nintendo Switch / Switch 2 相关项目，覆盖自制固件、漏洞破解、模拟器、homebrew、转储打包工具、金手指、Amiibo、手柄、硬件改造与串流生态。
 
-- 共 **485** 个项目，合计 **239,748** star
+- 共 **485** 个项目，合计 **239,780** star
 - 数据同步于 2026-11-03，其中 15 个仓库已归档（🪦），226 条由脚本自动收录（🆕）
 - 表格按 star 数排序；GitHub Actions 每 24 小时自动采集新仓库、分类并刷新 star 数
 
@@ -35,7 +35,7 @@
 
 ## 📈 数据统计
 
-- **485** 个项目 · 合计 **239,748** star · 中位数 **131** star
+- **485** 个项目 · 合计 **239,780** star · 中位数 **131** star
 - **40%** 的项目在 90 天内有过提交，15 个已归档（🪦），226 条由脚本自动收录（🆕）
 
 ### 分区分布
@@ -80,7 +80,7 @@
 | [XProger/OpenLara](https://github.com/XProger/OpenLara) | 5,145 | █████ |
 | [THZoria/NX_Firmware](https://github.com/THZoria/NX_Firmware) | 4,886 | ████ |
 | [Davidobot/BetterJoy](https://github.com/Davidobot/BetterJoy) | 4,811 | ████ |
-| [valentderah/totk-pc-recomp](https://github.com/valentderah/totk-pc-recomp) | 4,139 | ████ |
+| [valentderah/totk-pc-recomp](https://github.com/valentderah/totk-pc-recomp) | 4,147 | ████ |
 | [dekuNukem/Nintendo_Switch_Reverse_Engineering](https://github.com/dekuNukem/Nintendo_Switch_Reverse_Engineering) | 3,802 | ███ |
 | [ihhub/fheroes2](https://github.com/ihhub/fheroes2) | 3,708 | ███ |
 | [Gioman101/FlipperAmiibo](https://github.com/Gioman101/FlipperAmiibo) | 3,647 | ███ |
@@ -172,16 +172,16 @@ Fusée Gelée、载荷注入器、WebKit 工具包与 Switch 2 的 ns2jb 类漏�
 
 | 项目 | Star | 说明 |
 | :--- | ---: | :--- |
-| [Djihads80/Eglantine](https://github.com/Djihads80/Eglantine) | 2,636 | 极早期的 Switch 2 模拟器 |
+| [Djihads80/Eglantine](https://github.com/Djihads80/Eglantine) | 2,639 | 极早期的 Switch 2 模拟器 |
 | [0xNikilite/oboromi](https://github.com/0xNikilite/oboromi) | 1,405 | Switch 2 模拟器概念验证 |
 | [pound-emu/pound](https://github.com/pound-emu/pound) | 1,237 | 同时面向 Switch 1 与 2 的开源模拟器 |
 | [misshexa66/OunceCake](https://github.com/misshexa66/OunceCake) 🆕 | 575 | 导出 Switch 2 游戏未加密 romFS / exeFS 的工具 |
 | [NVNTLabs/switch2-SDEX2M2](https://github.com/NVNTLabs/switch2-SDEX2M2) | 542 | Micro SD Express 转 M.2 NVMe 的扩展板 |
-| [a55uka/nup](https://github.com/a55uka/nup) | 187 | 未加密 NX 二进制容器的 clean-room 格式 |
+| [a55uka/nup](https://github.com/a55uka/nup) | 189 | 未加密 NX 二进制容器的 clean-room 格式 |
 | [heydemoura/EglantinePS5](https://github.com/heydemoura/EglantinePS5) 🆕 | 136 | Eglantine Switch 2 模拟器的 PS5 移植 |
 | [8borane8/s2pipe](https://github.com/8borane8/s2pipe) | 120 | 家里自托管的 Switch 2 云游戏方案 |
 | [shuffle2/nx2elf](https://github.com/shuffle2/nx2elf) | 115 | 把 Switch 2 可执行文件转换成 ELF |
-| [xFractals/pokopia-native](https://github.com/xFractals/pokopia-native) 🆕 | 105 | 用自己的转储把《宝可梦 Pokopia》（Switch 2）编译成 Mac 与 iPhone 原生应用，只提供工具不含游戏内容 |
+| [xFractals/pokopia-native](https://github.com/xFractals/pokopia-native) 🆕 | 108 | 用自己的转储把《宝可梦 Pokopia》（Switch 2）编译成 Mac 与 iPhone 原生应用，只提供工具不含游戏内容 |
 | [Logan-Gaillard/Joy2Win](https://github.com/Logan-Gaillard/Joy2Win) 🆕 | 104 | 在 Windows 上使用 Joy-Con 2 的实验性项目 |
 | [OZORDI/JoyCon2Mac](https://github.com/OZORDI/JoyCon2Mac) | 89 | 在 macOS 上驱动 Joy-Con 2 |
 | [JoeGeC/joycon2android](https://github.com/JoeGeC/joycon2android) | 66 | 在 Android 上全局使用 Joy-Con 2 |
@@ -201,15 +201,15 @@ Fusée Gelée、载荷注入器、WebKit 工具包与 Switch 2 的 ns2jb 类漏�
 
 | 项目 | Star | 说明 |
 | :--- | ---: | :--- |
-| [valentderah/totk-pc-recomp](https://github.com/valentderah/totk-pc-recomp) | 4,139 | 《塞尔达传说 王国之泪》静态重编译为 Windows / Linux x86-64 原生程序 |
-| [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) | 3,058 | 一键把自有 Switch 游戏跑在 iPhone / iPad 上 |
-| [Revivedx/SavageWindRecomp](https://github.com/Revivedx/SavageWindRecomp) | 2,914 | 《塞尔达传说 旷野之息》（Switch v1.9.0）静态重编译到 Windows，进行中 |
+| [valentderah/totk-pc-recomp](https://github.com/valentderah/totk-pc-recomp) | 4,147 | 《塞尔达传说 王国之泪》静态重编译为 Windows / Linux x86-64 原生程序 |
+| [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) | 3,063 | 一键把自有 Switch 游戏跑在 iPhone / iPad 上 |
+| [Revivedx/SavageWindRecomp](https://github.com/Revivedx/SavageWindRecomp) | 2,916 | 《塞尔达传说 旷野之息》（Switch v1.9.0）静态重编译到 Windows，进行中 |
 | [strato-emu/strato](https://github.com/strato-emu/strato) | 2,352 | 在 Android 设备上运行 Switch 游戏 |
-| [peiikai/LASRecomp](https://github.com/peiikai/LASRecomp) | 2,099 | 《塞尔达传说 织梦岛》（Switch）静态重编译为 macOS / Windows / Linux 原生程序 |
+| [peiikai/LASRecomp](https://github.com/peiikai/LASRecomp) | 2,100 | 《塞尔达传说 织梦岛》（Switch）静态重编译为 macOS / Windows / Linux 原生程序 |
 | [V380-Ori/Astris.Binaries](https://github.com/V380-Ori/Astris.Binaries) | 1,512 | 基于 Ryujinx 的 Astris 模拟器发行版 |
 | [xerpi/vita2hos](https://github.com/xerpi/vita2hos) | 1,254 | PS Vita 到 Horizon OS 的转译层 |
 | [shirai91/nx2android](https://github.com/shirai91/nx2android) 🆕 | 693 | 把 Switch 游戏移植到安卓的兼容层 |
-| [kuraeow/ultratears](https://github.com/kuraeow/ultratears) | 652 | 《王国之泪》1.4.3 非官方 Windows 原生移植，在你自己机器上从转储编译，不含游戏文件 |
+| [kuraeow/ultratears](https://github.com/kuraeow/ultratears) | 653 | 《王国之泪》1.4.3 非官方 Windows 原生移植，在你自己机器上从转储编译，不含游戏文件 |
 | [OpenSmash-Ultimate/ssbu-recomp](https://github.com/OpenSmash-Ultimate/ssbu-recomp) | 581 | 《任天堂明星大乱斗 特别版》13.0.4 静态重编译为 Windows 原生程序，含工具与运行时 |
 | [K0NL/B2recomp](https://github.com/K0NL/B2recomp) | 540 | 《猎天使魔女 2》（Switch）非官方 Windows 静态重编译，用你自己的转储编译 |
 | [mamcjr/BOTWRecompAndroid](https://github.com/mamcjr/BOTWRecompAndroid) 🆕 | 492 | 《塞尔达传说：旷野之息》1.0.0 / 1.6.0 / 1.8.2 静态重编译到安卓（不含游戏文件） |
@@ -222,7 +222,7 @@ Fusée Gelée、载荷注入器、WebKit 工具包与 Switch 2 的 ns2jb 类漏�
 | [MZhao-ouo/Touchable](https://github.com/MZhao-ouo/Touchable) 🆕 | 252 | 让移植到 iOS 的 Switch 游戏手感更好的方案 |
 | [kentjhall/mizu](https://github.com/kentjhall/mizu) | 234 | 在 Horizon Linux 上跑应用的 GPU 与加载服务 |
 | [sinscove/Yuzu-Updater](https://github.com/sinscove/Yuzu-Updater) 🪦 | 206 | yuzu 早期访问版更新器（已归档） |
-| [daniel-madrid-07/weeping-of-the-empire](https://github.com/daniel-madrid-07/weeping-of-the-empire) 🆕 | 202 | 《塞尔达传说 王国之泪》1.0.0 重编译为 Windows 原生 + Vulkan 版本，可解锁 240 帧、支持 DLSS 与键鼠，不含游戏文件 |
+| [daniel-madrid-07/weeping-of-the-empire](https://github.com/daniel-madrid-07/weeping-of-the-empire) 🆕 | 203 | 《塞尔达传说 王国之泪》1.0.0 重编译为 Windows 原生 + Vulkan 版本，可解锁 240 帧、支持 DLSS 与键鼠，不含游戏文件 |
 | [vricosti/ruzu-emu](https://github.com/vricosti/ruzu-emu) | 198 | 用 Rust 从 yuzu / eden 移植的模拟器 |
 | [RKX1209/nsemu](https://github.com/RKX1209/nsemu) 🆕 | 197 | 实验性 Switch 模拟器 |
 | [Zexyen/Witch-Time](https://github.com/Zexyen/Witch-Time) | 163 | 《猎天使魔女 3》非官方静态重编译，从合法自购卡带在本机编译 |
@@ -230,13 +230,13 @@ Fusée Gelée、载荷注入器、WebKit 工具包与 Switch 2 的 ns2jb 类漏�
 | [dougchansan/mk8-recomp](https://github.com/dougchansan/mk8-recomp) | 143 | 《马车 8》AArch64 代码静态重编译为 x86-64 |
 | [bgyss/SwitchRecomp](https://github.com/bgyss/SwitchRecomp) 🆕 | 131 | 以保存存量为目的的 Switch 静态重编译研究 |
 | [MostlyWhat/128Bit-Yuzu-Installer](https://github.com/MostlyWhat/128Bit-Yuzu-Installer) 🪦 | 112 | yuzu 早期访问版安装器（已归档） |
-| [drakolordx7/pokopia-recomp](https://github.com/drakolordx7/pokopia-recomp) 🆕 | 110 | 《宝可梦 Pokopia》（Switch 2）重编译为 Windows 原生运行 |
+| [drakolordx7/pokopia-recomp](https://github.com/drakolordx7/pokopia-recomp) 🆕 | 112 | 《宝可梦 Pokopia》（Switch 2）重编译为 Windows 原生运行 |
 | [Glumboi/GlumSak](https://github.com/Glumboi/GlumSak) 🪦 | 109 | 为 yuzu / Ryujinx 配置着色器的工具（已归档） |
 | [Muhammad1259-sigma/totk-recomp](https://github.com/Muhammad1259-sigma/totk-recomp) | 106 | 《王国之泪》1.0.0 静态重编译到 Linux / Steam Deck，需自带转储 |
 | [chiyuki0325/RyujinxCN](https://github.com/chiyuki0325/RyujinxCN) | 103 | Ryujinx GTK 版简体中文汉化补丁 |
 | [noumidev/Nozomi](https://github.com/noumidev/Nozomi) 🆕 | 98 | 实验性的 HLE Switch 模拟器 |
 | [HimDek/yuzu-Early-Access-Launcher](https://github.com/HimDek/yuzu-Early-Access-Launcher) | 90 | 下载 yuzu 早期访问版与 prod.keys 的启动器 |
-| [Lucas-blip-png/dkb-pc-recomp](https://github.com/Lucas-blip-png/dkb-pc-recomp) 🆕 | 87 | 基于 TotK Recomp 的《咚奇刚 蕉力全开》（Switch 2）静态重编译，转成 Windows 原生程序，不含游戏文件 |
+| [Lucas-blip-png/dkb-pc-recomp](https://github.com/Lucas-blip-png/dkb-pc-recomp) 🆕 | 88 | 基于 TotK Recomp 的《咚奇刚 蕉力全开》（Switch 2）静态重编译，转成 Windows 原生程序，不含游戏文件 |
 | [Cor3Duo/kirikae](https://github.com/Cor3Duo/kirikae) 🆕 | 85 | 用 Rust 写的静态重编译器，把 Switch 可执行文件转成 PC 原生程序 |
 | [skyline-emu/skyline](https://github.com/skyline-emu/skyline) | 70 | 曾在 Android 上直跑 Switch 游戏的原生模拟器，任天堂投诉后停更但源码仍在 |
 | [daeken/PsychopompNX](https://github.com/daeken/PsychopompNX) 🆕 | 61 | 面向 Apple Silicon 的 Switch 模拟器 |
@@ -278,7 +278,7 @@ Fusée Gelée、载荷注入器、WebKit 工具包与 Switch 2 的 ns2jb 类漏�
 | [laureladastra/mcdub3-nx](https://github.com/laureladastra/mcdub3-nx) 🆕 | 89 | 《午夜狂飙 3 remix》重编译，可在 Switch / Linux / Mac / Windows 原生运行 |
 | [retronx-team/love-nx](https://github.com/retronx-team/love-nx) 🆕 | 83 | LOVE 2D 游戏引擎的 Switch 移植 |
 | [xerpi/play-switch](https://github.com/xerpi/play-switch) 🆕 | 80 | Play! PS2 模拟器的 Switch 移植 |
-| [Petit-Prince-dev/PokeMMO-NX](https://github.com/Petit-Prince-dev/PokeMMO-NX) 🆕 | 76 | 在 Switch 上运行 PokeMMO |
+| [Petit-Prince-dev/PokeMMO-NX](https://github.com/Petit-Prince-dev/PokeMMO-NX) 🆕 | 77 | 在 Switch 上运行 PokeMMO |
 | [McKay42/McOsu-NX](https://github.com/McKay42/McOsu-NX) 🆕 | 72 | 非官方 osu! 练习客户端的 Switch 移植 |
 | [antoxa2584x/nfsc-sw](https://github.com/antoxa2584x/nfsc-sw) | 67 | 初代 Xbox 版《极品飞车：卡本峡谷》在 Switch 上的原生移植 |
 | [antoxa2584x/nfsu1-sw](https://github.com/antoxa2584x/nfsu1-sw) | 66 | 初代 Xbox 版《极品飞车：地下狂飙》在 Switch 上的原生移植 |
@@ -363,7 +363,7 @@ NSP / NSZ / XCI 的解析、压缩、安装与 NAND 管理。
 | [GerbilSoft/rom-properties](https://github.com/GerbilSoft/rom-properties) | 674 | 支持 NX 镜像格式的 ROM 属性页扩展 |
 | [StudentBlake/XCI-Explorer](https://github.com/StudentBlake/XCI-Explorer) | 448 | 浏览 XCI 文件内容 |
 | [luketanti/CyberFoil](https://github.com/luketanti/CyberFoil) | 386 | 另一款 NSP / NSZ / XCI / XCZ 安装器 |
-| [smarkyie/NSP-Box](https://github.com/smarkyie/NSP-Box) | 344 | 实验性的 Switch 2 游戏包制作工具 |
+| [smarkyie/NSP-Box](https://github.com/smarkyie/NSP-Box) | 346 | 实验性的 Switch 2 游戏包制作工具 |
 | [developersu/ns-usbloader-mobile](https://github.com/developersu/ns-usbloader-mobile) 🆕 | 306 | Android 端给 Tinfoil / Awoo / GoldLeaf 推送 NSP 的上传器 |
 | [blawar/tinleaf](https://github.com/blawar/tinleaf) | 304 | Awoo 安装器的分支版本 |
 | [Root-MtX/Nro2Nsp](https://github.com/Root-MtX/Nro2Nsp) | 290 | 把 homebrew NRO 打包成 NSP |

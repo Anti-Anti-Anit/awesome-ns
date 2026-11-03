@@ -217,7 +217,7 @@
     "synced": "2026-11-03"
   },
   "Djihads80/Eglantine": {
-    "stars": 2636,
+    "stars": 2639,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "VERY experimental Nintendo Switch 2 emulator",
@@ -259,7 +259,7 @@
     "synced": "2026-11-03"
   },
   "a55uka/nup": {
-    "stars": 187,
+    "stars": 189,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "NUP is a clean-room container format for unencrypted NX (Nintendo Switch 1/2) game dumps.",
@@ -308,7 +308,7 @@
     "synced": "2026-11-03"
   },
   "LNPANDY/NX2Apple": {
-    "stars": 3058,
+    "stars": 3063,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game.",
@@ -644,7 +644,7 @@
     "synced": "2026-11-03"
   },
   "smarkyie/NSP-Box": {
-    "stars": 344,
+    "stars": 346,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "NSP Box: A Switch 2 Game Packager. Experimental Windows tool for lawfully obtained game snapshots and extracted DLC, with reversible emulator patching.",
@@ -2261,7 +2261,7 @@
     "synced": "2026-11-03"
   },
   "Petit-Prince-dev/PokeMMO-NX": {
-    "stars": 76,
+    "stars": 77,
     "archived": false,
     "pushed": "2026-11-01",
     "desc": "PokeMMO on the Nintendo Switch.",
@@ -2604,7 +2604,7 @@
     "synced": "2026-11-03"
   },
   "Lucas-blip-png/dkb-pc-recomp": {
-    "stars": 87,
+    "stars": 88,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows with Vulkan. The 3D tutorial renders; not playable yet. No game files included.",
@@ -2786,7 +2786,7 @@
     "synced": "2026-11-03"
   },
   "daniel-madrid-07/weeping-of-the-empire": {
-    "stars": 202,
+    "stars": 203,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Zelda: Tears of the Kingdom (TotK) 1.0.0 recompiled to native Windows and Vulkan. Frame cap up to 240, DLSS option, mouse and keyboard. Open source, mostly written by AI agents. You build it from your own dump; no game files included. Measured on one PC so far.",
@@ -2884,14 +2884,14 @@
     "synced": "2026-11-03"
   },
   "xFractals/pokopia-native": {
-    "stars": 105,
+    "stars": 108,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Build Pokémon Pokopia (Switch 2) into a native Mac app and iPhone app from your own dump. Tools only; no game content.",
     "synced": "2026-11-03"
   },
   "drakolordx7/pokopia-recomp": {
-    "stars": 110,
+    "stars": 112,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "Pokémon Pokopia (Switch 2) recompiled to run natively on Windows.",
@@ -2912,28 +2912,28 @@
     "synced": "2026-11-03"
   },
   "valentderah/totk-pc-recomp": {
-    "stars": 4139,
+    "stars": 4147,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "synced": "2026-11-03"
   },
   "Revivedx/SavageWindRecomp": {
-    "stars": 2914,
+    "stars": 2916,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows and Linux. Bring your own dump: no game files, keys or dumping tools included.",
     "synced": "2026-11-03"
   },
   "peiikai/LASRecomp": {
-    "stars": 2099,
+    "stars": 2100,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Static recompilation of Link's Awakening (Switch) to native macOS, Windows and Linux",
     "synced": "2026-11-03"
   },
   "kuraeow/ultratears": {
-    "stars": 652,
+    "stars": 653,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Unofficial native Windows port of Tears of the Kingdom 1.4.3 using static recompilation. Builds locally from the player's own extracted game dump; no game files included.",
