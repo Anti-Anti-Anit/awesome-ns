@@ -69,7 +69,44 @@ const QUERIES = [
   'flipper zero switch stars:>30',
   'nintendo switch online stars:>30',
   'switch discord stars:>30',
-  'devkitA64 stars:>30'
+  'devkitA64 stars:>30',
+  'breath of the wild switch stars:>30',
+  'tears of the kingdom decompilation stars:>30',
+  'super smash bros ultimate mod stars:>30',
+  'mario kart 8 switch stars:>30',
+  'zelda switch decompilation stars:>30',
+  'animal crossing switch mod stars:>30',
+  'skyline switch emulator stars:>30',
+  'nintendo switch sdk stars:>30',
+  'nro homebrew stars:>30',
+  'ovl overlay switch stars:>30',
+  'tinfoil forwarder stars:>30',
+  'hactool gui stars:>30',
+  'emummc stars:>30',
+  'sigpatch stars:>30',
+  'rcm launcher stars:>30',
+  'switch 2 firmware stars:>30',
+  'switch 2 exploit stars:>30',
+  'ns2 homebrew stars:>30',
+  'joy-con 2 stars:>30',
+  'switch 2 pkg stars:>30',
+  'mission control switch stars:>30',
+  'nsp to xci stars:>30',
+  'switch ftp server stars:>30',
+  'switch file manager stars:>30',
+  'nintendo switch dock stars:>30',
+  'switch repair schematic stars:>30',
+  'gamepad adapter switch stars:>30',
+  'nintendo switch client stars:>30',
+  'topic:sysmodule stars:>30',
+  'topic:nro stars:>30',
+  'topic:libnx stars:>30',
+  'topic:ovl stars:>30',
+  'topic:switch2 stars:>30',
+  'topic:ns2 stars:>30',
+  'topic:tesla-overlay stars:>30',
+  'sysmodule stars:>30',
+  'horizon os stars:>30'
 ];
 
 // 只把「switch」当关键词的通用工具、日语分词器（Sudachi/Suyu 同名）、导购与 SEO 垃圾仓库
@@ -87,7 +124,8 @@ const NOISE = [
   /gamepad viewer|remote desktop|screen ?cast|virtual display/i,
   /awesome list|\bnews\b|leaks?|release date|wallpaper|statue/i,
   /ssl.?kill.?switch|ssl ?pinning|certificate (validation|pinning)|\bcydia\b/i,
-  /tegra ?3\b|nexus ?7|\bouya\b|debric(k|ing) (of |a )?(nexus|tegra|android)/i
+  /tegra ?3\b|nexus ?7|\bouya\b|debric(k|ing) (of |a )?(nexus|tegra|android)/i,
+  /source code is cloned from|clone[d]? (from|of) .{0,30}\b(upstream|original)\b|sync(ed)? every .{0,20}commit|\bre-?upload(ed)?\b/i
 ];
 
 // 账号名批量注册的特征：长数字串、-alt 后缀；仓库名里的年份是 SEO 垃圾的常见信号
@@ -97,15 +135,32 @@ const SPAM_NAME = /\d{5,}|-alt$|-20\d\d|\b20\d\d\b|download(er)?-?bot|premium|cr
 const NS =
   /\bnintendo switch\b|nintendo switch 2|\bswitch (1|2|homebrew|fw|cfw|nsp|xci|nsz|emulator|emulation|games?|titles?|pads?|controllers?)\b|\bns ?2\b|\bswitch ?2\b|\bhos\b|atmosphere-?nx|\bhekate\b|fusee|tegrarcm|\bsxos\b|joy-?con|pro controller|\bnsz\b|\bnsp\b|\bxcz?\b|\bhbl\b|hbmenu|libnx|[\-_]nx\b|devkit ?a64|switchbrew|ldn_mitm|tesla (overlay|menu)|\bnro\b|\bexefs\b|\bromfs\b|prod\.keys|hactool|\bounc(e|ing)\b|ryujinx|\byuzu\b|\bsuyu\b|\beden\b|amiibo|\bnxdump|\bsysmod/i;
 
+// 已知作者与组织：按账号搜 star > 30 的仓库，捞关键词搜不到的移植与 sysmodule
+const AUTHORS = [
+  'switchbrew', 'Atmosphere-NX', 'retronx-team', 'CTCaer', 'eliboa', 'rajkosto', 'WerWolv',
+  'ndeadly', 'DarkMatterCore', 'masagrator', 'Hanai3Bi', 'shinyquagsire23', 'J-D-K', 'blawar',
+  'exelix11', 'fincs', 'Ryubing', 'NaGaa95', 'lantus', 'kwsch', 'proconsule', 'HookedBehemoth',
+  'XorTroll', 'Project-Lighthouse', 'Cpasjuste', 'suchmememanyskill', 'jakibaki', 'BernardoGiordano'
+];
+
+// 别人手工维护的 Switch 策展列表：里面的仓库已经过一轮人工筛选，
+// 能捞到关键词搜不到、作者也不在名单上的老项目（列表本身是证据）
+const LIST_SOURCES = [
+  'FeralAI/awesome-switch-homebrew', 'perillamint/awesome-switch', 'orion78fr/awesome-switch-softmod'
+];
+
+// 已知作者仓库的话题兜底：描述里不写 Switch 也算
+const TOPIC_NS = /nintendo.?switch|switch.?homebrew|atmosphere-?nx|sysmodule|joy.?con|amiibo|libnx|hac2l|nx-|switch2|ns2/i;
+
 // 其他主机/平台：名称里没有 Switch、描述里又并列出现两个以上，说明是通用多平台项目
-const RIVAL = [/\bps[12345]\b|playstation/i, /\bxbox\b/i, /\bvita\b|ps vita/i, /\bwii\b|\bgc\b|gamecube|\bn64\b|\bnds\b|\b3ds\b/i, /steam|gamepass/i, /sega|\bmame\b|arcade/i];
+const RIVAL = [/\bps[12345]\b|playstation/i, /\bxbox\b/i, /\bvita\b|ps vita/i, /\bwii\b|\bgc\b|gamecube|\bn64\b|\bnds\b|\b3ds\b/i, /steam|gamepass/i, /sega|\bmame\b|arcade/i, /\bios\b|iphone|\bandroid\b/];
 
 // 越具体的规则越靠前，避免「Switch 2 emulator」被通用的 emulator / tools 规则抢先命中
 const RULES = [
   ['exploit', /exploit|jailbrok|jailbre?ak|fusee|\brcm\b|\bpoc\b|webkit|ns2jb|bootstrapper|vulnerabilit|\bcve-/i],
   ['switch2', /\bswitch ?2\b|\bns2\b|\bounc(e|ing)\b|joy-?con 2|lullaby/i],
   ['amiibo', /amiibo|\bnfc\b|nfp\b|flipper/i],
-  ['cfw', /atmosphere|custom firmware|\bcfw\b|bootloader|hekate|payload|homebrew (menu|launcher)|\bhbl\b|hbmenu|\bhac2l\b|firmware (image|archive|dump)/i],
+  ['cfw', /atmosphere-?nx|custom firmware|\bcfw\b|bootloader|hekate|payload|homebrew (menu|launcher)|\bhbl\b|hbmenu|\bhac2l\b|firmware (image|archive|dump)/i],
   ['onconsole', /retroarch|ppsspp|pcsx|duckstation|dolphin|devilution|easyrpg|emulation frontend|runs? on (the )?nintendo switch|\(nintendo switch port|switch port\)|native nro|recompiled? for the (nintendo )?switch|[\-_]nx\b/i],
   ['hardware', /uart|\besp32\b|\batmega\b|\bmcu\b|teensy|arduino|raspberry|\bpico\b|digispark|leonardo|stm32|lufa|freejoy|schematic|teardown|repar(e|ing)|\bnor\b|\bemmc\b|rawnand|boot0|modchip|dock(ing)? station|\bfan\b|digitizer|\bgadget\b/i],
   ['emulator', /\bemulat|translation layer|compatibility layer|\brecomp|\bport(ed|ing)? .*(vita|xbox|pc|android|ios)/i],
@@ -157,6 +212,40 @@ async function search(url) {
   return null;
 }
 
+// curated：来自别人维护的策展列表，已经过人工筛选，可以放宽 fork 与「描述必须写 Switch」两条
+const consider = (item, { attested = false, curated = false } = {}) => {
+  const name = item.full_name;
+  if (item.stargazers_count <= MIN_STARS) return;
+  if (known.has(name.toLowerCase()) || skipped.has(name)) return;
+  const title = `${name} ${item.description ?? ''}`;
+  const topics = (item.topics ?? []).join(' ');
+  const hay = `${title} ${topics}`;
+  const keep = (why) => {
+    skipped.add(name);
+    if (process.env.COLLECT_DEBUG) console.log(`  – ${name} → ${why}`);
+  };
+  const rivals = RIVAL.filter((re) => re.test(hay)).length;
+  const movedFork = item.fork || /^fork of\b/i.test(item.description ?? '');
+  // 已知作者的仓库常常不写「Switch」，靠话题兜底；陌生账号仍要求名称或描述直白命中
+  if (item.archived) keep('已归档');
+  // 成立不满 30 天的仓库来不及判断真假：刷星号、AI 生成的假项目、非官方编译分发都长这样
+  else if (item.created_at && Date.now() - Date.parse(item.created_at) < 30 * 86400000) keep('仓库成立不满 30 天');
+  else if (movedFork && !(curated && NS.test(title) && item.stargazers_count >= 100)) keep('fork 或搬运');
+  else if (!item.description && !NS.test(name) && !TOPIC_NS.test(topics)) keep('既没描述也没 Switch 话题');
+  else if (SPAM_NAME.test(name)) keep('疑似垃圾仓库');
+  else if (NOISE.some((re) => re.test(hay))) keep('噪音黑名单');
+  else if (!NS.test(title) && !curated && !(attested && TOPIC_NS.test(topics))) keep('名称与描述未提及 Switch');
+  else if (rivals >= 2 && !NS.test(name)) keep('并列多平台，Switch 只是其一');
+  else {
+    const cat = classify(name, hay);
+    if (!cat) keep('无法分类');
+    else {
+      known.add(name.toLowerCase());
+      added.push({ repo: name, cat, zh: item.description, en: item.description, auto: true });
+    }
+  }
+};
+
 for (const q of QUERIES) {
   await sleep(2500);
   for (let page = 1; page <= 3; page++) {
@@ -167,35 +256,64 @@ for (const q of QUERIES) {
       break;
     }
     const items = json.items ?? [];
-    for (const item of items) {
-      const name = item.full_name;
-      if (item.stargazers_count <= MIN_STARS) continue;
-      if (known.has(name.toLowerCase()) || skipped.has(name)) continue;
-      const title = `${name} ${item.description ?? ''}`;
-      const hay = `${title} ${(item.topics ?? []).join(' ')}`;
-      const keep = (why) => {
-        skipped.add(name);
-        if (process.env.COLLECT_DEBUG) console.log(`  – ${name} → ${why}`);
-      };
-      const rivals = RIVAL.filter((re) => re.test(title)).length;
-      if (item.archived || item.fork || /^fork of\b/i.test(item.description ?? '')) keep('归档、fork 或搬运');
-      else if (!item.description) keep('无描述');
-      else if (SPAM_NAME.test(name)) keep('疑似垃圾仓库');
-      else if (NOISE.some((re) => re.test(hay))) keep('噪音黑名单');
-      else if (!NS.test(title)) keep('名称与描述未提及 Switch');
-      else if (rivals >= 2 && !NS.test(name)) keep('并列多平台，Switch 只是其一');
-      else {
-        const cat = classify(name, hay);
-        if (!cat) keep('无法分类');
-        else {
-          known.add(name.toLowerCase());
-          added.push({ repo: name, cat, zh: item.description, en: item.description, auto: true });
-        }
-      }
-    }
+    // topic: 检索的结果本身就是 Switch 话题，可以让话题来作证
+    for (const item of items) consider(item, { attested: q.startsWith('topic:') });
     if (items.length < 100) break;
     await sleep(2500);
   }
+}
+
+// 关键词搜不到的角落（移植、sysmodule、逆向笔记）靠扫已知作者的仓库补齐
+for (const author of AUTHORS) {
+  await sleep(2500);
+  const url = `https://api.github.com/search/repositories?q=${encodeURIComponent(`user:${author} stars:>30`)}&per_page=100&sort=stars&order=desc`;
+  const json = await search(url);
+  if (!json) {
+    console.error(`⚠️  列举失败：${author}`);
+    continue;
+  }
+  for (const item of json.items ?? []) consider(item, { attested: true });
+}
+
+// 策展列表里的链接：先取列表正文，再逐个补元数据，走同一套过滤
+for (const src of LIST_SOURCES) {
+  await sleep(2500);
+  let raw = '';
+  for (let attempt = 1; attempt <= 3 && !raw; attempt++) {
+    try {
+      const res = await fetch(`https://api.github.com/repos/${src}/readme`, { ...headers, Accept: 'application/vnd.github.raw' });
+      if (res.ok) raw = await res.text();
+      else if (res.status !== 403 && res.status !== 429) break;
+    } catch { /* TLS 抖动，退避后重来 */ }
+    if (!raw) await sleep(10000 * attempt);
+  }
+  if (!raw) {
+    console.error(`⚠️  列表读取失败：${src}`);
+    continue;
+  }
+  const links = new Set();
+  for (const m of raw.matchAll(/github\.com\/([\w.-]+)\/([\w.-]+)/g)) {
+    if (/^(github|apps|orgs|topics|features|collections|login|settings|discussions|sponsors)$/i.test(m[1])) continue;
+    if (/\.(md|png|jpe?g|svg|yml|yaml|json|gif|txt)$/i.test(m[2])) continue;
+    links.add(`${m[1]}/${m[2]}`);
+  }
+  let hit = 0;
+  for (const full of links) {
+    if (known.has(full.toLowerCase()) || skipped.has(full)) continue;
+    hit++;
+    await sleep(900);
+    let item = null;
+    for (let attempt = 1; attempt <= 3 && !item; attempt++) {
+      try {
+        const res = await fetch(`https://api.github.com/repos/${full}`, { headers });
+        if (res.ok) item = await res.json();
+        else if (res.status !== 403 && res.status !== 429) break;
+      } catch { /* 同上 */ }
+      if (!item) await sleep(8000 * attempt);
+    }
+    if (item?.full_name) consider(item, { curated: true });
+  }
+  console.log(`列表 ${src}：${links.size} 个链接，其中 ${hit} 个是新的`);
 }
 
 if (skipped.size) console.log(`跳过 ${skipped.size} 个候选（设 COLLECT_DEBUG=1 查看原因）`);

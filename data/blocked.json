@@ -195,6 +195,246 @@
     {
       "repo": "NookieAI/Switch-Game-Scraper",
       "why": "盗版游戏聚合下载器（多镜像搜索下载），不属于项目索引范围"
+    },
+    {
+      "repo": "Teuns/Chiaki-4-iOS",
+      "why": "iOS 版 Chiaki，Switch 只是描述里顺带列出的平台之一"
+    },
+    {
+      "repo": "Atmosphere-NX/Atmosphere-Splashes",
+      "why": "仅收集开屏图投稿，不是可使用的项目"
+    },
+    {
+      "repo": "greggersaurus/OpenSteamController",
+      "why": "Steam 手柄逆向工程，与 Switch 无关"
+    },
+    {
+      "repo": "jhasse/jngl",
+      "why": "跨平台 C++ 游戏库，Switch 只是并列支持的平台之一"
+    },
+    {
+      "repo": "vectorcmdr/NMSE",
+      "why": "《无人深空》存档编辑器，与 Switch 无关"
+    },
+    {
+      "repo": "RohanBhattacharyya/oSBM",
+      "why": "OpenStarbound 的移动端移植，与 Switch 无关"
+    },
+    {
+      "repo": "Room-8-Group-LTD/REI",
+      "why": "跨平台渲染框架，与 Switch 无关"
+    },
+    {
+      "repo": "pinguin999/ALPACA",
+      "why": "AVG 游戏引擎库，与 Switch 无关"
+    },
+    {
+      "repo": "DCNick3/shin",
+      "why": "视觉小说引擎重实现，与 Switch 无关"
+    },
+    {
+      "repo": "Waffle565/God-Of-War-Native-Port",
+      "why": "PS2《战神》的 PC 重编译，被“recompilation”一词撞进来的"
+    },
+    {
+      "repo": "dyzz/srw64-recomp",
+      "why": "N64《超级机器人大战 64》的 PC 重编译，与 Switch 无关"
+    },
+    {
+      "repo": "LitoMore/games",
+      "why": "个人游戏收藏清单，不是可用项目"
+    },
+    {
+      "repo": "Breadkenty/SmashHub",
+      "why": "只谈游戏内容的网页应用，没有主机侧代码"
+    },
+    {
+      "repo": "yellows8/ctr-httpwn",
+      "why": "3DS 漏洞，与 Switch 无关"
+    },
+    {
+      "repo": "fnss/fnss",
+      "why": "网络拓扑仿真工具，被 ns 缩写撞词"
+    },
+    {
+      "repo": "signetlabdei/DESERT_Underwater",
+      "why": "水下无线通信仿真，被 NS-Miracle 撞词"
+    },
+    {
+      "repo": "ZuanCrisp/Eden-NX2",
+      "why": "Eden 源码的镜像搬运，不是上游"
+    },
+    {
+      "repo": "hffgzktbcc-blip/ounce-core",
+      "why": "上线 10 天、用户名机器生成、211★ 异常增长，疑似刷星仓库"
+    },
+    {
+      "repo": "sylvieistaken/selevet-eglantine",
+      "why": "上线 2 天的非官方模拟器编译分发，来源不可信"
+    },
+    {
+      "repo": "scalatra/scalatra",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "ebruneton/precomputed_atmospheric_scattering",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "CalebBell/fluids",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "Atmosphere/nettosphere",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "sinnwrig/URP-Fog-Volumes",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "robintw/Py6S",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "cyanfish-x/tellux",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "NCAR/VAPOR",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "simeonradivoev/GPU-Planetary-Rendering",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "Dimev/Realistic-Atmosphere-Godot-and-UE4",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "Atmosphere/wasync",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "rich-iannone/splitr",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "cuberact/godot-cuberact-planet-chunked-lod",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "byrd-polar/fluid-earth",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "CliMA/ClimaAtmos.jl",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "ardatan/meteor-webpack",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "space-physics/lowtran",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "MeteoSwiss/opendata",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "sinnwrig/URP-Atmosphere",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "miniufo/xgrads",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "remijean/godot-3d-planet-generator",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "danielkoll/atmosphere",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "nasa/legacy-mars-global-climate-model",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "ECMWFCode4Earth/challenges_2020",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "rilma/pyHWM14",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "gaelforget/ClimateModels.jl",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "bencodrington/phanary",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "BarthPaleologue/volumetric-atmospheric-scattering",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "Atmosphere/atmosphere-vertx",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "uturuncoglu/RegESM",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "Nicholaswogan/photochem",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "multiply-org/atmospheric_correction",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "naavis/haloray",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "peterkuma/ccplot",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "JolifantoBambla/webgpu-sky-atmosphere",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "danielkoll/PyRADS",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "FormingWorlds/PROTEUS",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "NCAS-CMS/cfdm",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "B0XEY/Unity-Planets",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "DwyaneChou/BPEM",
+      "why": "topic:atmosphere 误捞：Java Atmosphere 框架或大气散射/气候模拟渲染，与 Switch 无关"
+    },
+    {
+      "repo": "danielshervheim/atmosphere",
+      "why": "大气散射预计算表工具，被 topic:atmosphere 撞名捞进 cfw"
     }
   ]
 }

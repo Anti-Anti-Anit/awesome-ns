@@ -1,6 +1,6 @@
 {
   "Atmosphere-NX/Atmosphere": {
-    "stars": 20281,
+    "stars": 20282,
     "archived": false,
     "pushed": "2026-10-16",
     "desc": "Atmosphère is a work-in-progress customized firmware for the Nintendo Switch.",
@@ -70,7 +70,7 @@
     "synced": "2026-11-03"
   },
   "HamletDuFromage/aio-switch-updater": {
-    "stars": 1615,
+    "stars": 1616,
     "archived": false,
     "pushed": "2025-11-17",
     "desc": "Update your CFW, cheat codes, firmwares and more directly from your Nintendo Switch!",
@@ -184,7 +184,7 @@
   "DialingSpoon527/seedsow-lua-editor": {
     "stars": 149,
     "archived": false,
-    "pushed": "2026-11-01",
+    "pushed": "2026-11-03",
     "desc": "lua code export save to be run on seedsow switch demo exploit",
     "synced": "2026-11-03"
   },
@@ -217,7 +217,7 @@
     "synced": "2026-11-03"
   },
   "Djihads80/Eglantine": {
-    "stars": 2586,
+    "stars": 2619,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "VERY experimental Nintendo Switch 2 emulator",
@@ -245,7 +245,7 @@
     "synced": "2026-11-03"
   },
   "alula/beetool": {
-    "stars": 47,
+    "stars": 48,
     "archived": false,
     "pushed": "2026-10-24",
     "desc": "hactool with Nintendo Switch 2 (Ounce) support",
@@ -259,7 +259,7 @@
     "synced": "2026-11-03"
   },
   "a55uka/nup": {
-    "stars": 179,
+    "stars": 183,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "NUP is a clean-room container format for unencrypted NX (Nintendo Switch 1/2) game dumps.",
@@ -308,7 +308,7 @@
     "synced": "2026-11-03"
   },
   "LNPANDY/NX2Apple": {
-    "stars": 3045,
+    "stars": 3051,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game.",
@@ -450,7 +450,7 @@
   "HDErick/BO2-Requiem-NX": {
     "stars": 111,
     "archived": false,
-    "pushed": "2026-10-30",
+    "pushed": "2026-11-03",
     "desc": "Nintendo Switch port of Black Ops 2 (Requiem Project)",
     "synced": "2026-11-03"
   },
@@ -469,7 +469,7 @@
     "synced": "2026-11-03"
   },
   "centollOS/SwitchWaker": {
-    "stars": 96,
+    "stars": 97,
     "archived": false,
     "pushed": "2026-10-28",
     "desc": "Native Nintendo Switch port of The Legend of Zelda: The Wind Waker (GameCube). Bring your own game files.",
@@ -644,7 +644,7 @@
     "synced": "2026-11-03"
   },
   "smarkyie/NSP-Box": {
-    "stars": 337,
+    "stars": 341,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "NSP Box: A Switch 2 Game Packager. Experimental Windows tool for lawfully obtained game snapshots and extracted DLC, with reversible emulator patching.",
@@ -1008,7 +1008,7 @@
     "synced": "2026-11-03"
   },
   "Davidobot/BetterJoy": {
-    "stars": 4810,
+    "stars": 4811,
     "archived": false,
     "pushed": "2024-07-19",
     "desc": "Allows the Nintendo Switch Pro Controller, Joycons and SNES controller to be used with CEMU, Citra, Dolphin, Yuzu and as generic XInput",
@@ -1127,7 +1127,7 @@
     "synced": "2026-11-03"
   },
   "xfangfang/wiliwili": {
-    "stars": 5644,
+    "stars": 5645,
     "archived": false,
     "pushed": "2026-10-31",
     "desc": "第三方B站客户端，目前可以运行在PC全平台、PSVita、PS4 、Xbox 和 Nintendo Switch上",
@@ -1547,7 +1547,7 @@
     "synced": "2026-11-03"
   },
   "Xc1Ym/LumaNX": {
-    "stars": 246,
+    "stars": 247,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "璃游 LumaNX：nxnative 第三方 GUI，图形化构建 Switch 游戏，支持 macOS 运行与 iOS / iPadOS IPA 导出。A macOS GUI for nxnative: build Switch games for Mac, iPhone and iPad.",
@@ -1603,7 +1603,7 @@
     "synced": "2026-11-03"
   },
   "varyform/nx-native-wrapper": {
-    "stars": 87,
+    "stars": 88,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "NX Play: a Mac app to build, play, install and manage Switch games with nxnative, on the Mac and on iPhone/iPad",
@@ -1722,7 +1722,7 @@
     "synced": "2026-11-03"
   },
   "shirai91/nx2android": {
-    "stars": 684,
+    "stars": 691,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "A compatibility layer for porting Switch games to Android, one game at a time",
@@ -1736,7 +1736,7 @@
     "synced": "2026-11-03"
   },
   "mamcjr/BOTWRecompAndroid": {
-    "stars": 489,
+    "stars": 490,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Static recompilation of The Legend of Zelda: Breath of the Wild (Switch 1.0.0 / 1.6.0 / 1.8.2) for Android - no game files included",
@@ -2603,39 +2603,312 @@
     "desc": "STM32 Joystick for Nintendo Switch. With serial (UART) controller.",
     "synced": "2026-11-03"
   },
-  "xFractals/pokopia-native": {
-    "stars": 96,
-    "archived": false,
-    "pushed": "2026-11-03",
-    "desc": "Build Pokémon Pokopia (Switch 2) into a native Mac app and iPhone app from your own dump. Tools only; no game content.",
-    "synced": "2026-11-03"
-  },
   "Lucas-blip-png/dkb-pc-recomp": {
-    "stars": 86,
+    "stars": 85,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows with Vulkan. The 3D tutorial renders; not playable yet. No game files included.",
     "synced": "2026-11-03"
   },
+  "WerWolv/ovl-sysmodules": {
+    "stars": 296,
+    "archived": false,
+    "pushed": "2023-08-03",
+    "desc": "A sysmodule selector for Tesla",
+    "synced": "2026-11-03"
+  },
+  "WerWolv/Hekate-Toolbox": {
+    "stars": 261,
+    "archived": false,
+    "pushed": "2025-12-01",
+    "desc": "A toolbox for Hekate",
+    "synced": "2026-11-03"
+  },
+  "masagrator/Status-Monitor-Deux": {
+    "stars": 47,
+    "archived": false,
+    "pushed": "2026-08-06",
+    "desc": "Next iteration of Status Monitor overlay for Nintendo Switch that gives much more freedom in how people want it to look by utilizing custom scripting language",
+    "synced": "2026-11-03"
+  },
+  "exelix11/dvr-patches": {
+    "stars": 235,
+    "archived": false,
+    "pushed": "2026-10-11",
+    "desc": "System patches to stream most switch games with sysdvr",
+    "synced": "2026-11-03"
+  },
+  "NaGaa95/gtactw_nx": {
+    "stars": 33,
+    "archived": false,
+    "pushed": "2026-06-29",
+    "desc": "GTA: CTW for Switch",
+    "synced": "2026-11-03"
+  },
+  "developersu/ns-usbloader": {
+    "stars": 2353,
+    "archived": false,
+    "pushed": "2026-11-02",
+    "desc": "Awoo Installer and GoldLeaf uploader of the NSPs (and other files), RCM payload injector, application for split/merge files.",
+    "synced": "2026-11-03"
+  },
+  "XorTroll/uLaunch": {
+    "stars": 812,
+    "archived": false,
+    "pushed": "2026-07-24",
+    "desc": ":rocket: The themeable Nintendo Switch HOME Menu we deserve",
+    "synced": "2026-11-03"
+  },
+  "fail0verflow/shofel2": {
+    "stars": 766,
+    "archived": false,
+    "pushed": "2021-01-10",
+    "desc": "Tegra X1 bootrom exploit",
+    "synced": "2026-11-03"
+  },
+  "suchmememanyskill/Payload_Launcher": {
+    "stars": 92,
+    "archived": false,
+    "pushed": "2021-11-21",
+    "desc": "Uses atmosphere's reboot to payload system to launch payloads.",
+    "synced": "2026-11-03"
+  },
+  "suchmememanyskill/TegraExplorer": {
+    "stars": 847,
+    "archived": false,
+    "pushed": "2024-07-07",
+    "desc": "A payload-based file manager for your switch!",
+    "synced": "2026-11-03"
+  },
+  "suchmememanyskill/EmmcHaccGen": {
+    "stars": 123,
+    "archived": false,
+    "pushed": "2026-02-17",
+    "desc": "Supposed to be a replacement of ChoiDuJour",
+    "synced": "2026-11-03"
+  },
+  "suchmememanyskill/TegraScript": {
+    "stars": 44,
+    "archived": false,
+    "pushed": "2025-01-16",
+    "desc": "The scripting language of TegraExplorer",
+    "synced": "2026-11-03"
+  },
+  "suchmememanyskill/switch-90dns-setter": {
+    "stars": 50,
+    "archived": false,
+    "pushed": "2021-05-03",
+    "desc": "",
+    "synced": "2026-11-03"
+  },
+  "XorTroll/emuiibo": {
+    "stars": 1422,
+    "archived": false,
+    "pushed": "2026-04-05",
+    "desc": "Virtual amiibo (amiibo emulation) system for Nintendo Switch",
+    "synced": "2026-11-03"
+  },
+  "WerWolv/nx-ovlloader": {
+    "stars": 583,
+    "archived": false,
+    "pushed": "2024-10-16",
+    "desc": "Host process for loading Switch overlay OVLs (NROs)",
+    "synced": "2026-11-03"
+  },
+  "plutooo/nx-btred": {
+    "stars": 251,
+    "archived": false,
+    "pushed": "2021-09-14",
+    "desc": "",
+    "synced": "2026-11-03"
+  },
+  "reswitched/switch-oss": {
+    "stars": 129,
+    "archived": false,
+    "pushed": "2025-07-12",
+    "desc": "A copy of Nintendo's published open source software for the Switch.",
+    "synced": "2026-11-03"
+  },
+  "Cpasjuste/pemu": {
+    "stars": 528,
+    "archived": false,
+    "pushed": "2026-08-18",
+    "desc": "",
+    "synced": "2026-11-03"
+  },
+  "Cpasjuste/pplay": {
+    "stars": 346,
+    "archived": false,
+    "pushed": "2026-05-07",
+    "desc": "",
+    "synced": "2026-11-03"
+  },
+  "Cpasjuste/libcross2d": {
+    "stars": 66,
+    "archived": false,
+    "pushed": "2026-08-18",
+    "desc": "A cross-platform 2D library for some gaming consoles",
+    "synced": "2026-11-03"
+  },
+  "BernardoGiordano/2048": {
+    "stars": 31,
+    "archived": false,
+    "pushed": "2025-04-05",
+    "desc": "2048 port for Switch Homebrew.",
+    "synced": "2026-11-03"
+  },
+  "Atmosphere-NX/Starlink": {
+    "stars": 43,
+    "archived": false,
+    "pushed": "2021-02-11",
+    "desc": "Starlink is a PC application for managing Atmosphere-NX targets.",
+    "synced": "2026-11-03"
+  },
+  "developersu/ns-usbloader-mobile": {
+    "stars": 306,
+    "archived": false,
+    "pushed": "2026-09-08",
+    "desc": "Android Tinfoil/Awoo/GoldLeaf files uploader",
+    "synced": "2026-11-03"
+  },
+  "raulzrrs/letsgo-recomp": {
+    "stars": 257,
+    "archived": false,
+    "pushed": "2026-11-01",
+    "desc": "Native Windows port of Pokémon: Let's Go, Eevee! (Switch v1.0.0) by static recompilation, built on LAS Recomp. No game files included.",
+    "synced": "2026-11-03"
+  },
+  "open-ead/sead": {
+    "stars": 256,
+    "archived": false,
+    "pushed": "2026-11-02",
+    "desc": "Decompilation of sead: the standard C++ library for first-party Nintendo games",
+    "synced": "2026-11-03"
+  },
+  "daniel-madrid-07/weeping-of-the-empire": {
+    "stars": 200,
+    "archived": false,
+    "pushed": "2026-11-03",
+    "desc": "Zelda: Tears of the Kingdom (TotK) 1.0.0 recompiled to native Windows and Vulkan. Frame cap up to 240, DLSS option, mouse and keyboard. Open source, mostly written by AI agents. You build it from your own dump; no game files included. Measured on one PC so far.",
+    "synced": "2026-11-03"
+  },
+  "leoetlino/botw-re-notes": {
+    "stars": 110,
+    "archived": false,
+    "pushed": "2019-09-21",
+    "desc": "Reverse engineering notes and tools for The Legend of Zelda: Breath of the Wild",
+    "synced": "2026-11-03"
+  },
+  "SuperLouis64/RingfitAdventure-BotW-Mod": {
+    "stars": 76,
+    "archived": false,
+    "pushed": "2020-10-19",
+    "desc": "Using a Ring Fit Adventure mod for The Legend of Zelda: Breath of the Wild. This allows the user to control the game with exercises. ",
+    "synced": "2026-11-03"
+  },
+  "chadhyatt/kartlanpwn": {
+    "stars": 65,
+    "archived": false,
+    "pushed": "2025-08-05",
+    "desc": "Information & PoC for CVE-2024-45200, Mario Kart 8 Deluxe's \"KartLANPwn\" buffer overflow vulnerability",
+    "synced": "2026-11-03"
+  },
+  "kwsch/SysBot.AnimalCrossing": {
+    "stars": 64,
+    "archived": false,
+    "pushed": "2026-03-23",
+    "desc": "Animal Crossing: New Horizons bot using SysBot.NET",
+    "synced": "2026-11-03"
+  },
+  "zeldamods/oead": {
+    "stars": 53,
+    "archived": false,
+    "pushed": "2026-11-01",
+    "desc": "Library for recent Nintendo EAD formats in first-party games",
+    "synced": "2026-11-03"
+  },
+  "RussoPhone/tomodachi-ltd-recomp": {
+    "stars": 51,
+    "archived": false,
+    "pushed": "2026-11-03",
+    "desc": "Unofficial native PC port (alpha) of Tomodachi Life: Living the Dream, built on your computer from your own copy. Linux first. NO game files, firmware or keys included.",
+    "synced": "2026-11-03"
+  },
+  "open-ead/agl": {
+    "stars": 47,
+    "archived": false,
+    "pushed": "2026-10-27",
+    "desc": "Decompilation of agl, a C++ library for first-party Nintendo games that is used for graphics, lighting and parameter utils (AAMP)",
+    "synced": "2026-11-03"
+  },
+  "liamadvance/smm2-documentation": {
+    "stars": 46,
+    "archived": false,
+    "pushed": "2023-10-20",
+    "desc": "Documentation for the game Super Mario Maker 2.",
+    "synced": "2026-11-03"
+  },
+  "Coz-0/smo-recomp": {
+    "stars": 45,
+    "archived": false,
+    "pushed": "2026-10-28",
+    "desc": "Static recompilation of Super Mario Odyssey (Switch, 1.4.1) to native Windows x64. No game data included; bring your own dump.",
+    "synced": "2026-11-03"
+  },
+  "lain3d/HeavenClientNX": {
+    "stars": 38,
+    "archived": false,
+    "pushed": "2020-05-14",
+    "desc": "Switch Port for HeavenClient, a from-scratch client for MapleStory servers",
+    "synced": "2026-11-03"
+  },
+  "pixel-stuck/reboot_to_rcm": {
+    "stars": 38,
+    "archived": false,
+    "pushed": "2018-04-26",
+    "desc": "A small app to reboot 1.0 Switches into RCM mode",
+    "synced": "2026-11-03"
+  },
+  "unvirus/proconcon": {
+    "stars": 36,
+    "archived": false,
+    "pushed": "2024-05-31",
+    "desc": "スプラトゥーン3 マウスコンバータ Splatoon3 mouse and keyboard",
+    "synced": "2026-11-03"
+  },
+  "Scrimas/MH4U-port-to-MHGU": {
+    "stars": 34,
+    "archived": false,
+    "pushed": "2026-11-01",
+    "desc": "MH4U monsters ported to Monster Hunter Generations Ultimate (Switch)",
+    "synced": "2026-11-03"
+  },
+  "xFractals/pokopia-native": {
+    "stars": 100,
+    "archived": false,
+    "pushed": "2026-11-03",
+    "desc": "Build Pokémon Pokopia (Switch 2) into a native Mac app and iPhone app from your own dump. Tools only; no game content.",
+    "synced": "2026-11-03"
+  },
   "drakolordx7/pokopia-recomp": {
-    "stars": 88,
+    "stars": 103,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "Pokémon Pokopia (Switch 2) recompiled to run natively on Windows.",
     "synced": "2026-11-03"
   },
-  "sylvieistaken/selevet-eglantine": {
-    "stars": 60,
+  "dsync89/Ultimate-Guide-to-Migrate-SXOS-SX-Core-to-Atmosphere": {
+    "stars": 74,
     "archived": false,
-    "pushed": "2026-11-03",
-    "desc": "Selevet Eglantine: an unofficial Eglantine (Switch 2 emulator) build tuned for Zen 3, with PGO, ThinLTO and faster GPU mapping updates",
+    "pushed": "2022-09-07",
+    "desc": "An extensive summary for what I learnt when migrating SXOS to Atmosphere, in baby steps style.",
     "synced": "2026-11-03"
   },
-  "ZuanCrisp/Eden-NX2": {
-    "stars": 33,
+  "rock88/moonlight-nx": {
+    "stars": 409,
     "archived": false,
-    "pushed": "2026-11-02",
-    "desc": "The Eden Nintendo Switch Emulator experimental switch 2 support (source code is cloned from Eden and i sycned every master commit is updated)",
+    "pushed": "2021-09-15",
+    "desc": "Moonlight port for Horizon OS",
     "synced": "2026-11-03"
   }
 }

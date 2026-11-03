@@ -206,6 +206,7 @@ const text = {
       'Projects that merely mention a Switch in their README (generic "switch between versions" CLIs, Japanese tokenizers named Sudachi, generic shopping bots) are excluded.',
       'Plain forks and rebrands of an already listed project are excluded unless they are clearly better maintained.',
       'yuzu, Ryujinx and suyu were taken down by Nintendo DMCA and Eden develops on GitLab, so this list indexes the GitHub projects that still exist — including forks, installers and guides around them.',
+      'Besides keyword search, the collector scans the repositories of known authors and community-maintained Switch curated lists; repositories younger than 30 days are held back until they look real.',
       'Entries marked 🆕 were harvested and classified automatically; a pull request correcting their section or wording is always welcome.'
     ],
     disclaimerTitle: 'Disclaimer',
@@ -240,6 +241,7 @@ const text = {
       '仅顺带提到 switch 的项目不收：通用「切换版本」命令行工具、同名日语分词器（Sudachi / suyu）、通用购物机器人等。',
       '同一项目的普通 fork 与换皮版不收，除非维护状况明显更好。',
       'yuzu、Ryujinx、suyu 已被任天堂 DMCA 下架，Eden 主仓库在 GitLab；本表只收 GitHub 上仍然存在的仓库，包括它们的分支、安装器与相关教程。',
+      '除关键词检索外，脚本还会扫已知作者的仓库和别人维护的 Switch 策展列表；成立不满 30 天的新仓库先观察一段，用来挡掉刷星号与来路不明的编译分发。',
       '标注 🆕 的条目由脚本自动采集并分类，欢迎提 PR 修正其分类与描述。'
     ],
     disclaimerTitle: '免责声明',
