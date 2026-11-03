@@ -1,13 +1,13 @@
 {
   "Atmosphere-NX/Atmosphere": {
-    "stars": 20282,
+    "stars": 20283,
     "archived": false,
     "pushed": "2026-10-16",
     "desc": "Atmosphère is a work-in-progress customized firmware for the Nintendo Switch.",
     "synced": "2026-11-03"
   },
   "CTCaer/hekate": {
-    "stars": 8950,
+    "stars": 8951,
     "archived": false,
     "pushed": "2026-09-28",
     "desc": "hekate - A GUI based Nintendo Switch Bootloader",
@@ -84,7 +84,7 @@
     "synced": "2026-11-03"
   },
   "THZoria/NX_Firmware": {
-    "stars": 4885,
+    "stars": 4886,
     "archived": false,
     "pushed": "2026-10-01",
     "desc": "Firmware for the Nintendo Switch",
@@ -217,7 +217,7 @@
     "synced": "2026-11-03"
   },
   "Djihads80/Eglantine": {
-    "stars": 2619,
+    "stars": 2621,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "VERY experimental Nintendo Switch 2 emulator",
@@ -259,7 +259,7 @@
     "synced": "2026-11-03"
   },
   "a55uka/nup": {
-    "stars": 183,
+    "stars": 185,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "NUP is a clean-room container format for unencrypted NX (Nintendo Switch 1/2) game dumps.",
@@ -308,7 +308,7 @@
     "synced": "2026-11-03"
   },
   "LNPANDY/NX2Apple": {
-    "stars": 3051,
+    "stars": 3054,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game.",
@@ -616,7 +616,7 @@
     "synced": "2026-11-03"
   },
   "julesontheroad/NSC_BUILDER": {
-    "stars": 2077,
+    "stars": 2078,
     "archived": false,
     "pushed": "2026-03-01",
     "desc": "Nintendo Switch Cleaner and Builder. A batchfile, python and html script based in hacbuild and Nut's python libraries. Designed initially to erase titlerights encryption from nsp files and make multicontent nsp/xci files, nowadays is a multicontent tool specialized in batch processing and file information, someone called it a Switch's knife and he may be right.",
@@ -644,7 +644,7 @@
     "synced": "2026-11-03"
   },
   "smarkyie/NSP-Box": {
-    "stars": 341,
+    "stars": 342,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "NSP Box: A Switch 2 Game Packager. Experimental Windows tool for lawfully obtained game snapshots and extracted DLC, with reversible emulator patching.",
@@ -1015,7 +1015,7 @@
     "synced": "2026-11-03"
   },
   "ndeadly/MissionControl": {
-    "stars": 3602,
+    "stars": 3603,
     "archived": false,
     "pushed": "2026-10-02",
     "desc": "Use controllers from other consoles natively on your Nintendo Switch via Bluetooth. No dongles or other external hardware neccessary.",
@@ -1736,7 +1736,7 @@
     "synced": "2026-11-03"
   },
   "mamcjr/BOTWRecompAndroid": {
-    "stars": 490,
+    "stars": 492,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Static recompilation of The Legend of Zelda: Breath of the Wild (Switch 1.0.0 / 1.6.0 / 1.8.2) for Android - no game files included",
@@ -2380,7 +2380,7 @@
     "synced": "2026-11-03"
   },
   "devrim-yildiz/wine-nx": {
-    "stars": 46,
+    "stars": 47,
     "archived": false,
     "pushed": "2026-08-21",
     "desc": "Experimental Wine runtime for Nintendo Switch: AArch64 Windows PE loading, Horizon/libnx integration, win32u USER/GDI bring-up, software framebuffer display, touch input, and early Notepad GUI support.",
@@ -2786,7 +2786,7 @@
     "synced": "2026-11-03"
   },
   "daniel-madrid-07/weeping-of-the-empire": {
-    "stars": 200,
+    "stars": 201,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Zelda: Tears of the Kingdom (TotK) 1.0.0 recompiled to native Windows and Vulkan. Frame cap up to 240, DLSS option, mouse and keyboard. Open source, mostly written by AI agents. You build it from your own dump; no game files included. Measured on one PC so far.",
@@ -2849,7 +2849,7 @@
     "synced": "2026-11-03"
   },
   "Coz-0/smo-recomp": {
-    "stars": 45,
+    "stars": 47,
     "archived": false,
     "pushed": "2026-10-28",
     "desc": "Static recompilation of Super Mario Odyssey (Switch, 1.4.1) to native Windows x64. No game data included; bring your own dump.",
@@ -2884,14 +2884,14 @@
     "synced": "2026-11-03"
   },
   "xFractals/pokopia-native": {
-    "stars": 100,
+    "stars": 102,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Build Pokémon Pokopia (Switch 2) into a native Mac app and iPhone app from your own dump. Tools only; no game content.",
     "synced": "2026-11-03"
   },
   "drakolordx7/pokopia-recomp": {
-    "stars": 103,
+    "stars": 105,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "Pokémon Pokopia (Switch 2) recompiled to run natively on Windows.",
@@ -2909,6 +2909,181 @@
     "archived": false,
     "pushed": "2021-09-15",
     "desc": "Moonlight port for Horizon OS",
+    "synced": "2026-11-03"
+  },
+  "valentderah/totk-pc-recomp": {
+    "stars": 4130,
+    "archived": false,
+    "pushed": "2026-11-03",
+    "desc": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
+    "synced": "2026-11-03"
+  },
+  "Revivedx/SavageWindRecomp": {
+    "stars": 2912,
+    "archived": false,
+    "pushed": "2026-11-03",
+    "desc": "Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows and Linux. Bring your own dump: no game files, keys or dumping tools included.",
+    "synced": "2026-11-03"
+  },
+  "peiikai/LASRecomp": {
+    "stars": 2097,
+    "archived": false,
+    "pushed": "2026-11-03",
+    "desc": "Static recompilation of Link's Awakening (Switch) to native macOS, Windows and Linux",
+    "synced": "2026-11-03"
+  },
+  "kuraeow/ultratears": {
+    "stars": 650,
+    "archived": false,
+    "pushed": "2026-11-03",
+    "desc": "Unofficial native Windows port of Tears of the Kingdom 1.4.3 using static recompilation. Builds locally from the player's own extracted game dump; no game files included.",
+    "synced": "2026-11-03"
+  },
+  "OpenSmash-Ultimate/ssbu-recomp": {
+    "stars": 581,
+    "archived": false,
+    "pushed": "2026-11-02",
+    "desc": "Static recompilation of Super Smash Bros. Ultimate 13.0.4 to a native Windows program: tools and runtime only, bring your own dump",
+    "synced": "2026-11-03"
+  },
+  "OpenSmash-Ultimate/WindowSmash": {
+    "stars": 449,
+    "archived": false,
+    "pushed": "2026-10-22",
+    "desc": "Experimental Windows x64 native porting toolkit for Super Smash Bros. Ultimate: static AArch64 recompilation, a D3D11 runtime, and Local Wireless relay netplay.",
+    "synced": "2026-11-03"
+  },
+  "K0NL/B2recomp": {
+    "stars": 540,
+    "archived": false,
+    "pushed": "2026-10-23",
+    "desc": "Unofficial static recompilation of Bayonetta 2 (Switch) for Windows. Builds the game on your PC from your own legally dumped copy. No game files, keys or SDK code included.",
+    "synced": "2026-11-03"
+  },
+  "Zexyen/Witch-Time": {
+    "stars": 162,
+    "archived": false,
+    "pushed": "2026-11-02",
+    "desc": "Unofficial static recompilation of Bayonetta 3. Builds the game on your PC from your own legally dumped copy. No game files, keys or SDK code included.",
+    "synced": "2026-11-03"
+  },
+  "jmars125/xcx-recomp": {
+    "stars": 153,
+    "archived": false,
+    "pushed": "2026-11-03",
+    "desc": "Static recompilation of Xenoblade Chronicles X : Definitive Edition to native Windows x86-64, with a Vulkan renderer. Game files not included.",
+    "synced": "2026-11-03"
+  },
+  "Muhammad1259-sigma/totk-recomp": {
+    "stars": 106,
+    "archived": false,
+    "pushed": "2026-10-20",
+    "desc": "Static recompilation of Zelda: Tears of the Kingdom 1.0.0 to Linux / Steam Deck. Bring your own dump and keys; no game code or data included.",
+    "synced": "2026-11-03"
+  },
+  "centollOS/SwitchWakerHD": {
+    "stars": 224,
+    "archived": false,
+    "pushed": "2026-11-02",
+    "desc": "Wind Waker HD (Wii U) static recompilation for Nintendo Switch, deko3d renderer. Requires your own game dump.",
+    "synced": "2026-11-03"
+  },
+  "antoxa2584x/nfsc-sw": {
+    "stars": 67,
+    "archived": false,
+    "pushed": "2026-10-18",
+    "desc": "Need For Speed Carbon Xbox Original port for Nintendo Switch",
+    "synced": "2026-11-03"
+  },
+  "antoxa2584x/nfsu1-sw": {
+    "stars": 66,
+    "archived": false,
+    "pushed": "2026-10-15",
+    "desc": "Need For Speed Underground Xbox Original port for Nintendo Switch",
+    "synced": "2026-11-03"
+  },
+  "fungalspores/prototype-switch": {
+    "stars": 37,
+    "archived": false,
+    "pushed": "2026-10-24",
+    "desc": "Prototype and Prototype 2 (Xbox 360) for Nintendo Switch: static recompilation with ReXGlue, native Vulkan renderer. Free, not for sale. No game files.",
+    "synced": "2026-11-03"
+  },
+  "Alexgg1014/The-Legend-of-Zelda-The-Minish-Cap-Alek-s-Ultimate-NX-Edition": {
+    "stars": 57,
+    "archived": false,
+    "pushed": "2026-10-17",
+    "desc": "Nintendo Switch-focused Minish Cap port with DUAL/FLIP layouts, touchscreen second-screen UI, RetroAchievements and QoL improvements. Unofficial fan project; no ROM included.",
+    "synced": "2026-11-03"
+  },
+  "Alexgg1014/The-Legend-of-Zelda-Twilight-Princess-Alek-s-Ultimate-NX-Edition": {
+    "stars": 49,
+    "archived": false,
+    "pushed": "2026-10-29",
+    "desc": "Unofficial Nintendo Switch homebrew port of Dusklight (Twilight Princess).",
+    "synced": "2026-11-03"
+  },
+  "clamintus/ONScripter-NX": {
+    "stars": 37,
+    "archived": false,
+    "pushed": "2026-01-15",
+    "desc": "Nintendo Switch port of ONScripter (old version of the engine, more compatible). Now in HD!",
+    "synced": "2026-11-03"
+  },
+  "sansy02/SwitchPorter": {
+    "stars": 257,
+    "archived": false,
+    "pushed": "2026-10-15",
+    "desc": "Switch 截图导出：USB 连接 Nintendo Switch，将截图与视频一键保存到电脑或安卓/ios手机（游戏封面、搜索、时间排序、批量保存、重复检测）",
+    "synced": "2026-11-03"
+  },
+  "fourminute/Fluffy": {
+    "stars": 269,
+    "archived": false,
+    "pushed": "2023-08-21",
+    "desc": "A feature-rich tool for installing NSPs!",
+    "synced": "2026-11-03"
+  },
+  "TooTallNate/switch-nsp-forwarder": {
+    "stars": 141,
+    "archived": false,
+    "pushed": "2026-06-16",
+    "desc": "Homebrew application to generate and install NSP to NRO forwarders on your Switch",
+    "synced": "2026-11-03"
+  },
+  "webrcm/webrcm.github.io": {
+    "stars": 39,
+    "archived": false,
+    "pushed": "2026-04-06",
+    "desc": "WebUSB RCM exploit for Switch (pre-mariko) units",
+    "synced": "2026-11-03"
+  },
+  "reubenjds/webrcm": {
+    "stars": 32,
+    "archived": false,
+    "pushed": "2026-10-16",
+    "desc": "WebUSB RCM exploit for the Switch ",
+    "synced": "2026-11-03"
+  },
+  "SomeOrdinarySanya/jackbox-online-patch": {
+    "stars": 72,
+    "archived": false,
+    "pushed": "2025-10-26",
+    "desc": "A LayeredFS mod to bypass requirement to be connected to Nintendo's servers when playing Jackbox games.",
+    "synced": "2026-11-03"
+  },
+  "Genwald/MiiPort": {
+    "stars": 39,
+    "archived": false,
+    "pushed": "2026-04-03",
+    "desc": "A Nintendo Switch homebrew for importing and exporting Miis.",
+    "synced": "2026-11-03"
+  },
+  "robzilla10001/SwitchPorts": {
+    "stars": 583,
+    "archived": false,
+    "pushed": "2026-11-03",
+    "desc": "List of Software Ported to Nintendo Switch",
     "synced": "2026-11-03"
   }
 }

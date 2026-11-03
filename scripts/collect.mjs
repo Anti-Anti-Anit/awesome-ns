@@ -106,7 +106,13 @@ const QUERIES = [
   'topic:ns2 stars:>30',
   'topic:tesla-overlay stars:>30',
   'sysmodule stars:>30',
-  'horizon os stars:>30'
+  'horizon os stars:>30',
+  // 静态重编译 / Switch 移植这一整片场景此前完全没扫到
+  'static recompilation stars:>30',
+  'nintendo switch port stars:>30',
+  'layeredfs stars:>30',
+  'erista stars:>30',
+  'webrcm stars:>30'
 ];
 
 // 只把「switch」当关键词的通用工具、日语分词器（Sudachi/Suyu 同名）、导购与 SEO 垃圾仓库
@@ -133,7 +139,12 @@ const SPAM_NAME = /\d{5,}|-alt$|-20\d\d|\b20\d\d\b|download(er)?-?bot|premium|cr
 
 // 必须直接命中 Switch 本体或生态；只写「switch」一词的通用项目不算
 const NS =
-  /\bnintendo switch\b|nintendo switch 2|\bswitch (1|2|homebrew|fw|cfw|nsp|xci|nsz|emulator|emulation|games?|titles?|pads?|controllers?)\b|\bns ?2\b|\bswitch ?2\b|\bhos\b|atmosphere-?nx|\bhekate\b|fusee|tegrarcm|\bsxos\b|joy-?con|pro controller|\bnsz\b|\bnsp\b|\bxcz?\b|\bhbl\b|hbmenu|libnx|[\-_]nx\b|devkit ?a64|switchbrew|ldn_mitm|tesla (overlay|menu)|\bnro\b|\bexefs\b|\bromfs\b|prod\.keys|hactool|\bounc(e|ing)\b|ryujinx|\byuzu\b|\bsuyu\b|\beden\b|amiibo|\bnxdump|\bsysmod/i;
+  /\bnintendo switch\b|nintendo switch 2|\bswitch (1|2|homebrew|fw|cfw|nsp|xci|nsz|emulator|emulation|games?|titles?|pads?|controllers?)\b|\bns ?2\b|\bswitch ?2\b|\bhos\b|atmosphere-?nx|\bhekate\b|fusee|tegrarcm|\bsxos\b|joy-?con|pro controller|\bnsz\b|\bnsp\b|\bxcz?\b|\bhbl\b|hbmenu|libnx|[\-_]nx\b|devkit ?a64|switchbrew|ldn_mitm|tesla (overlay|menu)|\bnro\b|\bexefs\b|\bromfs\b|prod\.keys|hactool|\bounc(e|ing)\b|ryujinx|\byuzu\b|\bsuyu\b|\beden\b|amiibo|\bnxdump|\bsysmod|\berista\b|\bmariko\b|layeredfs|webrcm|\(switch\b|\[switch\b/i;
+
+// Switch 独占作品：重编译与移植仓库往往只写游戏名，不提主机。
+// 只有描述里一个别的主机关键词都没有（rivals === 0）时才敢拿它当证据。
+const EXCLUSIVE =
+  /\b(tears of the kingdom|super smash bros ultimate|smash (bros )?ultimate|animal crossing|new horizons|bayonetta 3|xenoblade (chronicles )?(2|3|x|definitive)|mario kart 8 deluxe|splatoon (2|3)|metroid dread|donkey kong (bananza|tropical)|pokopia|tomodachi life|pikmin 4|super mario (odyssey|maker 2)|kirby (and the forgotten star|star allies)|fire emblem (three houses|engage)|luigi'?s mansion 3|mario \+ rabbids|pokemon (sword|shield|scarlet|violet|legends arceus))\b/i;
 
 // 已知作者与组织：按账号搜 star > 30 的仓库，捞关键词搜不到的移植与 sysmodule
 const AUTHORS = [
@@ -144,9 +155,11 @@ const AUTHORS = [
 ];
 
 // 别人手工维护的 Switch 策展列表：里面的仓库已经过一轮人工筛选，
-// 能捞到关键词搜不到、作者也不在名单上的老项目（列表本身是证据）
+// 能捞到关键词搜不到、作者也不在名单上的老项目（列表本身是证据）。
+// SwitchPorts 是 Switch 移植索引，整片重编译场景几乎只有它收录得全。
 const LIST_SOURCES = [
-  'FeralAI/awesome-switch-homebrew', 'perillamint/awesome-switch', 'orion78fr/awesome-switch-softmod'
+  'FeralAI/awesome-switch-homebrew', 'perillamint/awesome-switch', 'orion78fr/awesome-switch-softmod',
+  'robzilla10001/SwitchPorts'
 ];
 
 // 已知作者仓库的话题兜底：描述里不写 Switch 也算
@@ -157,7 +170,7 @@ const RIVAL = [/\bps[12345]\b|playstation/i, /\bxbox\b/i, /\bvita\b|ps vita/i, /
 
 // 越具体的规则越靠前，避免「Switch 2 emulator」被通用的 emulator / tools 规则抢先命中
 const RULES = [
-  ['exploit', /exploit|jailbrok|jailbre?ak|fusee|\brcm\b|\bpoc\b|webkit|ns2jb|bootstrapper|vulnerabilit|\bcve-/i],
+  ['exploit', /exploit|jailbrok|jailbre?ak|fusee|\brcm\b|webrcm|\bpoc\b|webkit|ns2jb|bootstrapper|vulnerabilit|\bcve-/i],
   ['switch2', /\bswitch ?2\b|\bns2\b|\bounc(e|ing)\b|joy-?con 2|lullaby/i],
   ['amiibo', /amiibo|\bnfc\b|nfp\b|flipper/i],
   ['cfw', /atmosphere-?nx|custom firmware|\bcfw\b|bootloader|hekate|payload|homebrew (menu|launcher)|\bhbl\b|hbmenu|\bhac2l\b|firmware (image|archive|dump)/i],
@@ -166,7 +179,7 @@ const RULES = [
   ['emulator', /\bemulat|translation layer|compatibility layer|\brecomp|\bport(ed|ing)? .*(vita|xbox|pc|android|ios)/i],
   ['controller', /joy-?con|pro controller|gamepad|controller|bluetooth (pad|hid)|xinput|\bvjoy\b|hid\b/i],
   ['cheat', /cheat|60 ?fps|fps unlock|resolution (cheat|patch)|memory (edit|hack|trainer)/i],
-  ['mod', /\bmods?\b|modding|decompil|texture|overlay.*info|\barc\b/i],
+  ['mod', /\bmods?\b|modding|decompil|texture|overlay.*info|\barc\b|layeredfs/i],
   ['tools', /\bnsp\b|\bnsz\b|\bxcz?\b|dump|packager|installer|sideload|compress|decrypt|hactool|nand|title key|exefs|romfs|library manager/i],
   ['module', /sysmodule|overlay|\btesla\b|save (manager|editor|block)|overclock|\bmitm\b|\bftpd?\b|theme/i],
   ['streaming', /stream|capture card|moonlight|remote play|\bdvr\b|cloud gaming|frame ?tap|discord presence/i],
@@ -234,7 +247,7 @@ const consider = (item, { attested = false, curated = false } = {}) => {
   else if (!item.description && !NS.test(name) && !TOPIC_NS.test(topics)) keep('既没描述也没 Switch 话题');
   else if (SPAM_NAME.test(name)) keep('疑似垃圾仓库');
   else if (NOISE.some((re) => re.test(hay))) keep('噪音黑名单');
-  else if (!NS.test(title) && !curated && !(attested && TOPIC_NS.test(topics))) keep('名称与描述未提及 Switch');
+  else if (!NS.test(title) && !curated && !(attested && TOPIC_NS.test(topics)) && !(rivals === 0 && EXCLUSIVE.test(hay))) keep('名称与描述未提及 Switch');
   else if (rivals >= 2 && !NS.test(name)) keep('并列多平台，Switch 只是其一');
   else {
     const cat = classify(name, hay);
