@@ -1,6 +1,6 @@
 {
   "Atmosphere-NX/Atmosphere": {
-    "stars": 20283,
+    "stars": 20282,
     "archived": false,
     "pushed": "2026-10-16",
     "desc": "Atmosphère is a work-in-progress customized firmware for the Nintendo Switch.",
@@ -210,14 +210,14 @@
     "synced": "2026-11-03"
   },
   "dougchansan/ns2-savekit": {
-    "stars": 61,
+    "stars": 62,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "read/write switch2 save data through a ns2jb session. run lua inside lullaby without a switch 1.",
     "synced": "2026-11-03"
   },
   "Djihads80/Eglantine": {
-    "stars": 2621,
+    "stars": 2636,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "VERY experimental Nintendo Switch 2 emulator",
@@ -259,7 +259,7 @@
     "synced": "2026-11-03"
   },
   "a55uka/nup": {
-    "stars": 185,
+    "stars": 187,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "NUP is a clean-room container format for unencrypted NX (Nintendo Switch 1/2) game dumps.",
@@ -308,7 +308,7 @@
     "synced": "2026-11-03"
   },
   "LNPANDY/NX2Apple": {
-    "stars": 3054,
+    "stars": 3058,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game.",
@@ -644,7 +644,7 @@
     "synced": "2026-11-03"
   },
   "smarkyie/NSP-Box": {
-    "stars": 342,
+    "stars": 344,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "NSP Box: A Switch 2 Game Packager. Experimental Windows tool for lawfully obtained game snapshots and extracted DLC, with reversible emulator patching.",
@@ -658,7 +658,7 @@
     "synced": "2026-11-03"
   },
   "StudentBlake/XCI-Explorer": {
-    "stars": 447,
+    "stars": 448,
     "archived": false,
     "pushed": "2024-03-08",
     "desc": "View contents of XCI files and more!",
@@ -854,7 +854,7 @@
     "synced": "2026-11-03"
   },
   "AmiiboDB/Amiibo": {
-    "stars": 2391,
+    "stars": 2392,
     "archived": false,
     "pushed": "2025-03-21",
     "desc": "Amiibo .bin and .nfc database",
@@ -1722,7 +1722,7 @@
     "synced": "2026-11-03"
   },
   "shirai91/nx2android": {
-    "stars": 691,
+    "stars": 693,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "A compatibility layer for porting Switch games to Android, one game at a time",
@@ -1750,7 +1750,7 @@
     "synced": "2026-11-03"
   },
   "heydemoura/EglantinePS5": {
-    "stars": 135,
+    "stars": 136,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "VERY experimental Nintendo Switch 2 emulator port for PS5",
@@ -2604,7 +2604,7 @@
     "synced": "2026-11-03"
   },
   "Lucas-blip-png/dkb-pc-recomp": {
-    "stars": 85,
+    "stars": 87,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows with Vulkan. The 3D tutorial renders; not playable yet. No game files included.",
@@ -2786,7 +2786,7 @@
     "synced": "2026-11-03"
   },
   "daniel-madrid-07/weeping-of-the-empire": {
-    "stars": 201,
+    "stars": 202,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Zelda: Tears of the Kingdom (TotK) 1.0.0 recompiled to native Windows and Vulkan. Frame cap up to 240, DLSS option, mouse and keyboard. Open source, mostly written by AI agents. You build it from your own dump; no game files included. Measured on one PC so far.",
@@ -2884,14 +2884,14 @@
     "synced": "2026-11-03"
   },
   "xFractals/pokopia-native": {
-    "stars": 102,
+    "stars": 105,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Build Pokémon Pokopia (Switch 2) into a native Mac app and iPhone app from your own dump. Tools only; no game content.",
     "synced": "2026-11-03"
   },
   "drakolordx7/pokopia-recomp": {
-    "stars": 105,
+    "stars": 110,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "Pokémon Pokopia (Switch 2) recompiled to run natively on Windows.",
@@ -2912,28 +2912,28 @@
     "synced": "2026-11-03"
   },
   "valentderah/totk-pc-recomp": {
-    "stars": 4130,
+    "stars": 4139,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "synced": "2026-11-03"
   },
   "Revivedx/SavageWindRecomp": {
-    "stars": 2912,
+    "stars": 2914,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows and Linux. Bring your own dump: no game files, keys or dumping tools included.",
     "synced": "2026-11-03"
   },
   "peiikai/LASRecomp": {
-    "stars": 2097,
+    "stars": 2099,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Static recompilation of Link's Awakening (Switch) to native macOS, Windows and Linux",
     "synced": "2026-11-03"
   },
   "kuraeow/ultratears": {
-    "stars": 650,
+    "stars": 652,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Unofficial native Windows port of Tears of the Kingdom 1.4.3 using static recompilation. Builds locally from the player's own extracted game dump; no game files included.",
@@ -2961,14 +2961,14 @@
     "synced": "2026-11-03"
   },
   "Zexyen/Witch-Time": {
-    "stars": 162,
+    "stars": 163,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "Unofficial static recompilation of Bayonetta 3. Builds the game on your PC from your own legally dumped copy. No game files, keys or SDK code included.",
     "synced": "2026-11-03"
   },
   "jmars125/xcx-recomp": {
-    "stars": 153,
+    "stars": 154,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Static recompilation of Xenoblade Chronicles X : Definitive Edition to native Windows x86-64, with a Vulkan renderer. Game files not included.",
@@ -3080,10 +3080,318 @@
     "synced": "2026-11-03"
   },
   "robzilla10001/SwitchPorts": {
-    "stars": 583,
+    "stars": 584,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "List of Software Ported to Nintendo Switch",
+    "synced": "2026-11-03"
+  },
+  "ppkantorski/Ultrahand-Overlay": {
+    "stars": 701,
+    "archived": false,
+    "pushed": "2026-10-30",
+    "desc": "The fully craft-able Nintendo Switch overlay executor.",
+    "synced": "2026-11-03"
+  },
+  "nadrino/SimpleModManager": {
+    "stars": 474,
+    "archived": false,
+    "pushed": "2026-02-23",
+    "desc": "SimpleModManager is an homebrew app for the Nintendo Switch",
+    "synced": "2026-11-03"
+  },
+  "devkitPro/deko3d": {
+    "stars": 426,
+    "archived": false,
+    "pushed": "2026-10-17",
+    "desc": "Homebrew low level graphics API for Nintendo Switch (Nvidia Tegra X1)",
+    "synced": "2026-11-03"
+  },
+  "rlaphoenix/NTON": {
+    "stars": 245,
+    "archived": false,
+    "pushed": "2026-10-24",
+    "desc": "Nintendo Switch NRO to NSP Forwarder",
+    "synced": "2026-11-03"
+  },
+  "chiaki-ng/akira": {
+    "stars": 245,
+    "archived": false,
+    "pushed": "2026-11-02",
+    "desc": "Akira is a hombrew GUI that uses chiaki-ng for the Nintendo Switch for PS Remote Play.",
+    "synced": "2026-11-03"
+  },
+  "tallbl0nde/TriPlayer": {
+    "stars": 209,
+    "archived": false,
+    "pushed": "2022-08-20",
+    "desc": "A feature-rich background audio player for Nintendo Switch (requires Atmosphere)",
+    "synced": "2026-11-03"
+  },
+  "NextendoNetwork/Prelude-Nextendo": {
+    "stars": 200,
+    "archived": false,
+    "pushed": "2026-10-31",
+    "desc": "Prelude: the Nextendo homebrew for a real Nintendo Switch. Connect an Atmosphere console to Nextendo Network (no Nintendo account required).",
+    "synced": "2026-11-03"
+  },
+  "PoloNX/SimpleModDownloader": {
+    "stars": 168,
+    "archived": false,
+    "pushed": "2025-12-07",
+    "desc": "A switch homebrew which downloads mods from gamebanana",
+    "synced": "2026-11-03"
+  },
+  "CTCaer/battery_desync_fix_nx": {
+    "stars": 168,
+    "archived": false,
+    "pushed": "2025-11-17",
+    "desc": "Homebrew for fixing battery desync on Nintendo Switch",
+    "synced": "2026-11-03"
+  },
+  "Hartie95/fastCFWswitch": {
+    "stars": 161,
+    "archived": false,
+    "pushed": "2025-11-15",
+    "desc": "Overlay to reboot into payloads on the nintendo switch",
+    "synced": "2026-11-03"
+  },
+  "aarch64-switch-rs/nx": {
+    "stars": 156,
+    "archived": false,
+    "pushed": "2026-09-10",
+    "desc": "Userland library for 64-bit Nintendo Switch homebrew (and other potential purposes), written in pure Rust and some assembly bits",
+    "synced": "2026-11-03"
+  },
+  "ThemezerNX/Themezer-NX": {
+    "stars": 151,
+    "archived": false,
+    "pushed": "2026-10-21",
+    "desc": "A Switch theme manager that can also pull from https://themezer.net/",
+    "synced": "2026-11-03"
+  },
+  "DarkMatterCore/libusbhsfs": {
+    "stars": 115,
+    "archived": false,
+    "pushed": "2026-10-17",
+    "desc": "USB Mass Storage Class Host + Filesystem Mounter static library for Nintendo Switch homebrew applications.",
+    "synced": "2026-11-03"
+  },
+  "YoshiCrystal9/FortPatcher-NX": {
+    "stars": 86,
+    "archived": false,
+    "pushed": "2026-05-15",
+    "desc": "Play Old/New Fortnite on a Modded/Banned Nintendo Switch",
+    "synced": "2026-11-03"
+  },
+  "Ixaruz/Luna-App": {
+    "stars": 77,
+    "archived": false,
+    "pushed": "2026-05-15",
+    "desc": "Homebrew App to dump Animal Crossing: New Horizons islands you visit. Now using on-device De- and Encryption!",
+    "synced": "2026-11-03"
+  },
+  "skyline-emu/skyline": {
+    "stars": 70,
+    "archived": false,
+    "pushed": "2026-08-18",
+    "desc": "Run Nintendo Switch homebrew & games on your Android device!",
+    "synced": "2026-11-03"
+  },
+  "ppkantorski/libultrahand": {
+    "stars": 69,
+    "archived": false,
+    "pushed": "2026-08-16",
+    "desc": "Expanded libtesla (originally by WerWolv) + libultra libraries for overlay development on the Nintendo Switch",
+    "synced": "2026-11-03"
+  },
+  "PoloNX/AtmoPackUpdater": {
+    "stars": 67,
+    "archived": false,
+    "pushed": "2024-03-17",
+    "desc": "Nintendo switch homebrew which update your CFW/Firmware/Homebrews/Sigpatches",
+    "synced": "2026-11-03"
+  },
+  "vbe0201/switch-cmake": {
+    "stars": 60,
+    "archived": false,
+    "pushed": "2022-08-07",
+    "desc": "CMake toolchain for Nintendo Switch homebrew development",
+    "synced": "2026-11-03"
+  },
+  "Chrscool8/Homebrew-Details": {
+    "stars": 108,
+    "archived": false,
+    "pushed": "2022-12-11",
+    "desc": "A Homebrew App Manager and hbmenu Alternative for Switch.",
+    "synced": "2026-11-03"
+  },
+  "ultimate-research/UltimateModManager": {
+    "stars": 83,
+    "archived": false,
+    "pushed": "2024-09-03",
+    "desc": "A Switch homebrew application for installing mods for Smash Ultimate",
+    "synced": "2026-11-03"
+  },
+  "exelix11/mono-nx": {
+    "stars": 79,
+    "archived": false,
+    "pushed": "2026-09-12",
+    "desc": "An unofficial port of .NET/C# as a switch homebrew via the mono runtime.",
+    "synced": "2026-11-03"
+  },
+  "TheGreatRambler/SwiTAS": {
+    "stars": 58,
+    "archived": false,
+    "pushed": "2022-03-07",
+    "desc": "A usable toolkit for creating Nintendo Switch TASes with homebrew",
+    "synced": "2026-11-03"
+  },
+  "CompSciOrBust/N-Xplorer": {
+    "stars": 57,
+    "archived": false,
+    "pushed": "2023-07-01",
+    "desc": "Multi-functional file manager for the Nintendo Switch",
+    "synced": "2026-11-03"
+  },
+  "mentalblank/PYXIS": {
+    "stars": 55,
+    "archived": false,
+    "pushed": "2026-10-18",
+    "desc": "Automated All-in-One (AIO) custom firmware and homebrew packages for modded Nintendo Switch devices. ",
+    "synced": "2026-11-03"
+  },
+  "Jonathan8520/FlashNX": {
+    "stars": 53,
+    "archived": false,
+    "pushed": "2026-10-30",
+    "desc": "Homebrew Flash player for Nintendo Switch (.nro). Play your .swf games from the SD card. Powered by Ruffle.",
+    "synced": "2026-11-03"
+  },
+  "OpenCloudGaming/OpenNOW-Switch": {
+    "stars": 51,
+    "archived": false,
+    "pushed": "2026-10-29",
+    "desc": "Native GeForce NOW client for Nintendo Switch homebrew with a controller-first UI and low-latency streaming.",
+    "synced": "2026-11-03"
+  },
+  "Langegen/TorrentShopNX": {
+    "stars": 46,
+    "archived": false,
+    "pushed": "2026-11-01",
+    "desc": "Nintendo Switch Homebrew - BitTorrent client and a direct stream installer",
+    "synced": "2026-11-03"
+  },
+  "mitchtreece/SwiftNX": {
+    "stars": 45,
+    "archived": false,
+    "pushed": "2019-10-11",
+    "desc": "Swift homebrew framework for the Nintendo Switch!",
+    "synced": "2026-11-03"
+  },
+  "diegotl/Empusa": {
+    "stars": 34,
+    "archived": false,
+    "pushed": "2023-11-04",
+    "desc": "MacOS tool for downloading/updating/configuring latest resources into the SD card for a hacked Nintendo Switch.",
+    "synced": "2026-11-03"
+  },
+  "alexislours/ltd-save-editor": {
+    "stars": 44,
+    "archived": false,
+    "pushed": "2026-06-13",
+    "desc": "Browser-based save editor for Tomodachi Life: Living the Dream.",
+    "synced": "2026-11-03"
+  },
+  "scamNscoot/StreamFin": {
+    "stars": 41,
+    "archived": false,
+    "pushed": "2026-07-19",
+    "desc": "StreamFin - streaming-only Stremio client for homebrewed Nintendo Switch. Switchfin fork speaking the Stremio addon protocol.",
+    "synced": "2026-11-03"
+  },
+  "ITotalJustice/ftpsrv": {
+    "stars": 61,
+    "archived": false,
+    "pushed": "2025-10-02",
+    "desc": "small and fast ftp server",
+    "synced": "2026-11-03"
+  },
+  "MaximLopez/HeartOfDarkness-SDL": {
+    "stars": 57,
+    "archived": false,
+    "pushed": "2025-10-19",
+    "desc": "Game port of \"Heart of Darkness\" using SDL2",
+    "synced": "2026-11-03"
+  },
+  "ppkantorski/Ultrahand-Packages": {
+    "stars": 52,
+    "archived": false,
+    "pushed": "2026-05-22",
+    "desc": "A comprehensive list of known Ultrahand Overlay packages.",
+    "synced": "2026-11-03"
+  },
+  "ppkantorski/Alchemist": {
+    "stars": 46,
+    "archived": false,
+    "pushed": "2026-04-23",
+    "desc": "An Ultrahand package designed for managing and converting mods on the Nintendo Switch.",
+    "synced": "2026-11-03"
+  },
+  "Hartie95/sysdvr-overlay": {
+    "stars": 35,
+    "archived": false,
+    "pushed": "2026-05-29",
+    "desc": "Overlay to check and change the current mode of SysDVR.",
+    "synced": "2026-11-03"
+  },
+  "kwsch/NHSE": {
+    "stars": 1259,
+    "archived": false,
+    "pushed": "2026-05-23",
+    "desc": "Animal Crossing: New Horizons save editor",
+    "synced": "2026-11-03"
+  },
+  "cathery/sys-ftpd": {
+    "stars": 299,
+    "archived": false,
+    "pushed": "2024-11-06",
+    "desc": "Nintendo Switch FTP server as a background service (sysmodule)",
+    "synced": "2026-11-03"
+  },
+  "XProger/OpenLara": {
+    "stars": 5145,
+    "archived": false,
+    "pushed": "2026-07-26",
+    "desc": "Classic Tomb Raider open-source engine",
+    "synced": "2026-11-03"
+  },
+  "PalindromicBreadLoaf/dekopon": {
+    "stars": 149,
+    "archived": false,
+    "pushed": "2026-09-20",
+    "desc": "An open-source 3DS emulator for the Nintendo Switch based on Azahar",
+    "synced": "2026-11-03"
+  },
+  "FWGS/xash3d-fwgs": {
+    "stars": 2914,
+    "archived": false,
+    "pushed": "2026-10-31",
+    "desc": "Xash3D FWGS engine",
+    "synced": "2026-11-03"
+  },
+  "ihhub/fheroes2": {
+    "stars": 3708,
+    "archived": false,
+    "pushed": "2026-11-03",
+    "desc": "fheroes2 is a recreation of Heroes of Might and Magic II game engine",
+    "synced": "2026-11-03"
+  },
+  "mtheall/ftpd": {
+    "stars": 1740,
+    "archived": false,
+    "pushed": "2026-10-25",
+    "desc": "FTP Server for 3DS/Switch",
     "synced": "2026-11-03"
   }
 }

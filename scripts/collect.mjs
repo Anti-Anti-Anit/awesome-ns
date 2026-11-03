@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // 采集 GitHub 上 star > 30 的 Nintendo Switch（一代 / 二代）相关项目，自动分类后合并进 data/projects.json。
-// 用法：node scripts/collect.mjs [--dry-run]
+// 用法：node scripts/collect.mjs [--dry-run] [--lists-only]
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
@@ -11,6 +11,8 @@ const dataDir = join(root, 'data');
 const catalogPath = join(dataDir, 'projects.json');
 const catalog = JSON.parse(readFileSync(catalogPath, 'utf8'));
 const dryRun = process.argv.includes('--dry-run');
+// --lists-only：只跑策展列表渠道，调第四条矿脉时用，省掉前面二十多分钟的关键词与作者扫描
+const listsOnly = process.argv.includes('--lists-only');
 
 const MIN_STARS = 30;
 const token = process.env.GITHUB_TOKEN || execFileSync('gh', ['auth', 'token'], { encoding: 'utf8' }).trim();
@@ -121,11 +123,11 @@ const NOISE = [
   /shopping|amazon|walmart|best ?buy|ebay|scalping/i,
   /crypto|bitcoin|bioinformatics|homework|course material|openwrt|\.config|dotfiles/i,
   /tokeniz|morphological|japanese (nlp|language|text)|word embedding|elasticsearch|discord bot|natural language/i,
-  /terraform|\bphp\b|brew |home ?brew (install|switch)|version manager|node\.?js version|python version|switch versions/i,
+  /terraform|\bphp\b|\bbrew (install|cask|tap|formula)\b|homebrew (formula|cask|tap)|version manager|node\.?js version|python version|switch versions/i,
   /hexo theme|wordpress|chrome extension|browser for android|font detection|manga translation/i,
   /cisco|cheatsheet|interview|roadmap|crm|saas|landing page|\bportfolio\b|resume/i,
   /meta ?quest|oculus|spatial sdk|\b(xr|vr) (development|game|app)|virtual reality/i,
-  /trainer|mod menu|\besp\b|cheat database.*netflix|free download|crack|premium|keygen/i,
+  /\bmod menu\b|pokemon trainer|trainer database|\besp\b|cheat database.*netflix|free download|crack|premium|keygen/i,
   /rom download|roms? (for|site)|游戏下载|资源下载|全网最全|download mirrors|\btorrent\b|emulator.*\b20\d\d\b|\b20\d\d\b.*(best|top|alternative)/i,
   /gamepad viewer|remote desktop|screen ?cast|virtual display/i,
   /awesome list|\bnews\b|leaks?|release date|wallpaper|statue/i,
@@ -139,7 +141,7 @@ const SPAM_NAME = /\d{5,}|-alt$|-20\d\d|\b20\d\d\b|download(er)?-?bot|premium|cr
 
 // 必须直接命中 Switch 本体或生态；只写「switch」一词的通用项目不算
 const NS =
-  /\bnintendo switch\b|nintendo switch 2|\bswitch (1|2|homebrew|fw|cfw|nsp|xci|nsz|emulator|emulation|games?|titles?|pads?|controllers?)\b|\bns ?2\b|\bswitch ?2\b|\bhos\b|atmosphere-?nx|\bhekate\b|fusee|tegrarcm|\bsxos\b|joy-?con|pro controller|\bnsz\b|\bnsp\b|\bxcz?\b|\bhbl\b|hbmenu|libnx|[\-_]nx\b|devkit ?a64|switchbrew|ldn_mitm|tesla (overlay|menu)|\bnro\b|\bexefs\b|\bromfs\b|prod\.keys|hactool|\bounc(e|ing)\b|ryujinx|\byuzu\b|\bsuyu\b|\beden\b|amiibo|\bnxdump|\bsysmod|\berista\b|\bmariko\b|layeredfs|webrcm|\(switch\b|\[switch\b/i;
+  /\bnintendo switch\b|nintendo switch 2|\bswitch (1|2|homebrew|fw|cfw|nsp|xci|nsz|emulator|emulation|games?|titles?|pads?|controllers?)\b|\bns ?2\b|\bswitch ?2\b|\bhos\b|atmosphere-?nx|\bhekate\b|fusee|tegrarcm|\bsxos\b|joy-?con|pro controller|\bnsz\b|\bnsp\b|\bxcz?\b|\bhbl\b|hbmenu|libnx|[\-_]nx\b|devkit ?a64|switchbrew|ldn_mitm|tesla (overlay|menu)|\bnro\b|\bexefs\b|\bromfs\b|prod\.keys|hactool|\bounc(e|ing)\b|ryujinx|\byuzu\b|\bsuyu\b|\beden\b|amiibo|\bnxdump|\bsysmod|\berista\b|\bmariko\b|webrcm|\(switch\b|\[switch\b/i;
 
 // Switch 独占作品：重编译与移植仓库往往只写游戏名，不提主机。
 // 只有描述里一个别的主机关键词都没有（rivals === 0）时才敢拿它当证据。
@@ -162,11 +164,33 @@ const LIST_SOURCES = [
   'robzilla10001/SwitchPorts'
 ];
 
+// 一份正常的 Switch 策展列表 README 至少几十 KB，低于这个阈值就当作没读到正文
+const MIN_README = 3000;
+
+// 中间设备有时会吞掉 Accept，回的是 /readme 的 JSON（content 是 base64）。
+// 那份 JSON 里正好有两条 github.com/x/y，过去被当成「列表只有 2 个链接」，整条渠道静默空转。
+const readmeText = (body) => {
+  if (/^\s*\{/.test(body) && /"content"\s*:/.test(body)) {
+    try { return Buffer.from(JSON.parse(body).content ?? '', 'base64').toString('utf8'); } catch { return ''; }
+  }
+  return body;
+};
+
 // 已知作者仓库的话题兜底：描述里不写 Switch 也算
 const TOPIC_NS = /nintendo.?switch|switch.?homebrew|atmosphere-?nx|sysmodule|joy.?con|amiibo|libnx|hac2l|nx-|switch2|ns2/i;
 
-// 其他主机/平台：名称里没有 Switch、描述里又并列出现两个以上，说明是通用多平台项目
-const RIVAL = [/\bps[12345]\b|playstation/i, /\bxbox\b/i, /\bvita\b|ps vita/i, /\bwii\b|\bgc\b|gamecube|\bn64\b|\bnds\b|\b3ds\b/i, /steam|gamepass/i, /sega|\bmame\b|arcade/i, /\bios\b|iphone|\bandroid\b/];
+// 其他主机/平台：名称里没有 Switch、描述里又并列出现两个以上，说明是通用多平台项目。
+// 一条正则只算一个平台，混在同一组里的「3DS + Wii」会被低估成一路。
+const RIVAL = [
+  /\bps[12345]\b|playstation/i, /\bxbox\b/i, /\bvita\b|psvita|ps vita|\bpsp\b/i,
+  /\bwii\b/i, /gamecube|\bgc\b/i, /\bn64\b/i, /\bnds\b/i, /\b3ds\b|luma3ds|citro3d/i,
+  /steam|gamepass/i, /sega/i, /\bmame\b|arcade/i, /\bios\b|iphone/i, /\bandroid\b/i,
+  /\b(dreamcast|snes|genesis|turbografx|\bpce\b|atari|amiga|dosbox)\b/i
+];
+
+// LayeredFS、GodMode9 这些词本来就是 3DS 生态的说法。名字和描述里一次都没出现 Switch
+// 却说隔壁掌机的，主体不是 Switch；ftpd 这种「3DS/Switch 双平台」工具照常放行。
+const NEIGHBOR = /\b3ds\b|luma3ds|godmode9|\bcitra\b|\bciaca\b|nintendontdog|\bwii ?u\b|dsieware|\bnds\b/i;
 
 // 越具体的规则越靠前，避免「Switch 2 emulator」被通用的 emulator / tools 规则抢先命中
 const RULES = [
@@ -196,6 +220,14 @@ const classify = (name, hay) => {
   }
   return null;
 };
+
+// 单个作者在列表里最多占 8 条：一个移植农场就能刷出几十个仓库，会把整个分类淹掉
+const MAX_PER_AUTHOR = 8;
+const authorShare = new Map();
+for (const p of catalog.projects) {
+  const a = p.repo.split('/')[0].toLowerCase();
+  authorShare.set(a, (authorShare.get(a) ?? 0) + 1);
+}
 
 const known = new Set(catalog.projects.map((p) => p.repo.toLowerCase()));
 // 人工判定不收的仓库（含原因）写在这里，脚本永远不会再把它们捡回来
@@ -238,6 +270,7 @@ const consider = (item, { attested = false, curated = false } = {}) => {
     if (process.env.COLLECT_DEBUG) console.log(`  – ${name} → ${why}`);
   };
   const rivals = RIVAL.filter((re) => re.test(hay)).length;
+  const noise = NOISE.find((re) => re.test(hay));
   const movedFork = item.fork || /^fork of\b/i.test(item.description ?? '');
   // 已知作者的仓库常常不写「Switch」，靠话题兜底；陌生账号仍要求名称或描述直白命中
   if (item.archived) keep('已归档');
@@ -246,20 +279,24 @@ const consider = (item, { attested = false, curated = false } = {}) => {
   else if (movedFork && !(curated && NS.test(title) && item.stargazers_count >= 100)) keep('fork 或搬运');
   else if (!item.description && !NS.test(name) && !TOPIC_NS.test(topics)) keep('既没描述也没 Switch 话题');
   else if (SPAM_NAME.test(name)) keep('疑似垃圾仓库');
-  else if (NOISE.some((re) => re.test(hay))) keep('噪音黑名单');
+  else if (noise) keep(`噪音 ${noise.source.slice(0, 44)}`);
   else if (!NS.test(title) && !curated && !(attested && TOPIC_NS.test(topics)) && !(rivals === 0 && EXCLUSIVE.test(hay))) keep('名称与描述未提及 Switch');
+  else if (!/\bswitch\b/i.test(title) && NEIGHBOR.test(title)) keep('主体是 3DS / Wii U 而非 Switch');
   else if (rivals >= 2 && !NS.test(name)) keep('并列多平台，Switch 只是其一');
   else {
     const cat = classify(name, hay);
+    const author = name.split('/')[0].toLowerCase();
     if (!cat) keep('无法分类');
+    else if ((authorShare.get(author) ?? 0) >= MAX_PER_AUTHOR) keep(`作者已占满 ${MAX_PER_AUTHOR} 条`);
     else {
       known.add(name.toLowerCase());
+      authorShare.set(author, (authorShare.get(author) ?? 0) + 1);
       added.push({ repo: name, cat, zh: item.description, en: item.description, auto: true });
     }
   }
 };
 
-for (const q of QUERIES) {
+for (const q of listsOnly ? [] : QUERIES) {
   await sleep(2500);
   for (let page = 1; page <= 3; page++) {
     const url = `https://api.github.com/search/repositories?q=${encodeURIComponent(q)}&per_page=100&page=${page}&sort=stars&order=desc`;
@@ -277,7 +314,7 @@ for (const q of QUERIES) {
 }
 
 // 关键词搜不到的角落（移植、sysmodule、逆向笔记）靠扫已知作者的仓库补齐
-for (const author of AUTHORS) {
+for (const author of listsOnly ? [] : AUTHORS) {
   await sleep(2500);
   const url = `https://api.github.com/search/repositories?q=${encodeURIComponent(`user:${author} stars:>30`)}&per_page=100&sort=stars&order=desc`;
   const json = await search(url);
@@ -292,16 +329,21 @@ for (const author of AUTHORS) {
 for (const src of LIST_SOURCES) {
   await sleep(2500);
   let raw = '';
-  for (let attempt = 1; attempt <= 3 && !raw; attempt++) {
+  let seen = 0;
+  // 网关偶尔回一个几百字节的拦截页或错误 JSON，当成 README 会让整条渠道空转一圈
+  for (let attempt = 1; attempt <= 4 && raw.length < MIN_README; attempt++) {
     try {
       const res = await fetch(`https://api.github.com/repos/${src}/readme`, { ...headers, Accept: 'application/vnd.github.raw' });
-      if (res.ok) raw = await res.text();
-      else if (res.status !== 403 && res.status !== 429) break;
+      if (res.ok) {
+        const text = readmeText(await res.text());
+        if (text.length >= MIN_README) raw = text;
+        else seen = text.length;
+      } else if (res.status !== 403 && res.status !== 429) break;
     } catch { /* TLS 抖动，退避后重来 */ }
-    if (!raw) await sleep(10000 * attempt);
+    if (raw.length < MIN_README) await sleep(8000 * attempt);
   }
   if (!raw) {
-    console.error(`⚠️  列表读取失败：${src}`);
+    console.error(`⚠️  列表读取失败：${src}（最后一次只有 ${seen} 字节）`);
     continue;
   }
   const links = new Set();

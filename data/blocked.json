@@ -435,6 +435,38 @@
     {
       "repo": "danielshervheim/atmosphere",
       "why": "大气散射预计算表工具，被 topic:atmosphere 撞名捞进 cfw"
+    },
+    {
+      "repo": "mon/ifs_layeredfs",
+      "why": "LayeredFS 一词源自 3DS，Konmai 平台与 Switch 无关"
+    },
+    {
+      "repo": "stardustcfw/stardustcfwpack",
+      "why": "AIO 整合包，搬运别人的 Atmosphere/SX OS 成品"
+    },
+    {
+      "repo": "bernardogiordano/lasagna",
+      "why": "Luma3DS 的 LayeredFS 管理器，主体是 3DS"
+    },
+    {
+      "repo": "devkitpro/3ds-hbmenu",
+      "why": "3DS Homebrew Menu，不是 Switch"
+    },
+    {
+      "repo": "knight-ryu12/godmode9-layeredfs-usage",
+      "why": "GodMode9 + Luma3DS 教程，主体是 3DS"
+    },
+    {
+      "repo": "garyodernichts/re_nfpii",
+      "why": "Wii U 的 nn_nfp.rpl 重实现，不是 Switch"
+    },
+    {
+      "repo": "2003scape/rsc-c",
+      "why": "同一份代码并列 3DS / Wii / Switch，非 Switch 专属"
+    },
+    {
+      "repo": "UNDERdecoded/Gen2Recomped",
+      "why": "只写是 Gen1Recomp 的改版，未说明 Switch 版本，且属于重编译搬运"
     }
   ]
 }
