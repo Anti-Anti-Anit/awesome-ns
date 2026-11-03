@@ -3,12 +3,12 @@
 [English](README.md) · **简体中文**
 
 ![Projects](https://img.shields.io/badge/projects-568-brightgreen)
-![Stars](https://img.shields.io/badge/stars-265118-yellow)
+![Stars](https://img.shields.io/badge/stars-265157-yellow)
 ![Updated](https://img.shields.io/badge/updated-2026-11-03-blue)
 
 > 收录 GitHub 上所有 **star 数 > 30** 的 Nintendo Switch / Switch 2 相关项目，覆盖自制固件、漏洞破解、模拟器、homebrew、转储打包工具、金手指、Amiibo、手柄、硬件改造与串流生态。
 
-- 共 **568** 个项目，合计 **265,118** star
+- 共 **568** 个项目，合计 **265,157** star
 - 数据同步于 2026-11-03，其中 15 个仓库已归档（🪦），309 条由脚本自动收录（🆕）
 - 表格按 star 数排序；GitHub Actions 每 24 小时自动采集新仓库、分类并刷新 star 数
 
@@ -35,7 +35,7 @@
 
 ## 📈 数据统计
 
-- **568** 个项目 · 合计 **265,118** star · 中位数 **127** star
+- **568** 个项目 · 合计 **265,157** star · 中位数 **127** star
 - **39%** 的项目在 90 天内有过提交，15 个已归档（🪦），309 条由脚本自动收录（🆕）
 
 ### 分区分布
@@ -80,8 +80,8 @@
 | [K11MCH1/AdrenoToolsDrivers](https://github.com/K11MCH1/AdrenoToolsDrivers) | 5,166 | █████ |
 | [XProger/OpenLara](https://github.com/XProger/OpenLara) | 5,145 | █████ |
 | [THZoria/NX_Firmware](https://github.com/THZoria/NX_Firmware) | 4,888 | ████ |
-| [Davidobot/BetterJoy](https://github.com/Davidobot/BetterJoy) | 4,811 | ████ |
-| [valentderah/totk-pc-recomp](https://github.com/valentderah/totk-pc-recomp) | 4,215 | ████ |
+| [Davidobot/BetterJoy](https://github.com/Davidobot/BetterJoy) | 4,812 | ████ |
+| [valentderah/totk-pc-recomp](https://github.com/valentderah/totk-pc-recomp) | 4,219 | ████ |
 | [bryanthaboi/gen1recomp](https://github.com/bryanthaboi/gen1recomp) | 4,102 | ████ |
 | [dekuNukem/Nintendo_Switch_Reverse_Engineering](https://github.com/dekuNukem/Nintendo_Switch_Reverse_Engineering) | 3,802 | ███ |
 
@@ -174,7 +174,7 @@ Fusée Gelée、载荷注入器、WebKit 工具包与 Switch 2 的 ns2jb 类漏�
 
 | 项目 | Star | 说明 |
 | :--- | ---: | :--- |
-| [Djihads80/Eglantine](https://github.com/Djihads80/Eglantine) | 2,697 | 极早期的 Switch 2 模拟器 |
+| [Djihads80/Eglantine](https://github.com/Djihads80/Eglantine) | 2,706 | 极早期的 Switch 2 模拟器 |
 | [0xNikilite/oboromi](https://github.com/0xNikilite/oboromi) | 1,405 | Switch 2 模拟器概念验证 |
 | [pound-emu/pound](https://github.com/pound-emu/pound) | 1,237 | 同时面向 Switch 1 与 2 的开源模拟器 |
 | [misshexa66/OunceCake](https://github.com/misshexa66/OunceCake) 🆕 | 577 | 导出 Switch 2 游戏未加密 romFS / exeFS 的工具 |
@@ -182,7 +182,7 @@ Fusée Gelée、载荷注入器、WebKit 工具包与 Switch 2 的 ns2jb 类漏�
 | [a55uka/nup](https://github.com/a55uka/nup) | 197 | 未加密 NX 二进制容器的 clean-room 格式 |
 | [heydemoura/EglantinePS5](https://github.com/heydemoura/EglantinePS5) 🆕 | 141 | Eglantine Switch 2 模拟器的 PS5 移植 |
 | [8borane8/s2pipe](https://github.com/8borane8/s2pipe) | 120 | 家里自托管的 Switch 2 云游戏方案 |
-| [xFractals/pokopia-native](https://github.com/xFractals/pokopia-native) 🆕 | 118 | 用自己的转储把《宝可梦 Pokopia》（Switch 2）编译成 Mac 与 iPhone 原生应用，只提供工具不含游戏内容 |
+| [xFractals/pokopia-native](https://github.com/xFractals/pokopia-native) 🆕 | 119 | 用自己的转储把《宝可梦 Pokopia》（Switch 2）编译成 Mac 与 iPhone 原生应用，只提供工具不含游戏内容 |
 | [shuffle2/nx2elf](https://github.com/shuffle2/nx2elf) | 115 | 把 Switch 2 可执行文件转换成 ELF |
 | [Logan-Gaillard/Joy2Win](https://github.com/Logan-Gaillard/Joy2Win) 🆕 | 104 | 在 Windows 上使用 Joy-Con 2 的实验性项目 |
 | [OZORDI/JoyCon2Mac](https://github.com/OZORDI/JoyCon2Mac) | 89 | 在 macOS 上驱动 Joy-Con 2 |
@@ -204,18 +204,18 @@ Fusée Gelée、载荷注入器、WebKit 工具包与 Switch 2 的 ns2jb 类漏�
 | 项目 | Star | 说明 |
 | :--- | ---: | :--- |
 | [K11MCH1/AdrenoToolsDrivers](https://github.com/K11MCH1/AdrenoToolsDrivers) 🆕 | 5,166 | 供 Skyline / Strato / Vita3K / Yuzu 使用的 Adreno GPU 驱动合集 |
-| [valentderah/totk-pc-recomp](https://github.com/valentderah/totk-pc-recomp) | 4,215 | 《塞尔达传说 王国之泪》静态重编译为 Windows / Linux x86-64 原生程序 |
-| [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) | 3,108 | 一键把自有 Switch 游戏跑在 iPhone / iPad 上 |
-| [Revivedx/SavageWindRecomp](https://github.com/Revivedx/SavageWindRecomp) | 2,925 | 《塞尔达传说 旷野之息》（Switch v1.9.0）静态重编译到 Windows，进行中 |
+| [valentderah/totk-pc-recomp](https://github.com/valentderah/totk-pc-recomp) | 4,219 | 《塞尔达传说 王国之泪》静态重编译为 Windows / Linux x86-64 原生程序 |
+| [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) | 3,119 | 一键把自有 Switch 游戏跑在 iPhone / iPad 上 |
+| [Revivedx/SavageWindRecomp](https://github.com/Revivedx/SavageWindRecomp) | 2,928 | 《塞尔达传说 旷野之息》（Switch v1.9.0）静态重编译到 Windows，进行中 |
 | [strato-emu/strato](https://github.com/strato-emu/strato) | 2,352 | 在 Android 设备上运行 Switch 游戏 |
-| [peiikai/LASRecomp](https://github.com/peiikai/LASRecomp) | 2,102 | 《塞尔达传说 织梦岛》（Switch）静态重编译为 macOS / Windows / Linux 原生程序 |
+| [peiikai/LASRecomp](https://github.com/peiikai/LASRecomp) | 2,103 | 《塞尔达传说 织梦岛》（Switch）静态重编译为 macOS / Windows / Linux 原生程序 |
 | [V380-Ori/Astris.Binaries](https://github.com/V380-Ori/Astris.Binaries) | 1,514 | 基于 Ryujinx 的 Astris 模拟器发行版 |
 | [xerpi/vita2hos](https://github.com/xerpi/vita2hos) | 1,254 | PS Vita 到 Horizon OS 的转译层 |
 | [shirai91/nx2android](https://github.com/shirai91/nx2android) 🆕 | 703 | 把 Switch 游戏移植到安卓的兼容层 |
-| [kuraeow/ultratears](https://github.com/kuraeow/ultratears) | 658 | 《王国之泪》1.4.3 非官方 Windows 原生移植，在你自己机器上从转储编译，不含游戏文件 |
-| [OpenSmash-Ultimate/ssbu-recomp](https://github.com/OpenSmash-Ultimate/ssbu-recomp) | 582 | 《任天堂明星大乱斗 特别版》13.0.4 静态重编译为 Windows 原生程序，含工具与运行时 |
+| [kuraeow/ultratears](https://github.com/kuraeow/ultratears) | 660 | 《王国之泪》1.4.3 非官方 Windows 原生移植，在你自己机器上从转储编译，不含游戏文件 |
+| [OpenSmash-Ultimate/ssbu-recomp](https://github.com/OpenSmash-Ultimate/ssbu-recomp) | 583 | 《任天堂明星大乱斗 特别版》13.0.4 静态重编译为 Windows 原生程序，含工具与运行时 |
 | [K0NL/B2recomp](https://github.com/K0NL/B2recomp) | 541 | 《猎天使魔女 2》（Switch）非官方 Windows 静态重编译，用你自己的转储编译 |
-| [mamcjr/BOTWRecompAndroid](https://github.com/mamcjr/BOTWRecompAndroid) 🆕 | 498 | 《塞尔达传说：旷野之息》1.0.0 / 1.6.0 / 1.8.2 静态重编译到安卓（不含游戏文件） |
+| [mamcjr/BOTWRecompAndroid](https://github.com/mamcjr/BOTWRecompAndroid) 🆕 | 499 | 《塞尔达传说：旷野之息》1.0.0 / 1.6.0 / 1.8.2 静态重编译到安卓（不含游戏文件） |
 | [SamoZ256/hydra](https://github.com/SamoZ256/hydra) 🆕 | 473 | 面向 macOS 的 Switch 模拟器 |
 | [OpenSmash-Ultimate/WindowSmash](https://github.com/OpenSmash-Ultimate/WindowSmash) | 449 | 《大乱斗 特别版》AArch64 静态重编译实验移植工具包（Windows x64） |
 | [new-coke/strikers](https://github.com/new-coke/strikers) 🆕 | 379 | 《超级马里奥竞技足球》基于反编译代码移植（非重编译），支持 PC / Mac / Linux / Switch |
@@ -224,12 +224,12 @@ Fusée Gelée、载荷注入器、WebKit 工具包与 Switch 2 的 ns2jb 类漏�
 | [raulzrrs/letsgo-recomp](https://github.com/raulzrrs/letsgo-recomp) 🆕 | 257 | 《精灵宝可梦 Let's Go 伊布》（Switch v1.0.0）静态重编译成 Windows 原生程序，基于 LAS Recomp，不含游戏文件 |
 | [MZhao-ouo/Touchable](https://github.com/MZhao-ouo/Touchable) 🆕 | 252 | 让移植到 iOS 的 Switch 游戏手感更好的方案 |
 | [kentjhall/mizu](https://github.com/kentjhall/mizu) | 234 | 在 Horizon Linux 上跑应用的 GPU 与加载服务 |
-| [daniel-madrid-07/weeping-of-the-empire](https://github.com/daniel-madrid-07/weeping-of-the-empire) 🆕 | 211 | 《塞尔达传说 王国之泪》1.0.0 重编译为 Windows 原生 + Vulkan 版本，可解锁 240 帧、支持 DLSS 与键鼠，不含游戏文件 |
+| [daniel-madrid-07/weeping-of-the-empire](https://github.com/daniel-madrid-07/weeping-of-the-empire) 🆕 | 213 | 《塞尔达传说 王国之泪》1.0.0 重编译为 Windows 原生 + Vulkan 版本，可解锁 240 帧、支持 DLSS 与键鼠，不含游戏文件 |
 | [sinscove/Yuzu-Updater](https://github.com/sinscove/Yuzu-Updater) 🪦 | 206 | yuzu 早期访问版更新器（已归档） |
 | [vricosti/ruzu-emu](https://github.com/vricosti/ruzu-emu) | 198 | 用 Rust 从 yuzu / eden 移植的模拟器 |
 | [RKX1209/nsemu](https://github.com/RKX1209/nsemu) 🆕 | 197 | 实验性 Switch 模拟器 |
 | [Zexyen/Witch-Time](https://github.com/Zexyen/Witch-Time) | 163 | 《猎天使魔女 3》非官方静态重编译，从合法自购卡带在本机编译 |
-| [jmars125/xcx-recomp](https://github.com/jmars125/xcx-recomp) | 155 | 《异度神剑 X 终极版》静态重编译为 Windows x86-64 原生程序（Vulkan） |
+| [jmars125/xcx-recomp](https://github.com/jmars125/xcx-recomp) | 156 | 《异度神剑 X 终极版》静态重编译为 Windows x86-64 原生程序（Vulkan） |
 | [dougchansan/mk8-recomp](https://github.com/dougchansan/mk8-recomp) | 143 | 《马车 8》AArch64 代码静态重编译为 x86-64 |
 | [drakolordx7/pokopia-recomp](https://github.com/drakolordx7/pokopia-recomp) 🆕 | 134 | 《宝可梦 Pokopia》（Switch 2）重编译为 Windows 原生运行 |
 | [bgyss/SwitchRecomp](https://github.com/bgyss/SwitchRecomp) 🆕 | 131 | 以保存存量为目的的 Switch 静态重编译研究 |
@@ -264,7 +264,7 @@ Fusée Gelée、载荷注入器、WebKit 工具包与 Switch 2 的 ns2jb 类漏�
 | :--- | ---: | :--- |
 | [XProger/OpenLara](https://github.com/XProger/OpenLara) | 5,145 | 初代《古墓丽影》引擎开源重制，仓库内含 Switch homebrew 构建 |
 | [bryanthaboi/gen1recomp](https://github.com/bryanthaboi/gen1recomp) 🆕 | 4,102 | 用 Lua / LÖVE2D 手写的《宝可梦》一至三代重制，可原生跑在 Switch |
-| [ihhub/fheroes2](https://github.com/ihhub/fheroes2) | 3,708 | 《英雄无敌 2》引擎重制，官方发布 Switch homebrew 版本 |
+| [ihhub/fheroes2](https://github.com/ihhub/fheroes2) | 3,707 | 《英雄无敌 2》引擎重制，官方发布 Switch homebrew 版本 |
 | [FWGS/xash3d-fwgs](https://github.com/FWGS/xash3d-fwgs) | 2,914 | GoldSrc（半条命 1）引擎重实现，可编译成 Switch 自制程序 |
 | [HarbourMasters/SpaghettiKart](https://github.com/HarbourMasters/SpaghettiKart) 🆕 | 2,481 | 《马车 8》反编译重实现，含 Switch 原生构建，需自备游戏 |
 | [ticohq/tico](https://github.com/ticohq/tico) | 1,428 | Switch 上首个手柄优先的模拟前端 |
@@ -278,7 +278,7 @@ Fusée Gelée、载荷注入器、WebKit 工具包与 Switch 2 的 ns2jb 类漏�
 | [carafe-nx/carafe](https://github.com/carafe-nx/carafe) 🆕 | 268 | 桌面应用：把 Windows 游戏打包成 Switch 应用 |
 | [StevensND/nfsmw-nx](https://github.com/StevensND/nfsmw-nx) 🆕 | 259 | 《极品飞车：最高通缉》（Xbox 360 版）的 Switch 原生移植 |
 | [centollOS/SwitchWakerHD](https://github.com/centollOS/SwitchWakerHD) | 224 | 把《风之航路 HD》（Wii U）静态重编译到 Switch 上原生运行，deko3d 渲染，需自带游戏 |
-| [antoxa2584x/nfsu2-sw](https://github.com/antoxa2584x/nfsu2-sw) | 189 | 《极品飞车：地下狂飙 2》Xbox 原版移植 |
+| [antoxa2584x/nfsu2-sw](https://github.com/antoxa2584x/nfsu2-sw) | 190 | 《极品飞车：地下狂飙 2》Xbox 原版移植 |
 | [RedTopper/Super-Haxagon](https://github.com/RedTopper/Super-Haxagon) 🆕 | 167 | 《Super Hexagon》的开源复刻，覆盖 Switch / 3DS / PC 等平台 |
 | [NaGaa95/DrasticDS_nx](https://github.com/NaGaa95/DrasticDS_nx) 🆕 | 166 | Drastic（DS 模拟器）的 Switch 移植 |
 | [PalindromicBreadLoaf/dekopon](https://github.com/PalindromicBreadLoaf/dekopon) | 149 | 在 Switch 上跑 3DS 游戏的模拟器，基于 Azahar 分支 |
@@ -390,7 +390,7 @@ NSP / NSZ / XCI 的解析、压缩、安装与 NAND 管理。
 | [ihaveamac/ninfs](https://github.com/ihaveamac/ninfs) 🆕 | 545 | 把任天堂主机文件系统挂载到 Linux 的 FUSE 脚本 |
 | [StudentBlake/XCI-Explorer](https://github.com/StudentBlake/XCI-Explorer) | 448 | 浏览 XCI 文件内容 |
 | [luketanti/CyberFoil](https://github.com/luketanti/CyberFoil) | 386 | 另一款 NSP / NSZ / XCI / XCZ 安装器 |
-| [smarkyie/NSP-Box](https://github.com/smarkyie/NSP-Box) | 357 | 实验性的 Switch 2 游戏包制作工具 |
+| [smarkyie/NSP-Box](https://github.com/smarkyie/NSP-Box) | 358 | 实验性的 Switch 2 游戏包制作工具 |
 | [Myster-Tee/NxFileViewer](https://github.com/Myster-Tee/NxFileViewer) 🆕 | 350 | 在 Windows 上浏览 Switch 文件系统镜像的图形工具 |
 | [developersu/ns-usbloader-mobile](https://github.com/developersu/ns-usbloader-mobile) 🆕 | 306 | Android 端给 Tinfoil / Awoo / GoldLeaf 推送 NSP 的上传器 |
 | [blawar/tinleaf](https://github.com/blawar/tinleaf) | 304 | Awoo 安装器的分支版本 |
@@ -554,7 +554,7 @@ Joy-Con / Pro 手柄在 PC、手机上的驱动，以及手柄模拟与桥接。
 
 | 项目 | Star | 说明 |
 | :--- | ---: | :--- |
-| [Davidobot/BetterJoy](https://github.com/Davidobot/BetterJoy) | 4,811 | 在 PC 上使用 Pro 手柄、Joy-Con 与 SNES 手柄 |
+| [Davidobot/BetterJoy](https://github.com/Davidobot/BetterJoy) | 4,812 | 在 PC 上使用 Pro 手柄、Joy-Con 与 SNES 手柄 |
 | [dekuNukem/Nintendo_Switch_Reverse_Engineering](https://github.com/dekuNukem/Nintendo_Switch_Reverse_Engineering) | 3,802 | Joy-Con 与主机内部机制的逆向笔记 |
 | [ndeadly/MissionControl](https://github.com/ndeadly/MissionControl) | 3,603 | 在主机上原生使用其他主机的蓝牙手柄 |
 | [mart1nro/joycontrol](https://github.com/mart1nro/joycontrol) | 1,368 | 通过蓝牙把 PC 模拟成 Switch 手柄 |
@@ -705,7 +705,7 @@ eMMC/NAND 读写、UART 与拆机维修，以及用单片机自制的手柄与�
 | [blawar/incognito](https://github.com/blawar/incognito) 🆕 | 339 | 录制或直播前一键抹掉主机上的个人数据 |
 | [proconsule/nxmp](https://github.com/proconsule/nxmp) 🆕 | 325 | 基于 MPV 的 Switch 视频播放器 |
 | [PoloNX/SwitchU](https://github.com/PoloNX/SwitchU) 🆕 | 283 | Wii U 风格的自制主菜单替换 |
-| [Xc1Ym/LumaNX](https://github.com/Xc1Ym/LumaNX) 🆕 | 247 | nxnative 的第三方图形界面，可视化构建 Switch 游戏并导出 macOS / iOS IPA |
+| [Xc1Ym/LumaNX](https://github.com/Xc1Ym/LumaNX) 🆕 | 248 | nxnative 的第三方图形界面，可视化构建 Switch 游戏并导出 macOS / iOS IPA |
 | [realdevon/SwitchRPC](https://github.com/realdevon/SwitchRPC) 🆕 | 216 | Switch 的 Discord Rich Presence 集成 |
 | [tallbl0nde/TriPlayer](https://github.com/tallbl0nde/TriPlayer) | 209 | Atmosphere 下的后台音乐播放器，可边玩游戏边放 BGM |
 | [HookedBehemoth/sys-tune](https://github.com/HookedBehemoth/sys-tune) 🆕 | 186 | Switch 上的后台音乐播放器 sysmodule |

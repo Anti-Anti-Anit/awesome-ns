@@ -3,12 +3,12 @@
 **English** · [简体中文](README.zh-CN.md)
 
 ![Projects](https://img.shields.io/badge/projects-568-brightgreen)
-![Stars](https://img.shields.io/badge/stars-265118-yellow)
+![Stars](https://img.shields.io/badge/stars-265157-yellow)
 ![Updated](https://img.shields.io/badge/updated-2026-11-03-blue)
 
 > Every GitHub project related to the Nintendo Switch and Switch 2 with **more than 30 stars** — custom firmware, exploits, emulators, homebrew, dumping and packing tools, cheats, Amiibo, controllers, hardware mods and streaming.
 
-- **568** projects · **265,118** stars in total
+- **568** projects · **265,157** stars in total
 - Data synced on 2026-11-03 · 15 archived repositories (🪦) · 309 auto-collected entries (🆕)
 - Sorted by stars; new repositories are harvested and classified, and star counts are refreshed, every 24 hours by GitHub Actions
 
@@ -112,7 +112,7 @@ Emulators, jailbreaks, controller drivers and hardware for the second-gen consol
 
 | Project | Star | Description |
 | :--- | ---: | :--- |
-| [Djihads80/Eglantine](https://github.com/Djihads80/Eglantine) | 2,697 | VERY experimental Nintendo Switch 2 emulator |
+| [Djihads80/Eglantine](https://github.com/Djihads80/Eglantine) | 2,706 | VERY experimental Nintendo Switch 2 emulator |
 | [0xNikilite/oboromi](https://github.com/0xNikilite/oboromi) | 1,405 | Proof-of-concept Switch 2 emulator |
 | [pound-emu/pound](https://github.com/pound-emu/pound) | 1,237 | Open-source emulator targeting Switch 1 and 2 |
 | [misshexa66/OunceCake](https://github.com/misshexa66/OunceCake) 🆕 | 577 | Tool to dump unencrypted romFS and exeFS for Switch 2 games |
@@ -120,7 +120,7 @@ Emulators, jailbreaks, controller drivers and hardware for the second-gen consol
 | [a55uka/nup](https://github.com/a55uka/nup) | 197 | Clean-room container format for unencrypted NX binaries |
 | [heydemoura/EglantinePS5](https://github.com/heydemoura/EglantinePS5) 🆕 | 141 | VERY experimental Nintendo Switch 2 emulator port for PS5 |
 | [8borane8/s2pipe](https://github.com/8borane8/s2pipe) | 120 | Self-hosted cloud gaming for a Nintendo Switch 2 |
-| [xFractals/pokopia-native](https://github.com/xFractals/pokopia-native) 🆕 | 118 | Build Pokémon Pokopia (Switch 2) into a native Mac app and iPhone app from your own dump. Tools only; no game content. |
+| [xFractals/pokopia-native](https://github.com/xFractals/pokopia-native) 🆕 | 119 | Build Pokémon Pokopia (Switch 2) into a native Mac app and iPhone app from your own dump. Tools only; no game content. |
 | [shuffle2/nx2elf](https://github.com/shuffle2/nx2elf) | 115 | Convert Switch 2 executables into ELF files |
 | [Logan-Gaillard/Joy2Win](https://github.com/Logan-Gaillard/Joy2Win) 🆕 | 104 | An experimental project to use the Joy-Con 2 controllers on Windows |
 | [OZORDI/JoyCon2Mac](https://github.com/OZORDI/JoyCon2Mac) | 89 | DriverKit app for Joy-Con 2 on macOS |
@@ -142,18 +142,18 @@ Running Switch games on PC, Android and iOS, including forks and installers.
 | Project | Star | Description |
 | :--- | ---: | :--- |
 | [K11MCH1/AdrenoToolsDrivers](https://github.com/K11MCH1/AdrenoToolsDrivers) 🆕 | 5,166 | A repository for Skyline, Strato, Vita3K and Yuzu Android compatible Adreno drivers. |
-| [valentderah/totk-pc-recomp](https://github.com/valentderah/totk-pc-recomp) | 4,215 | Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64. |
-| [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) | 3,108 | Play your own Switch games on iPhone and iPad |
-| [Revivedx/SavageWindRecomp](https://github.com/Revivedx/SavageWindRecomp) | 2,925 | Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows. |
+| [valentderah/totk-pc-recomp](https://github.com/valentderah/totk-pc-recomp) | 4,219 | Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64. |
+| [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) | 3,119 | Play your own Switch games on iPhone and iPad |
+| [Revivedx/SavageWindRecomp](https://github.com/Revivedx/SavageWindRecomp) | 2,928 | Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows. |
 | [strato-emu/strato](https://github.com/strato-emu/strato) | 2,352 | Run Switch homebrew and games on Android |
-| [peiikai/LASRecomp](https://github.com/peiikai/LASRecomp) | 2,102 | Static recompilation of Link's Awakening (Switch) to native macOS, Windows and Linux. |
+| [peiikai/LASRecomp](https://github.com/peiikai/LASRecomp) | 2,103 | Static recompilation of Link's Awakening (Switch) to native macOS, Windows and Linux. |
 | [V380-Ori/Astris.Binaries](https://github.com/V380-Ori/Astris.Binaries) | 1,514 | Ryujinx-based Astris emulator binaries |
 | [xerpi/vita2hos](https://github.com/xerpi/vita2hos) | 1,254 | PlayStation Vita to Horizon OS translation layer |
 | [shirai91/nx2android](https://github.com/shirai91/nx2android) 🆕 | 703 | A compatibility layer for porting Switch games to Android, one game at a time |
-| [kuraeow/ultratears](https://github.com/kuraeow/ultratears) | 658 | Unofficial native Windows port of Tears of the Kingdom 1.4.3 built locally from your own dump. No game files. |
-| [OpenSmash-Ultimate/ssbu-recomp](https://github.com/OpenSmash-Ultimate/ssbu-recomp) | 582 | Static recompilation of Super Smash Bros. Ultimate 13.0.4 to a native Windows program: tools and runtime. |
+| [kuraeow/ultratears](https://github.com/kuraeow/ultratears) | 660 | Unofficial native Windows port of Tears of the Kingdom 1.4.3 built locally from your own dump. No game files. |
+| [OpenSmash-Ultimate/ssbu-recomp](https://github.com/OpenSmash-Ultimate/ssbu-recomp) | 583 | Static recompilation of Super Smash Bros. Ultimate 13.0.4 to a native Windows program: tools and runtime. |
 | [K0NL/B2recomp](https://github.com/K0NL/B2recomp) | 541 | Unofficial static recompilation of Bayonetta 2 (Switch) for Windows, built from your own copy. |
-| [mamcjr/BOTWRecompAndroid](https://github.com/mamcjr/BOTWRecompAndroid) 🆕 | 498 | Static recompilation of The Legend of Zelda: Breath of the Wild (Switch 1.0.0 / 1.6.0 / 1.8.2) for Android - no game files included |
+| [mamcjr/BOTWRecompAndroid](https://github.com/mamcjr/BOTWRecompAndroid) 🆕 | 499 | Static recompilation of The Legend of Zelda: Breath of the Wild (Switch 1.0.0 / 1.6.0 / 1.8.2) for Android - no game files included |
 | [SamoZ256/hydra](https://github.com/SamoZ256/hydra) 🆕 | 473 | A Nintendo Switch emulator for macOS |
 | [OpenSmash-Ultimate/WindowSmash](https://github.com/OpenSmash-Ultimate/WindowSmash) | 449 | Experimental Windows x64 native porting toolkit for Super Smash Bros. Ultimate: static AArch64 recompilation. |
 | [new-coke/strikers](https://github.com/new-coke/strikers) 🆕 | 379 | Super Mario Strikers for PC, Mac, Linux & Nintendo Switch. Ported from decompiled code. Not a recompilation. |
@@ -162,12 +162,12 @@ Running Switch games on PC, Android and iOS, including forks and installers.
 | [raulzrrs/letsgo-recomp](https://github.com/raulzrrs/letsgo-recomp) 🆕 | 257 | Native Windows port of Pokémon: Let's Go, Eevee! (Switch v1.0.0) by static recompilation, built on LAS Recomp. No game files included. |
 | [MZhao-ouo/Touchable](https://github.com/MZhao-ouo/Touchable) 🆕 | 252 | Touchable: A better gaming experience for Switch games ported to iOS. |
 | [kentjhall/mizu](https://github.com/kentjhall/mizu) | 234 | GPU emulation and loader to run apps under Horizon Linux |
-| [daniel-madrid-07/weeping-of-the-empire](https://github.com/daniel-madrid-07/weeping-of-the-empire) 🆕 | 211 | Zelda: Tears of the Kingdom (TotK) 1.0.0 recompiled to native Windows and Vulkan. Frame cap up to 240, DLSS option, mouse and keyboard. Open source, mostly written by AI agents. You build it from your own dump; no game files included. Measured on one PC so far. |
+| [daniel-madrid-07/weeping-of-the-empire](https://github.com/daniel-madrid-07/weeping-of-the-empire) 🆕 | 213 | Zelda: Tears of the Kingdom (TotK) 1.0.0 recompiled to native Windows and Vulkan. Frame cap up to 240, DLSS option, mouse and keyboard. Open source, mostly written by AI agents. You build it from your own dump; no game files included. Measured on one PC so far. |
 | [sinscove/Yuzu-Updater](https://github.com/sinscove/Yuzu-Updater) 🪦 | 206 | Updater for yuzu Early Access (archived) |
 | [vricosti/ruzu-emu](https://github.com/vricosti/ruzu-emu) | 198 | Switch emulator written in Rust, ported from yuzu and eden |
 | [RKX1209/nsemu](https://github.com/RKX1209/nsemu) 🆕 | 197 | Experimental Nintendo Switch emulator |
 | [Zexyen/Witch-Time](https://github.com/Zexyen/Witch-Time) | 163 | Unofficial static recompilation of Bayonetta 3, built on your PC from your own legally dumped copy. |
-| [jmars125/xcx-recomp](https://github.com/jmars125/xcx-recomp) | 155 | Static recompilation of Xenoblade Chronicles X: Definitive Edition to native Windows x86-64 with a Vulkan renderer. |
+| [jmars125/xcx-recomp](https://github.com/jmars125/xcx-recomp) | 156 | Static recompilation of Xenoblade Chronicles X: Definitive Edition to native Windows x86-64 with a Vulkan renderer. |
 | [dougchansan/mk8-recomp](https://github.com/dougchansan/mk8-recomp) | 143 | Mario Kart 8 AArch64 code statically recompiled to x86-64 |
 | [drakolordx7/pokopia-recomp](https://github.com/drakolordx7/pokopia-recomp) 🆕 | 134 | Pokémon Pokopia (Switch 2) recompiled to run natively on Windows. |
 | [bgyss/SwitchRecomp](https://github.com/bgyss/SwitchRecomp) 🆕 | 131 | Preservation-focused static recompilation research for Nintendo Switch. |
@@ -202,7 +202,7 @@ Other platforms' games and emulation frontends running as Switch homebrew.
 | :--- | ---: | :--- |
 | [XProger/OpenLara](https://github.com/XProger/OpenLara) | 5,145 | Open-source reimplementation of the classic Tomb Raider engine, with an in-tree Nintendo Switch homebrew build. |
 | [bryanthaboi/gen1recomp](https://github.com/bryanthaboi/gen1recomp) 🆕 | 4,102 | Gen1Recomp - A native Lua / LÖVE2D recreation of Gen 1, 2, and 3 Poke |
-| [ihhub/fheroes2](https://github.com/ihhub/fheroes2) | 3,708 | Free recreation of the Heroes of Might & Magic II engine, shipping official Nintendo Switch homebrew builds. |
+| [ihhub/fheroes2](https://github.com/ihhub/fheroes2) | 3,707 | Free recreation of the Heroes of Might & Magic II engine, shipping official Nintendo Switch homebrew builds. |
 | [FWGS/xash3d-fwgs](https://github.com/FWGS/xash3d-fwgs) | 2,914 | Open-source GoldSrc (Half-Life) engine reimplementation that builds as Nintendo Switch homebrew. |
 | [HarbourMasters/SpaghettiKart](https://github.com/HarbourMasters/SpaghettiKart) 🆕 | 2,481 | I have spaghetti, now i just need a kart |
 | [ticohq/tico](https://github.com/ticohq/tico) | 1,428 | Controller-first custom emulation frontend for Switch |
@@ -216,7 +216,7 @@ Other platforms' games and emulation frontends running as Switch homebrew.
 | [carafe-nx/carafe](https://github.com/carafe-nx/carafe) 🆕 | 268 | Desktop app that turns Windows games into Switch apps |
 | [StevensND/nfsmw-nx](https://github.com/StevensND/nfsmw-nx) 🆕 | 259 | A native Nintendo Switch port of Need For Speed Most Wanted 2005 (Xbox 360 Version) |
 | [centollOS/SwitchWakerHD](https://github.com/centollOS/SwitchWakerHD) | 224 | Wind Waker HD (Wii U) statically recompiled for Nintendo Switch with a deko3d renderer. Requires your own game dump. |
-| [antoxa2584x/nfsu2-sw](https://github.com/antoxa2584x/nfsu2-sw) | 189 | Need for Speed Underground 2 port from the original Xbox |
+| [antoxa2584x/nfsu2-sw](https://github.com/antoxa2584x/nfsu2-sw) | 190 | Need for Speed Underground 2 port from the original Xbox |
 | [RedTopper/Super-Haxagon](https://github.com/RedTopper/Super-Haxagon) 🆕 | 167 | A Super Hexagon Clone |
 | [NaGaa95/DrasticDS_nx](https://github.com/NaGaa95/DrasticDS_nx) 🆕 | 166 | Port of Drastic DS for Switch. |
 | [PalindromicBreadLoaf/dekopon](https://github.com/PalindromicBreadLoaf/dekopon) | 149 | 3DS emulator that runs on the Nintendo Switch, forked from Azahar. |
@@ -328,7 +328,7 @@ Parse, compress, install and back up NSP, NSZ and XCI files.
 | [ihaveamac/ninfs](https://github.com/ihaveamac/ninfs) 🆕 | 545 | FUSE filesystem Python scripts for Nintendo console files |
 | [StudentBlake/XCI-Explorer](https://github.com/StudentBlake/XCI-Explorer) | 448 | Browse the contents of XCI dumps |
 | [luketanti/CyberFoil](https://github.com/luketanti/CyberFoil) | 386 | Another NSP, NSZ, XCI and XCZ installer |
-| [smarkyie/NSP-Box](https://github.com/smarkyie/NSP-Box) | 357 | Experimental Switch 2 game packager |
+| [smarkyie/NSP-Box](https://github.com/smarkyie/NSP-Box) | 358 | Experimental Switch 2 game packager |
 | [Myster-Tee/NxFileViewer](https://github.com/Myster-Tee/NxFileViewer) 🆕 | 350 | Tool to view Nintendo Switch file |
 | [developersu/ns-usbloader-mobile](https://github.com/developersu/ns-usbloader-mobile) 🆕 | 306 | Android Tinfoil/Awoo/GoldLeaf files uploader |
 | [blawar/tinleaf](https://github.com/blawar/tinleaf) | 304 | Awoo-derived installer |
@@ -492,7 +492,7 @@ Joy-Con and Pro Controller drivers, emulation and bridges.
 
 | Project | Star | Description |
 | :--- | ---: | :--- |
-| [Davidobot/BetterJoy](https://github.com/Davidobot/BetterJoy) | 4,811 | Use Switch Pro, Joy-Con and SNES pads on Windows |
+| [Davidobot/BetterJoy](https://github.com/Davidobot/BetterJoy) | 4,812 | Use Switch Pro, Joy-Con and SNES pads on Windows |
 | [dekuNukem/Nintendo_Switch_Reverse_Engineering](https://github.com/dekuNukem/Nintendo_Switch_Reverse_Engineering) | 3,802 | A look at the inner workings of Joy-Con and the console |
 | [ndeadly/MissionControl](https://github.com/ndeadly/MissionControl) | 3,603 | Use other consoles' controllers natively on Switch |
 | [mart1nro/joycontrol](https://github.com/mart1nro/joycontrol) | 1,368 | Emulate Switch controllers over Bluetooth |
@@ -643,7 +643,7 @@ Media clients and homebrew distribution running on the console.
 | [blawar/incognito](https://github.com/blawar/incognito) 🆕 | 339 | Wipes personal information from your Nintendo Switch |
 | [proconsule/nxmp](https://github.com/proconsule/nxmp) 🆕 | 325 | NXMP is a video player for Nintendo Switch based on MPV |
 | [PoloNX/SwitchU](https://github.com/PoloNX/SwitchU) 🆕 | 283 | A Wii U-style custom home menu replacement for Nintendo Switch |
-| [Xc1Ym/LumaNX](https://github.com/Xc1Ym/LumaNX) 🆕 | 247 | 璃游 LumaNX：nxnative 第三方 GUI，图形化构建 Switch 游戏，支持 macOS 运行与 iOS / iPadOS IPA 导出。A macOS GUI for nxnative: build Switch games for Mac, iPhone and iPad. |
+| [Xc1Ym/LumaNX](https://github.com/Xc1Ym/LumaNX) 🆕 | 248 | 璃游 LumaNX：nxnative 第三方 GUI，图形化构建 Switch 游戏，支持 macOS 运行与 iOS / iPadOS IPA 导出。A macOS GUI for nxnative: build Switch games for Mac, iPhone and iPad. |
 | [realdevon/SwitchRPC](https://github.com/realdevon/SwitchRPC) 🆕 | 216 | Discord Rich Presence integration for Nintendo Switch. |
 | [tallbl0nde/TriPlayer](https://github.com/tallbl0nde/TriPlayer) | 209 | Feature-rich background audio player that keeps music running under games (Atmosphere required). |
 | [HookedBehemoth/sys-tune](https://github.com/HookedBehemoth/sys-tune) 🆕 | 186 | Background audio player for the Nintendo switch |

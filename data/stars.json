@@ -205,7 +205,7 @@
   "cpypwn/elf2jb": {
     "stars": 39,
     "archived": false,
-    "pushed": "2026-10-27",
+    "pushed": "2026-11-03",
     "desc": "standalone ns2jb host for jailbroken ps5 consoles",
     "synced": "2026-11-03"
   },
@@ -217,7 +217,7 @@
     "synced": "2026-11-03"
   },
   "Djihads80/Eglantine": {
-    "stars": 2697,
+    "stars": 2706,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "VERY experimental Nintendo Switch 2 emulator",
@@ -275,7 +275,7 @@
   "JoeGeC/joycon2android": {
     "stars": 66,
     "archived": false,
-    "pushed": "2026-11-02",
+    "pushed": "2026-11-03",
     "desc": "Use Nintendo Switch 2 Joy-Con 2 controllers as system-wide gamepads on Android — BLE connection, virtual HID gamepads, DSU motion server, and one-tap emulator setup",
     "synced": "2026-11-03"
   },
@@ -308,7 +308,7 @@
     "synced": "2026-11-03"
   },
   "LNPANDY/NX2Apple": {
-    "stars": 3108,
+    "stars": 3119,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game.",
@@ -441,7 +441,7 @@
     "synced": "2026-11-03"
   },
   "antoxa2584x/nfsu2-sw": {
-    "stars": 189,
+    "stars": 190,
     "archived": false,
     "pushed": "2026-10-20",
     "desc": "Need For Speed Underground 2 Xbox Original port for Nintendo Switch",
@@ -471,7 +471,7 @@
   "centollOS/SwitchWaker": {
     "stars": 97,
     "archived": false,
-    "pushed": "2026-10-28",
+    "pushed": "2026-11-03",
     "desc": "Native Nintendo Switch port of The Legend of Zelda: The Wind Waker (GameCube). Bring your own game files.",
     "synced": "2026-11-03"
   },
@@ -644,7 +644,7 @@
     "synced": "2026-11-03"
   },
   "smarkyie/NSP-Box": {
-    "stars": 357,
+    "stars": 358,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "NSP Box: A Switch 2 Game Packager. Experimental Windows tool for lawfully obtained game snapshots and extracted DLC, with reversible emulator patching.",
@@ -1008,7 +1008,7 @@
     "synced": "2026-11-03"
   },
   "Davidobot/BetterJoy": {
-    "stars": 4811,
+    "stars": 4812,
     "archived": false,
     "pushed": "2024-07-19",
     "desc": "Allows the Nintendo Switch Pro Controller, Joycons and SNES controller to be used with CEMU, Citra, Dolphin, Yuzu and as generic XInput",
@@ -1547,7 +1547,7 @@
     "synced": "2026-11-03"
   },
   "Xc1Ym/LumaNX": {
-    "stars": 247,
+    "stars": 248,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "璃游 LumaNX：nxnative 第三方 GUI，图形化构建 Switch 游戏，支持 macOS 运行与 iOS / iPadOS IPA 导出。A macOS GUI for nxnative: build Switch games for Mac, iPhone and iPad.",
@@ -1736,7 +1736,7 @@
     "synced": "2026-11-03"
   },
   "mamcjr/BOTWRecompAndroid": {
-    "stars": 498,
+    "stars": 499,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Static recompilation of The Legend of Zelda: Breath of the Wild (Switch 1.0.0 / 1.6.0 / 1.8.2) for Android - no game files included",
@@ -2786,7 +2786,7 @@
     "synced": "2026-11-03"
   },
   "daniel-madrid-07/weeping-of-the-empire": {
-    "stars": 211,
+    "stars": 213,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Zelda: Tears of the Kingdom (TotK) 1.0.0 recompiled to native Windows and Vulkan. Frame cap up to 240, DLSS option, mouse and keyboard. Open source, mostly written by AI agents. You build it from your own dump; no game files included. Measured on one PC so far.",
@@ -2884,7 +2884,7 @@
     "synced": "2026-11-03"
   },
   "xFractals/pokopia-native": {
-    "stars": 118,
+    "stars": 119,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Build Pokémon Pokopia (Switch 2) into a native Mac app and iPhone app from your own dump. Tools only; no game content.",
@@ -2912,35 +2912,35 @@
     "synced": "2026-11-03"
   },
   "valentderah/totk-pc-recomp": {
-    "stars": 4215,
+    "stars": 4219,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
     "synced": "2026-11-03"
   },
   "Revivedx/SavageWindRecomp": {
-    "stars": 2925,
+    "stars": 2928,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows and Linux. Bring your own dump: no game files, keys or dumping tools included.",
     "synced": "2026-11-03"
   },
   "peiikai/LASRecomp": {
-    "stars": 2102,
+    "stars": 2103,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Static recompilation of Link's Awakening (Switch) to native macOS, Windows and Linux",
     "synced": "2026-11-03"
   },
   "kuraeow/ultratears": {
-    "stars": 658,
+    "stars": 660,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Unofficial native Windows port of Tears of the Kingdom 1.4.3 using static recompilation. Builds locally from the player's own extracted game dump; no game files included.",
     "synced": "2026-11-03"
   },
   "OpenSmash-Ultimate/ssbu-recomp": {
-    "stars": 582,
+    "stars": 583,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "Static recompilation of Super Smash Bros. Ultimate 13.0.4 to a native Windows program: tools and runtime only, bring your own dump",
@@ -2968,7 +2968,7 @@
     "synced": "2026-11-03"
   },
   "jmars125/xcx-recomp": {
-    "stars": 155,
+    "stars": 156,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Static recompilation of Xenoblade Chronicles X : Definitive Edition to native Windows x86-64, with a Vulkan renderer. Game files not included.",
@@ -2984,7 +2984,7 @@
   "centollOS/SwitchWakerHD": {
     "stars": 224,
     "archived": false,
-    "pushed": "2026-11-02",
+    "pushed": "2026-11-03",
     "desc": "Wind Waker HD (Wii U) static recompilation for Nintendo Switch, deko3d renderer. Requires your own game dump.",
     "synced": "2026-11-03"
   },
@@ -3381,7 +3381,7 @@
     "synced": "2026-11-03"
   },
   "ihhub/fheroes2": {
-    "stars": 3708,
+    "stars": 3707,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "fheroes2 is a recreation of Heroes of Might and Magic II game engine",
