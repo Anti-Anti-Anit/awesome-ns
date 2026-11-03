@@ -259,7 +259,7 @@
     "synced": "2026-11-03"
   },
   "a55uka/nup": {
-    "stars": 183,
+    "stars": 185,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "NUP is a clean-room container format for unencrypted NX (Nintendo Switch 1/2) game dumps.",
@@ -308,7 +308,7 @@
     "synced": "2026-11-03"
   },
   "LNPANDY/NX2Apple": {
-    "stars": 3051,
+    "stars": 3052,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game.",
@@ -644,7 +644,7 @@
     "synced": "2026-11-03"
   },
   "smarkyie/NSP-Box": {
-    "stars": 341,
+    "stars": 342,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "NSP Box: A Switch 2 Game Packager. Experimental Windows tool for lawfully obtained game snapshots and extracted DLC, with reversible emulator patching.",
@@ -1729,7 +1729,7 @@
     "synced": "2026-11-03"
   },
   "misshexa66/OunceCake": {
-    "stars": 574,
+    "stars": 575,
     "archived": false,
     "pushed": "2026-10-25",
     "desc": "Tool to dump unencrypted romFS and exeFS for Switch 2 games",
@@ -2849,7 +2849,7 @@
     "synced": "2026-11-03"
   },
   "Coz-0/smo-recomp": {
-    "stars": 45,
+    "stars": 46,
     "archived": false,
     "pushed": "2026-10-28",
     "desc": "Static recompilation of Super Mario Odyssey (Switch, 1.4.1) to native Windows x64. No game data included; bring your own dump.",
@@ -2884,14 +2884,14 @@
     "synced": "2026-11-03"
   },
   "xFractals/pokopia-native": {
-    "stars": 100,
+    "stars": 101,
     "archived": false,
     "pushed": "2026-11-03",
     "desc": "Build Pokémon Pokopia (Switch 2) into a native Mac app and iPhone app from your own dump. Tools only; no game content.",
     "synced": "2026-11-03"
   },
   "drakolordx7/pokopia-recomp": {
-    "stars": 103,
+    "stars": 104,
     "archived": false,
     "pushed": "2026-11-02",
     "desc": "Pokémon Pokopia (Switch 2) recompiled to run natively on Windows.",

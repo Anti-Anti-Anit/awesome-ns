@@ -3,12 +3,12 @@
 [English](README.md) · **简体中文**
 
 ![Projects](https://img.shields.io/badge/projects-416-brightgreen)
-![Stars](https://img.shields.io/badge/stars-205851-yellow)
+![Stars](https://img.shields.io/badge/stars-205859-yellow)
 ![Updated](https://img.shields.io/badge/updated-2026-11-03-blue)
 
 > 收录 GitHub 上所有 **star 数 > 30** 的 Nintendo Switch / Switch 2 相关项目，覆盖自制固件、漏洞破解、模拟器、homebrew、转储打包工具、金手指、Amiibo、手柄、硬件改造与串流生态。
 
-- 共 **416** 个项目，合计 **205,851** star
+- 共 **416** 个项目，合计 **205,859** star
 - 数据同步于 2026-11-03，其中 15 个仓库已归档（🪦），226 条由脚本自动收录（🆕）
 - 表格按 star 数排序；GitHub Actions 每 24 小时自动采集新仓库、分类并刷新 star 数
 
@@ -35,7 +35,7 @@
 
 ## 📈 数据统计
 
-- **416** 个项目 · 合计 **205,851** star · 中位数 **131** star
+- **416** 个项目 · 合计 **205,859** star · 中位数 **131** star
 - **38%** 的项目在 90 天内有过提交，15 个已归档（🪦），226 条由脚本自动收录（🆕）
 
 ### 分区分布
@@ -169,14 +169,14 @@ Fusée Gelée、载荷注入器、WebKit 工具包与 Switch 2 的 ns2jb 类漏�
 | [Djihads80/Eglantine](https://github.com/Djihads80/Eglantine) | 2,619 | 极早期的 Switch 2 模拟器 |
 | [0xNikilite/oboromi](https://github.com/0xNikilite/oboromi) | 1,405 | Switch 2 模拟器概念验证 |
 | [pound-emu/pound](https://github.com/pound-emu/pound) | 1,237 | 同时面向 Switch 1 与 2 的开源模拟器 |
-| [misshexa66/OunceCake](https://github.com/misshexa66/OunceCake) 🆕 | 574 | 导出 Switch 2 游戏未加密 romFS / exeFS 的工具 |
+| [misshexa66/OunceCake](https://github.com/misshexa66/OunceCake) 🆕 | 575 | 导出 Switch 2 游戏未加密 romFS / exeFS 的工具 |
 | [NVNTLabs/switch2-SDEX2M2](https://github.com/NVNTLabs/switch2-SDEX2M2) | 542 | Micro SD Express 转 M.2 NVMe 的扩展板 |
-| [a55uka/nup](https://github.com/a55uka/nup) | 183 | 未加密 NX 二进制容器的 clean-room 格式 |
+| [a55uka/nup](https://github.com/a55uka/nup) | 185 | 未加密 NX 二进制容器的 clean-room 格式 |
 | [heydemoura/EglantinePS5](https://github.com/heydemoura/EglantinePS5) 🆕 | 135 | Eglantine Switch 2 模拟器的 PS5 移植 |
 | [8borane8/s2pipe](https://github.com/8borane8/s2pipe) | 120 | 家里自托管的 Switch 2 云游戏方案 |
 | [shuffle2/nx2elf](https://github.com/shuffle2/nx2elf) | 115 | 把 Switch 2 可执行文件转换成 ELF |
 | [Logan-Gaillard/Joy2Win](https://github.com/Logan-Gaillard/Joy2Win) 🆕 | 104 | 在 Windows 上使用 Joy-Con 2 的实验性项目 |
-| [xFractals/pokopia-native](https://github.com/xFractals/pokopia-native) 🆕 | 100 | 用自己的转储把《宝可梦 Pokopia》（Switch 2）编译成 Mac 与 iPhone 原生应用，只提供工具不含游戏内容 |
+| [xFractals/pokopia-native](https://github.com/xFractals/pokopia-native) 🆕 | 101 | 用自己的转储把《宝可梦 Pokopia》（Switch 2）编译成 Mac 与 iPhone 原生应用，只提供工具不含游戏内容 |
 | [OZORDI/JoyCon2Mac](https://github.com/OZORDI/JoyCon2Mac) | 89 | 在 macOS 上驱动 Joy-Con 2 |
 | [JoeGeC/joycon2android](https://github.com/JoeGeC/joycon2android) | 66 | 在 Android 上全局使用 Joy-Con 2 |
 | [dougchansan/ns2-savekit](https://github.com/dougchansan/ns2-savekit) | 61 | 通过 ns2jb 会话读写 Switch 2 存档并注入 Lua |
@@ -195,7 +195,7 @@ Fusée Gelée、载荷注入器、WebKit 工具包与 Switch 2 的 ns2jb 类漏�
 
 | 项目 | Star | 说明 |
 | :--- | ---: | :--- |
-| [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) | 3,051 | 一键把自有 Switch 游戏跑在 iPhone / iPad 上 |
+| [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) | 3,052 | 一键把自有 Switch 游戏跑在 iPhone / iPad 上 |
 | [strato-emu/strato](https://github.com/strato-emu/strato) | 2,352 | 在 Android 设备上运行 Switch 游戏 |
 | [V380-Ori/Astris.Binaries](https://github.com/V380-Ori/Astris.Binaries) | 1,512 | 基于 Ryujinx 的 Astris 模拟器发行版 |
 | [xerpi/vita2hos](https://github.com/xerpi/vita2hos) | 1,254 | PS Vita 到 Horizon OS 的转译层 |
@@ -216,8 +216,8 @@ Fusée Gelée、载荷注入器、WebKit 工具包与 Switch 2 的 ns2jb 类漏�
 | [bgyss/SwitchRecomp](https://github.com/bgyss/SwitchRecomp) 🆕 | 131 | 以保存存量为目的的 Switch 静态重编译研究 |
 | [MostlyWhat/128Bit-Yuzu-Installer](https://github.com/MostlyWhat/128Bit-Yuzu-Installer) 🪦 | 112 | yuzu 早期访问版安装器（已归档） |
 | [Glumboi/GlumSak](https://github.com/Glumboi/GlumSak) 🪦 | 109 | 为 yuzu / Ryujinx 配置着色器的工具（已归档） |
+| [drakolordx7/pokopia-recomp](https://github.com/drakolordx7/pokopia-recomp) 🆕 | 104 | 《宝可梦 Pokopia》（Switch 2）重编译为 Windows 原生运行 |
 | [chiyuki0325/RyujinxCN](https://github.com/chiyuki0325/RyujinxCN) | 103 | Ryujinx GTK 版简体中文汉化补丁 |
-| [drakolordx7/pokopia-recomp](https://github.com/drakolordx7/pokopia-recomp) 🆕 | 103 | 《宝可梦 Pokopia》（Switch 2）重编译为 Windows 原生运行 |
 | [noumidev/Nozomi](https://github.com/noumidev/Nozomi) 🆕 | 98 | 实验性的 HLE Switch 模拟器 |
 | [HimDek/yuzu-Early-Access-Launcher](https://github.com/HimDek/yuzu-Early-Access-Launcher) | 90 | 下载 yuzu 早期访问版与 prod.keys 的启动器 |
 | [Cor3Duo/kirikae](https://github.com/Cor3Duo/kirikae) 🆕 | 85 | 用 Rust 写的静态重编译器，把 Switch 可执行文件转成 PC 原生程序 |
@@ -230,7 +230,7 @@ Fusée Gelée、载荷注入器、WebKit 工具包与 Switch 2 的 ns2jb 类漏�
 | [zhuowei/ryujinx-ios](https://github.com/zhuowei/ryujinx-ios) | 46 | Ryujinx 移植到 Apple Silicon / iOS 的实验 |
 | [alechurri/nx-on-orbis](https://github.com/alechurri/nx-on-orbis) | 46 | 把 Eden 移植到已越狱 PS4 Pro |
 | [K4rian/docker-yuzu-room](https://github.com/K4rian/docker-yuzu-room) 🆕 | 46 | 基于 Alpine 的 Yuzu 专用联机服务器 Docker 镜像 |
-| [Coz-0/smo-recomp](https://github.com/Coz-0/smo-recomp) 🆕 | 45 | 《超级马里奥 奥德赛》（Switch 1.4.1）静态重编译为 Windows x64 原生程序，需自带游戏转储 |
+| [Coz-0/smo-recomp](https://github.com/Coz-0/smo-recomp) 🆕 | 46 | 《超级马里奥 奥德赛》（Switch 1.4.1）静态重编译为 Windows x64 原生程序，需自带游戏转储 |
 | [voland-emu/Voland](https://github.com/voland-emu/Voland) 🆕 | 34 | 跑在 Web 上的 Switch 模拟器 |
 
 ### 🕹️ Switch 上的移植与重编译
@@ -326,7 +326,7 @@ NSP / NSZ / XCI 的解析、压缩、安装与 NAND 管理。
 | [GerbilSoft/rom-properties](https://github.com/GerbilSoft/rom-properties) | 674 | 支持 NX 镜像格式的 ROM 属性页扩展 |
 | [StudentBlake/XCI-Explorer](https://github.com/StudentBlake/XCI-Explorer) | 447 | 浏览 XCI 文件内容 |
 | [luketanti/CyberFoil](https://github.com/luketanti/CyberFoil) | 386 | 另一款 NSP / NSZ / XCI / XCZ 安装器 |
-| [smarkyie/NSP-Box](https://github.com/smarkyie/NSP-Box) | 341 | 实验性的 Switch 2 游戏包制作工具 |
+| [smarkyie/NSP-Box](https://github.com/smarkyie/NSP-Box) | 342 | 实验性的 Switch 2 游戏包制作工具 |
 | [developersu/ns-usbloader-mobile](https://github.com/developersu/ns-usbloader-mobile) 🆕 | 306 | Android 端给 Tinfoil / Awoo / GoldLeaf 推送 NSP 的上传器 |
 | [blawar/tinleaf](https://github.com/blawar/tinleaf) | 304 | Awoo 安装器的分支版本 |
 | [Root-MtX/Nro2Nsp](https://github.com/Root-MtX/Nro2Nsp) | 290 | 把 homebrew NRO 打包成 NSP |
