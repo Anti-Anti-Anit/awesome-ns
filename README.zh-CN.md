@@ -3,12 +3,12 @@
 [English](README.md) · **简体中文**
 
 ![Projects](https://img.shields.io/badge/projects-416-brightgreen)
-![Stars](https://img.shields.io/badge/stars-205846-yellow)
+![Stars](https://img.shields.io/badge/stars-205848-yellow)
 ![Updated](https://img.shields.io/badge/updated-2026-11-03-blue)
 
 > 收录 GitHub 上所有 **star 数 > 30** 的 Nintendo Switch / Switch 2 相关项目，覆盖自制固件、漏洞破解、模拟器、homebrew、转储打包工具、金手指、Amiibo、手柄、硬件改造与串流生态。
 
-- 共 **416** 个项目，合计 **205,846** star
+- 共 **416** 个项目，合计 **205,848** star
 - 数据同步于 2026-11-03，其中 15 个仓库已归档（🪦），226 条由脚本自动收录（🆕）
 - 表格按 star 数排序；GitHub Actions 每 24 小时自动采集新仓库、分类并刷新 star 数
 
@@ -35,7 +35,7 @@
 
 ## 📈 数据统计
 
-- **416** 个项目 · 合计 **205,846** star · 中位数 **131** star
+- **416** 个项目 · 合计 **205,848** star · 中位数 **131** star
 - **38%** 的项目在 90 天内有过提交，15 个已归档（🪦），226 条由脚本自动收录（🆕）
 
 ### 分区分布
@@ -166,7 +166,7 @@ Fusée Gelée、载荷注入器、WebKit 工具包与 Switch 2 的 ns2jb 类漏�
 
 | 项目 | Star | 说明 |
 | :--- | ---: | :--- |
-| [Djihads80/Eglantine](https://github.com/Djihads80/Eglantine) | 2,617 | 极早期的 Switch 2 模拟器 |
+| [Djihads80/Eglantine](https://github.com/Djihads80/Eglantine) | 2,619 | 极早期的 Switch 2 模拟器 |
 | [0xNikilite/oboromi](https://github.com/0xNikilite/oboromi) | 1,405 | Switch 2 模拟器概念验证 |
 | [pound-emu/pound](https://github.com/pound-emu/pound) | 1,237 | 同时面向 Switch 1 与 2 的开源模拟器 |
 | [misshexa66/OunceCake](https://github.com/misshexa66/OunceCake) 🆕 | 575 | 导出 Switch 2 游戏未加密 romFS / exeFS 的工具 |
