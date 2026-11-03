@@ -590,6 +590,7 @@
   {"repo":"sthetix/Hekatos","cat":"cfw","zh":"hekate 的非官方分支：更多启动选项与 4GB / 8GB 整包构建","en":"Unofficial hekate fork with extra launch options and 4GB / 8GB release packaging","auto":true},
   {"repo":"sthetix/FuseCheck","cat":"hardware","zh":"统计主机熔断丝数量、判断能否刷机的引导载荷","en":"Boot payload that counts the console's burnt fuses and reports whether it can be software-unlocked","auto":true},
   {"repo":"mumumusuc/pi-joystick","cat":"hardware","zh":"用 Raspberry Pi Zero 模拟 Switch 手柄与声卡","en":"Emulate a Nintendo Switch controller and sound card with a Raspberry Pi Zero","auto":true},
-  {"repo":"shadowninja108/Starlight","cat":"mod","zh":"《喷射战士 2》可执行文件的链接与 Hook 环境（2020 年后停更）","en":"Linking and hooking environment for the Splatoon 2 executable (dormant since 2020)","auto":true}
+  {"repo":"shadowninja108/Starlight","cat":"mod","zh":"《喷射战士 2》可执行文件的链接与 Hook 环境（2020 年后停更）","en":"Linking and hooking environment for the Splatoon 2 executable (dormant since 2020)","auto":true},
+  {"repo":"0CBH0/nsnsotool","cat":"switch2","zh":"Compress/decompress NSO files for Nintendo Switch/Switch2","en":"Compress/decompress NSO files for Nintendo Switch/Switch2","auto":true}
  ]
 }
