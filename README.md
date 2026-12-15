@@ -549,6 +549,7 @@ Joy-Con and Pro Controller drivers, emulation and bridges.
 | [wazho/ns-joycon](https://github.com/wazho/ns-joycon) 🆕 | 36 | Extract data from connected Jon-Con of Nintendo Switch. |
 | [unvirus/proconcon](https://github.com/unvirus/proconcon) 🆕 | 36 | スプラトゥーン3 マウスコンバータ Splatoon3 mouse and keyboard |
 
+| [Keymorph](https://keymorph.app) | - | Windows app that enables native keyboard and mouse on Nintendo Switch without console modifications. Supports per-game sensitivity, button mapping, and dead zones. |
 ### 🔩 Hardware, MCUs & Repair
 
 eMMC and NAND readers, UART and board-level repair, plus controller and payload gadgets built on microcontrollers.
